@@ -1,0 +1,104 @@
+{
+ "zhtw": {
+  "train": {
+   "n": 7327,
+   "in_ministry_train": 7006,
+   "in_ministry_test": 116,
+   "in_october_train": 7205,
+   "in_october_test": 122
+  },
+  "dev": {
+   "n": 5087,
+   "in_ministry_train": 4931,
+   "in_ministry_test": 89,
+   "in_october_train": 4997,
+   "in_october_test": 90
+  },
+  "test": {
+   "n": 5087,
+   "in_ministry_train": 4942,
+   "in_ministry_test": 66,
+   "in_october_train": 5021,
+   "in_october_test": 66
+  },
+  "validated": {
+   "n": 84515,
+   "in_ministry_train": 82140,
+   "in_ministry_test": 1267,
+   "in_october_train": 83228,
+   "in_october_test": 1287
+  },
+  "other": {
+   "n": 49926,
+   "in_ministry_train": 0,
+   "in_ministry_test": 0,
+   "in_october_train": 0,
+   "in_october_test": 0
+  },
+  "invalidated": {
+   "n": 4880,
+   "in_ministry_train": 0,
+   "in_ministry_test": 0,
+   "in_october_train": 0,
+   "in_october_test": 0
+  },
+  "other_design": {
+   "pairs": 800,
+   "speakers": 257,
+   "other_clips_in_fetched_tar": 49926,
+   "missing_train_audio": 0,
+   "test_sentence_in_ministry_train": 704
+  }
+ },
+ "hokkien": {
+  "train": {
+   "n": 11608,
+   "in_ministry_train": 11341,
+   "in_ministry_test": 122,
+   "in_october_train": 11483,
+   "in_october_test": 125
+  },
+  "dev": {
+   "n": 5648,
+   "in_ministry_train": 5513,
+   "in_ministry_test": 57,
+   "in_october_train": 5589,
+   "in_october_test": 59
+  },
+  "test": {
+   "n": 6440,
+   "in_ministry_train": 6284,
+   "in_ministry_test": 67,
+   "in_october_train": 6373,
+   "in_october_test": 67
+  },
+  "validated": {
+   "n": 28995,
+   "in_ministry_train": 28310,
+   "in_ministry_test": 302,
+   "in_october_train": 28688,
+   "in_october_test": 307
+  },
+  "other": {
+   "n": 2266,
+   "in_ministry_train": 0,
+   "in_ministry_test": 0,
+   "in_october_train": 0,
+   "in_october_test": 0
+  },
+  "invalidated": {
+   "n": 570,
+   "in_ministry_train": 0,
+   "in_ministry_test": 0,
+   "in_october_train": 0,
+   "in_october_test": 0
+  },
+  "other_design": {
+   "pairs": 500,
+   "speakers": 121,
+   "other_clips_in_fetched_tar": 2266,
+   "missing_train_audio": 0,
+   "test_sentence_in_ministry_train": 209
+  }
+ }
+}

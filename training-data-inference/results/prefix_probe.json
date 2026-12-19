@@ -1,0 +1,332 @@
+{
+ "ministry": {
+  "zhtw": {
+   "p_zh": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "p_transcribe": {
+    "mean": 0.9997,
+    "sd": 0.0004
+   },
+   "p_translate": {
+    "mean": 0.0003,
+    "sd": 0.0004
+   },
+   "p_notimestamps": {
+    "mean": 0.7044,
+    "sd": 0.0181
+   },
+   "p_any_timestamp": {
+    "mean": 0.2956,
+    "sd": 0.0181
+   },
+   "p_ts_0.00": {
+    "mean": 0.2953,
+    "sd": 0.0181
+   },
+   "n": 40
+  },
+  "hokkien": {
+   "p_zh": {
+    "mean": 0.9999,
+    "sd": 0.0002
+   },
+   "p_transcribe": {
+    "mean": 0.9999,
+    "sd": 0.0001
+   },
+   "p_translate": {
+    "mean": 0.0001,
+    "sd": 0.0001
+   },
+   "p_notimestamps": {
+    "mean": 0.721,
+    "sd": 0.0207
+   },
+   "p_any_timestamp": {
+    "mean": 0.2789,
+    "sd": 0.0207
+   },
+   "p_ts_0.00": {
+    "mean": 0.2786,
+    "sd": 0.0208
+   },
+   "n": 40
+  },
+  "hakka": {
+   "p_zh": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "p_transcribe": {
+    "mean": 0.9999,
+    "sd": 0.0001
+   },
+   "p_translate": {
+    "mean": 0.0001,
+    "sd": 0.0001
+   },
+   "p_notimestamps": {
+    "mean": 0.7015,
+    "sd": 0.0068
+   },
+   "p_any_timestamp": {
+    "mean": 0.2984,
+    "sd": 0.0068
+   },
+   "p_ts_0.00": {
+    "mean": 0.2984,
+    "sd": 0.0068
+   },
+   "n": 40
+  },
+  "en": {
+   "p_zh": {
+    "mean": 0.9783,
+    "sd": 0.0455
+   },
+   "p_transcribe": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "p_translate": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "p_notimestamps": {
+    "mean": 0.7253,
+    "sd": 0.0182
+   },
+   "p_any_timestamp": {
+    "mean": 0.2746,
+    "sd": 0.0182
+   },
+   "p_ts_0.00": {
+    "mean": 0.2744,
+    "sd": 0.0183
+   },
+   "n": 40
+  }
+ },
+ "large-v2": {
+  "zhtw": {
+   "p_zh": {
+    "mean": 0.8976,
+    "sd": 0.1588
+   },
+   "p_transcribe": {
+    "mean": 0.7846,
+    "sd": 0.1329
+   },
+   "p_translate": {
+    "mean": 0.2154,
+    "sd": 0.1329
+   },
+   "p_notimestamps": {
+    "mean": 0.7293,
+    "sd": 0.1076
+   },
+   "p_any_timestamp": {
+    "mean": 0.2686,
+    "sd": 0.1072
+   },
+   "p_ts_0.00": {
+    "mean": 0.1744,
+    "sd": 0.0898
+   },
+   "n": 40
+  },
+  "hokkien": {
+   "p_zh": {
+    "mean": 0.2781,
+    "sd": 0.2578
+   },
+   "p_transcribe": {
+    "mean": 0.6177,
+    "sd": 0.1904
+   },
+   "p_translate": {
+    "mean": 0.3823,
+    "sd": 0.1904
+   },
+   "p_notimestamps": {
+    "mean": 0.6944,
+    "sd": 0.0815
+   },
+   "p_any_timestamp": {
+    "mean": 0.3026,
+    "sd": 0.0817
+   },
+   "p_ts_0.00": {
+    "mean": 0.1657,
+    "sd": 0.0835
+   },
+   "n": 40
+  },
+  "hakka": {
+   "p_zh": {
+    "mean": 0.8186,
+    "sd": 0.1194
+   },
+   "p_transcribe": {
+    "mean": 0.5939,
+    "sd": 0.1318
+   },
+   "p_translate": {
+    "mean": 0.4061,
+    "sd": 0.1318
+   },
+   "p_notimestamps": {
+    "mean": 0.8035,
+    "sd": 0.0987
+   },
+   "p_any_timestamp": {
+    "mean": 0.1962,
+    "sd": 0.0987
+   },
+   "p_ts_0.00": {
+    "mean": 0.1935,
+    "sd": 0.0972
+   },
+   "n": 40
+  },
+  "en": {
+   "p_zh": {
+    "mean": 0.0017,
+    "sd": 0.0039
+   },
+   "p_transcribe": {
+    "mean": 0.5122,
+    "sd": 0.1808
+   },
+   "p_translate": {
+    "mean": 0.4878,
+    "sd": 0.1808
+   },
+   "p_notimestamps": {
+    "mean": 0.7005,
+    "sd": 0.0946
+   },
+   "p_any_timestamp": {
+    "mean": 0.2957,
+    "sd": 0.0946
+   },
+   "p_ts_0.00": {
+    "mean": 0.1943,
+    "sd": 0.088
+   },
+   "n": 40
+  }
+ },
+ "whisper-large-v2-nan-tw-only-char": {
+  "zhtw": {
+   "p_zh": {
+    "mean": 0.9998,
+    "sd": 0.0004
+   },
+   "p_transcribe": {
+    "mean": 0.9999,
+    "sd": 0.0001
+   },
+   "p_translate": {
+    "mean": 0.0001,
+    "sd": 0.0001
+   },
+   "p_notimestamps": {
+    "mean": 0.9997,
+    "sd": 0.0005
+   },
+   "p_any_timestamp": {
+    "mean": 0.0003,
+    "sd": 0.0005
+   },
+   "p_ts_0.00": {
+    "mean": 0.0001,
+    "sd": 0.0001
+   },
+   "n": 40
+  },
+  "hokkien": {
+   "p_zh": {
+    "mean": 0.9983,
+    "sd": 0.0056
+   },
+   "p_transcribe": {
+    "mean": 1.0,
+    "sd": 0.0
+   },
+   "p_translate": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "p_notimestamps": {
+    "mean": 0.9998,
+    "sd": 0.0004
+   },
+   "p_any_timestamp": {
+    "mean": 0.0002,
+    "sd": 0.0004
+   },
+   "p_ts_0.00": {
+    "mean": 0.0001,
+    "sd": 0.0003
+   },
+   "n": 40
+  },
+  "hakka": {
+   "p_zh": {
+    "mean": 0.9989,
+    "sd": 0.0008
+   },
+   "p_transcribe": {
+    "mean": 0.9998,
+    "sd": 0.0001
+   },
+   "p_translate": {
+    "mean": 0.0002,
+    "sd": 0.0001
+   },
+   "p_notimestamps": {
+    "mean": 0.9997,
+    "sd": 0.0005
+   },
+   "p_any_timestamp": {
+    "mean": 0.0003,
+    "sd": 0.0005
+   },
+   "p_ts_0.00": {
+    "mean": 0.0003,
+    "sd": 0.0005
+   },
+   "n": 40
+  },
+  "en": {
+   "p_zh": {
+    "mean": 0.248,
+    "sd": 0.3324
+   },
+   "p_transcribe": {
+    "mean": 0.9969,
+    "sd": 0.0055
+   },
+   "p_translate": {
+    "mean": 0.0031,
+    "sd": 0.0055
+   },
+   "p_notimestamps": {
+    "mean": 0.9947,
+    "sd": 0.0092
+   },
+   "p_any_timestamp": {
+    "mean": 0.0052,
+    "sd": 0.009
+   },
+   "p_ts_0.00": {
+    "mean": 0.0032,
+    "sd": 0.0067
+   },
+   "n": 40
+  }
+ }
+}

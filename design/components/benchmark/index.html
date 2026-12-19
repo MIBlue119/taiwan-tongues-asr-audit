@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>辨識實測｜Taiwan Tongues ASR CE 獨立查核</title>
+<style>html{color-scheme:light dark}body{margin:0;background:#fafaf7;color:#1d1d1b;font:16px/1.7 "Noto Sans TC","PingFang TC","Noto Sans CJK TC",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{background:#141412;color:#ecebe6}}
+main{max-width:880px;margin:auto;padding:0 clamp(16px,4vw,32px)}
+@media print{body{background:white}main{padding:0}}
+/* The host can supply --bg, --fg, --muted, --acc, --code and --line. */
+.ta-figure,.ta-badge,.ta-limit {
+  --ta-paper:var(--bg,#fafaf7);--ta-ink:var(--fg,#1d1d1b);--ta-muted:var(--muted,#555853);
+  --ta-red:var(--acc,#9a3412);--ta-blue:#145667;--ta-faint:#d9e8e8;--ta-rust:#f6e5d6;
+  --ta-line:var(--line,#d8d9d3);--ta-wash:var(--code,#f0f0e9);
+}
+@media(prefers-color-scheme:dark){
+  .ta-figure,.ta-badge,.ta-limit {
+    --ta-paper:var(--bg,#141412);--ta-ink:var(--fg,#ecebe6);--ta-muted:var(--muted,#b6b8b2);
+    --ta-red:var(--acc,#fb923c);--ta-blue:#8fd6e1;--ta-faint:#223e44;--ta-rust:#46291c;
+    --ta-line:var(--line,#42433d);--ta-wash:var(--code,#252520);
+  }
+}
+.ta-figure,.ta-figure *,.ta-limit,.ta-badge {box-sizing:border-box}
+.ta-figure {container:ta / inline-size; margin:2em 0; padding:1.1em 0 .9em;
+  border-top:2px solid var(--ta-ink);border-bottom:1px solid var(--ta-ink);
+  color:var(--ta-ink);background:var(--ta-paper);line-height:1.65;font-size:1rem;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-break:strict}
+.ta-figure figcaption{margin-bottom:1.25em}
+.ta-figure strong,.ta-figure b {font-weight:700}
+.ta-figure .ta-title{display:block;font-size:clamp(1.28rem,3cqi,1.65rem);line-height:1.4;
+  font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;text-wrap:balance}
+.ta-figure .ta-kicker{display:flex;align-items:center;gap:.75em;font-size:.85rem;color:var(--ta-red);
+  font-weight:700;letter-spacing:.07em;margin-bottom:.6em}
+.ta-kicker:before{content:"";width:1.6em;border-top:3px solid}
+.ta-figure p{margin:.45em 0;max-width:45em}
+.ta-figure .ta-note,.ta-figure small,.ta-figure .ta-source,.ta-figure .ta-scale{
+  color:var(--ta-muted);font-size:.89rem;line-height:1.6}
+.ta-figure .ta-source{margin-top:1.1em}
+.ta-figure .ta-sub{margin:1.45em 0 .55em;line-height:1.45;font-size:1.08em;font-weight:700}
+.ta-figure .ta-red{color:var(--ta-red)}
+.ta-figure .ta-blue{color:var(--ta-blue)}
+.ta-figure .ta-num{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;white-space:nowrap;letter-spacing:-.035em}
+.ta-figure a{color:var(--ta-red);text-underline-offset:.21em}
+.ta-figure details{font-size:.93rem;color:var(--ta-ink);border-top:1px solid var(--ta-line);margin:1.2em 0 0}
+.ta-figure summary{padding:.65em .3em;cursor:pointer;color:var(--ta-blue);font-weight:700;min-height:44px}
+.ta-figure :focus-visible{outline:3px solid var(--ta-red);outline-offset:2px}
+.ta-figure table{display:table;width:100%;table-layout:fixed;border-collapse:collapse;font-size:.91rem;margin:.6em 0 1em}
+.ta-figure caption{text-align:left;padding-bottom:.6em;font-weight:700}
+.ta-figure th,.ta-figure td{border:0;border-bottom:1px solid var(--ta-line);padding:.58em .45em;
+  text-align:left;vertical-align:top;background:none;line-height:1.5}
+.ta-figure thead th{background:var(--ta-wash)}
+.ta-figure tbody th{font-weight:500}
+.ta-figure .ta-table-num{text-align:right}
+.ta-figure .ta-block{margin-top:1em;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-figure .ta-between{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15em .8em}
+.ta-line,.ta-interval,.ta-file{display:grid;align-items:center;column-gap:1em;min-height:2.6em;
+  grid-template-columns:12em minmax(0,1fr) 4.3em}
+.ta-line>:last-child,.ta-file>:last-child,.ta-interval>:last-child{text-align:right}
+.ta-figure .ta-scale{display:flex;justify-content:space-between;margin:.15em 0 .6em}
+.ta-track,.ta-strip{display:block;position:relative;color:var(--ta-blue);height:1.85em}
+.ta-track:before{content:"";position:absolute;inset:50% 0 auto;border-top:1px solid var(--ta-line)}
+.ta-track i,.ta-strip i,.ta-stack i {display:block;position:absolute}
+.ta-track .ta-band{inset-block:0;border-inline:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-track .ta-child{border-color:var(--ta-red);border-inline-style:dashed;background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-dot{width:.72em;height:.72em;left:var(--x);top:50%;transform:translate(-50%,-50%);border-radius:50%;background:currentColor;border:2px solid currentColor}
+.ta-interval .ta-track{background:linear-gradient(to right,var(--ta-line) 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--ta-line)}
+.ta-track .ta-ci{top:50%;height:.65em;transform:translateY(-50%);border-inline:2px solid}
+.ta-ci:before{content:"";position:absolute;top:50%;left:-2px;right:-2px;border-top:2px solid;transform:translateY(-50%)}
+.ta-subject .ta-track,.ta-subject{color:var(--ta-red);font-weight:700}
+.ta-subject .ta-dot,.ta-control .ta-dot{border-radius:0;transform:translate(-50%,-50%) rotate(45deg)}
+.ta-control .ta-dot{color:var(--ta-red)}
+.ta-figure .ta-key{display:flex;gap:.4em 1.4em;flex-wrap:wrap;margin-bottom:1.2em;font-size:.91rem}
+.ta-key span{display:inline-flex;align-items:center;gap:.55em}
+.ta-key span:before{content:"";display:inline-block;width:1.4em;height:.85em;
+  border:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-key .ta-hatch:before{border:1px dashed var(--ta-red);background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-figure .ta-flow{display:flex;gap:1.4em;align-items:start;margin:.8em 0}
+.ta-flow div{flex:1;position:relative}
+.ta-flow div+div:before{content:"›";position:absolute;left:-.85em;top:0;font-size:1.15em;color:var(--ta-muted)}
+.ta-flow b{display:block;font-size:1.38rem;color:var(--ta-blue);line-height:1.25}
+.ta-flow small{display:block;margin-top:.25em}
+.ta-stack,.ta-strip{height:.68em;background:var(--ta-wash)}
+.ta-stack{display:flex;position:relative;height:1.65em;margin:.9em 0}
+.ta-stack i{position:static;border-right:2px solid var(--ta-paper)}
+.ta-stack .ta-hf,.ta-strip i,.ta-figure .ta-hf .ta-strip i{background:var(--ta-blue)}
+.ta-stack .ta-voice,.ta-voice .ta-strip i{background:var(--ta-red)}
+.ta-stack .ta-other{background:repeating-linear-gradient(120deg,var(--ta-muted) 0 1px,transparent 1px 5px)}
+.ta-strip i{height:100%;left:0;top:0}
+.ta-file{grid-template-columns:minmax(13em,1fr) minmax(4em,.9fr) 4em;font-size:.92rem;padding:.4em 0;border-bottom:1px solid var(--ta-line);line-height:1.45}
+.ta-file .ta-strip{height:.47em}
+.ta-other .ta-strip i{background:var(--ta-muted)}
+.ta-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
+.ta-groups b{display:block;margin:.15em 0;font-size:1.28rem}
+.ta-groups small{display:block}
+.ta-figure .ta-warning,.ta-limit{padding:.78em 1em;background:var(--ta-wash);border-left:4px solid var(--ta-red);color:var(--ta-ink);margin:.85em 0}
+.ta-limit strong,.ta-warning strong{color:var(--ta-red)}
+.ta-figure .ta-interval{grid-template-columns:11.3em minmax(0,1fr) 11.5em;margin-top:.32em}
+.ta-interval small{display:block;font-weight:400}
+.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{grid-column:2;text-align:left}
+.ta-figure .ta-missing{color:var(--ta-muted);font-size:.91rem;font-weight:400}
+.ta-figure .ta-cost{margin:1em 0}
+.ta-cost .ta-strip{height:.95em;margin-top:.4em}
+.ta-figure .ta-ref{margin-top:1.6em;border-top:2px dashed var(--ta-red);padding-top:.85em}
+.ta-ref .ta-strip i{border:2px solid var(--ta-red);background:repeating-linear-gradient(120deg,var(--ta-red) 0 2px,transparent 2px 6px)}
+.ta-figure .ta-big{font-size:clamp(1.55rem,4.5cqi,2.1rem);font-weight:700;line-height:1.3;color:var(--ta-blue)}
+.ta-figure .ta-events{padding:0;list-style:none;margin:0}
+.ta-events li{display:grid;grid-template-columns:9em 1fr;gap:1.55em;position:relative}
+.ta-events .ta-date{font-weight:600;font-size:.96rem;padding-top:.05em}
+.ta-when{padding:0 0 1.3em 1.5em;border-left:1px solid var(--ta-blue);position:relative}
+.ta-when:before{content:"";position:absolute;top:.48em;left:-.35em;width:.62em;height:.62em;background:var(--ta-blue);border-radius:50%}
+.ta-events .ta-reply .ta-when:before{background:var(--ta-paper);border:2px solid var(--ta-red);border-radius:0;transform:rotate(45deg);box-sizing:border-box}
+.ta-events .ta-reply .ta-date{color:var(--ta-red)}
+.ta-when small{display:block}
+.ta-when b{font-size:1.06em}
+.ta-figure .ta-grade{display:grid;grid-template-columns:9em 1fr;gap:1.1em;align-items:baseline;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-badge{display:inline-flex;gap:.45em;align-items:center;width:fit-content;padding:.13em .64em;
+  font:700 .9rem/1.65 "Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;white-space:nowrap;
+  border:1px solid currentColor;border-radius:3px;color:var(--ta-blue);vertical-align:baseline}
+.ta-badge:before{content:"";height:.6em;width:.6em;background:currentColor;border-radius:50%}
+.ta-badge[data-grade=strong]:before{border-radius:0;transform:rotate(45deg)}
+.ta-badge[data-grade=suggestive]{color:var(--ta-red)}
+.ta-badge[data-grade=suggestive]:before{clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}
+.ta-badge[data-grade=absent],.ta-badge[data-grade=unknown]{color:var(--ta-muted)}
+.ta-badge[data-grade=absent]:before{background:none;border:1.5px solid currentColor}
+.ta-badge[data-grade=unknown]{border-style:dashed}
+.ta-badge[data-grade=unknown]:before{border-radius:0;height:2px}
+@container ta (max-width:43rem){
+  .ta-interval,.ta-figure .ta-interval,.ta-line,.ta-file{grid-template-columns:minmax(0,1fr) auto;gap:.1em .6em;padding:.38em 0}
+  .ta-line .ta-track,.ta-file .ta-strip,.ta-interval .ta-track,.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{
+    grid-column:1/-1;grid-row:2}
+  .ta-figure .ta-line .ta-scale,.ta-figure .ta-interval .ta-scale{margin:0}
+  .ta-line,.ta-figure .ta-interval{min-height:0}
+  .ta-figure .ta-interval{grid-template-columns:1fr auto}
+  .ta-interval .ta-missing:empty{display:none}
+  .ta-file{gap:.45em}
+  .ta-groups{grid-template-columns:1fr;gap:.7em}
+  .ta-groups b{display:inline;margin-left:.4em;font-size:1.05em}
+  .ta-events li,.ta-figure .ta-grade{grid-template-columns:1fr;gap:.3em}
+  .ta-events .ta-date{padding-left:1.3em}
+  .ta-events .ta-when{margin-left:.4em;padding-left:.85em}
+  .ta-figure th,.ta-figure td{padding:.45em .26em}
+  .ta-figure .ta-flow{gap:1em}
+  .ta-flow div+div:before{left:-.66em}
+}
+@media(forced-colors:active){
+  .ta-figure .ta-dot,.ta-figure .ta-strip i,.ta-figure .ta-stack i,.ta-figure .ta-when:before{background:CanvasText}
+  .ta-figure .ta-band{border:1px solid CanvasText}
+  .ta-figure .ta-child{border-style:dashed}
+}
+@media print{
+  .ta-figure,.ta-badge,.ta-limit{--ta-ink:#111;--ta-paper:white;--ta-muted:#333;--ta-blue:#164554;--ta-red:#762908;
+    --ta-line:#bbb;--ta-wash:#f6f6f6;--ta-rust:#eee;--ta-faint:#ddd;print-color-adjust:exact}
+  .ta-figure{font-size:10pt;container-type:normal}
+  .ta-figure figcaption,.ta-figure .ta-sub{break-after:avoid}
+  .ta-figure tr,.ta-figure .ta-line,.ta-figure .ta-file,.ta-cost,.ta-interval,.ta-events li,.ta-grade,.ta-limit,.ta-panel{break-inside:avoid}
+  .ta-figure summary{display:none}
+  .ta-figure details:not([open])::details-content{display:block;content-visibility:visible}
+  .ta-figure details,.ta-figure details>*:not(summary){display:block}
+  .ta-figure details table{display:table}
+  .ta-figure .ta-repeat{display:none}
+}
+.ta-interval .ta-scale{position:relative;height:1.5em}
+.ta-interval .ta-scale span{position:absolute;transform:translateX(-50%)}
+.ta-interval .ta-scale span:first-child{left:0;transform:none}
+.ta-interval .ta-scale span:nth-child(2){left:25%}
+.ta-interval .ta-scale span:nth-child(3){left:50%}
+.ta-interval .ta-scale span:nth-child(4){left:75%}
+.ta-interval .ta-scale span:last-child{right:0;transform:none}
+.ta-figure .ta-line .ta-scale{font-size:.86rem}
+.ta-figure .ta-panel>.ta-between strong{font-size:1.12em}
+.ta-figure .ta-interval .ta-track{min-width:0}
+.ta-figure .ta-interval small{white-space:nowrap}
+@container ta (max-width:23rem){
+ .ta-figure .ta-interval{font-size:.92rem}
+ .ta-figure .ta-interval small{font-size:.83rem}
+}
+</style></head>
+<body><main><figure class="ta-figure ta-benchmark" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">辨識實測　／　示範測試集　·　期中結果</span>
+<strong class="ta-title">同一批錄音，四個模型各錯多少？</strong><p>國語、台語、客語按字計算錯誤率（CER），英語按詞計算（WER）。數值越低，辨識結果越接近參考文字。</p></figcaption>
+<p class="ta-note">點是整批錯誤率，橫線是 95% 信賴區間。◆ 代表數產署模型，● 代表其他模型。各圖刻度不同，請在同一語言內比較。</p><div class="ta-block ta-panel"><div class="ta-between"><strong>國語　CER</strong><span>測試集 N = 1,267 句</span></div><p class="ta-note">示範測試集與訓練集有重複的句子，分數未必能代表模型碰到新句子時的表現。</p><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:17.17563%;width:4.32405%"></i><i class="ta-dot" style="--x:19.27143%"></i></span>
+<span><b>7.71%</b><small>6.87%–8.60%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:39.58171%;width:14.07662%"></i><i class="ta-dot" style="--x:46.30431%"></i></span>
+<span><b>18.52%</b><small>15.83%–21.46%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:25.41688%;width:8.40341%"></i><i class="ta-dot" style="--x:29.33968%"></i></span>
+<span><b>11.74%</b><small>10.17%–13.53%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:17.77586%;width:5.90238%"></i><i class="ta-dot" style="--x:20.56901%"></i></span>
+<span><b>8.23%</b><small>7.11%–9.47%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>台語　CER</strong><span>測試集 N = 302 句</span></div><p class="ta-note">參考文字採台語漢字。即使意思相近，寫成華語也可能算錯。</p><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:48.35333%;width:36.77222%"></i><i class="ta-dot" style="--x:63.38251%"></i></span>
+<span><b>126.77%</b><small>96.71%–170.25%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:42.77355%;width:6.19945%"></i><i class="ta-dot" style="--x:45.78504%"></i></span>
+<span><b>91.57%</b><small>85.55%–97.95%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:30.33047%;width:6.52787%"></i><i class="ta-dot" style="--x:33.45627%"></i></span>
+<span><b>66.91%</b><small>60.66%–73.72%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:60.39753%;width:10.58224%"></i><i class="ta-dot" style="--x:65.48999%"></i></span>
+<span><b>130.98%</b><small>120.80%–141.96%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span><span>150%</span><span>200%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>客語　CER</strong><span>測試集 N = 50 句</span></div><div class="ta-warning"><strong>小樣本・全為合成語音</strong><br>只有 50 句，參考文字為華語，無法推估真人客語的辨識表現。</div><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:60.01511%;width:9.53496%"></i><i class="ta-dot" style="--x:64.86280%"></i></span>
+<span><b>64.86%</b><small>60.02%–69.55%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:32.10849%;width:6.47982%"></i><i class="ta-dot" style="--x:35.36585%"></i></span>
+<span><b>35.37%</b><small>32.11%–38.59%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:69.99259%;width:15.64581%"></i><i class="ta-dot" style="--x:77.05793%"></i></span>
+<span><b>77.06%</b><small>69.99%–85.64%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:62.01983%;width:9.19939%"></i><i class="ta-dot" style="--x:66.61585%"></i></span>
+<span><b>66.62%</b><small>62.02%–71.22%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>英語　WER</strong><span>測試集 N = 267 句</span></div><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:25.05722%;width:15.82407%"></i><i class="ta-dot" style="--x:32.46884%"></i></span>
+<span><b>12.99%</b><small>10.02%–16.35%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:30.27554%;width:15.02172%"></i><i class="ta-dot" style="--x:37.49497%"></i></span>
+<span><b>15.00%</b><small>12.11%–18.12%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:75.97819%;width:23.70290%"></i><i class="ta-dot" style="--x:87.55529%"></i></span>
+<span><b>35.02%</b><small>30.39%–39.87%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span><span class="ta-missing"></span><span class="ta-missing">待完成</span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div></div></div><p class="ta-note">各模型都使用相同解碼設定。依句子重抽 10,000 次估計區間。多辨識出的字詞也算錯，因此錯誤率可能超過 100%。</p><p class="ta-note">「待完成」表示缺少完整測試結果，不計分。</p><details class="ta-repeat"><summary>查看四語數值表</summary><table><caption>相同解碼設定下的錯誤率，客語為合成語音</caption><colgroup><col style="width:18%"><col style="width:30%"><col style="width:35%"><col style="width:17%"></colgroup><thead><tr><th scope="col">語言</th><th scope="col">模型</th><th scope="col">錯誤率與 95% 信賴區間</th><th scope="col">句數</th></tr></thead><tbody><tr><th scope="row">國語　CER</th><td>whisper-large-v2</td><td>7.71%<br>6.87%–8.60%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>18.52%<br>15.83%–21.46%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Breeze-ASR-26</td><td>11.74%<br>10.17%–13.53%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Breeze-ASR-25</td><td>8.23%<br>7.11%–9.47%</td><td>1,267</td></tr>
+<tr><th scope="row">台語　CER</th><td>whisper-large-v2</td><td>126.77%<br>96.71%–170.25%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>91.57%<br>85.55%–97.95%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Breeze-ASR-26</td><td>66.91%<br>60.66%–73.72%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Breeze-ASR-25</td><td>130.98%<br>120.80%–141.96%</td><td>302</td></tr>
+<tr><th scope="row">客語　CER</th><td>whisper-large-v2</td><td>64.86%<br>60.02%–69.55%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>35.37%<br>32.11%–38.59%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Breeze-ASR-26</td><td>77.06%<br>69.99%–85.64%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Breeze-ASR-25</td><td>66.62%<br>62.02%–71.22%</td><td>50</td></tr>
+<tr><th scope="row">英語　WER</th><td>whisper-large-v2</td><td>12.99%<br>10.02%–16.35%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>15.00%<br>12.11%–18.12%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Breeze-ASR-26</td><td>35.02%<br>30.39%–39.87%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Breeze-ASR-25</td><td>待完成</td><td>—</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　示範語料測試集，test/common。國語、台語與英語取自 Common Voice 22.0，客語由語音合成模型產生。</p>
+</figure></main></body></html>

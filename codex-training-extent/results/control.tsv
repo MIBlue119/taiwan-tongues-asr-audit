@@ -1,0 +1,2 @@
+seed	steps	lr	epsilon	labels	loss	nonzero	ordinary_overlap	mean_mel	sd_mel
+925	1	1e-05	1e-08	[[50263, 50359, 50363, 42220, 23105, 47593, 50053, 7587, 33010, 8726, 19424, 50257]]	10.305952072143555	51865	0	-0.4	0.15

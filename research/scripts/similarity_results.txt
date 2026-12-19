@@ -1,0 +1,90 @@
+## train_asr.py (HEAD) vs HF example
+hf/seq2seq_v4.31.0.py	token_ratio=0.875	tgt_tokens_matched=0.784	up_tokens_matched=0.989	tgt_tokens=5714	up_tokens=4530
+hf/seq2seq_v4.57.0.py	token_ratio=0.811	tgt_tokens_matched=0.751	up_tokens_matched=0.882	tgt_tokens=5714	up_tokens=4862
+hf/streaming_event.py	token_ratio=0.741	tgt_tokens_matched=0.680	up_tokens_matched=0.815	tgt_tokens=5714	up_tokens=4767
+hf/seq2seq_v4.31.0.py	ratio=0.689	tgt_in_up=0.632	up_in_tgt=0.845	tgt_lines=770	up_lines=519
+## train_asr.py (init 506bc68) vs HF example
+hf/seq2seq_v4.31.0.py	token_ratio=0.941	tgt_tokens_matched=0.894	up_tokens_matched=0.994	tgt_tokens=5034	up_tokens=4530
+hf/seq2seq_v4.31.0.py	ratio=0.742	tgt_in_up=0.719	up_in_tgt=0.866	tgt_lines=696	up_lines=519
+## CODE_OF_CONDUCT.md vs huggingface/transformers
+coc_hf.md	ratio=1.000	tgt_in_up=1.000	up_in_tgt=1.000	tgt_lines=97	up_lines=97
+## api/stt_streaming/src/** vs VoiceStreamAI (全 git 歷史中同名檔之最佳匹配)
+# asr/asr_factory.py
+blob 433291a3fa src/asr/asr_factory.py	ratio=0.333	tgt_in_up=0.227	up_in_tgt=0.500	tgt_lines=25	up_lines=11
+# asr/asr_interface.py
+blob f2b3a8218a src/asr/asr_interface.py	ratio=0.762	tgt_in_up=0.778	up_in_tgt=1.000	tgt_lines=13	up_lines=8
+# asr/faster_whisper_asr.py
+blob 96c475c72e src/asr/faster_whisper_asr.py	ratio=0.102	tgt_in_up=0.075	up_in_tgt=0.112	tgt_lines=265	up_lines=145
+# vad/vad_factory.py
+blob e20d3f99b2 src/vad/vad_factory.py	ratio=0.509	tgt_in_up=0.286	up_in_tgt=0.615	tgt_lines=36	up_lines=19
+# vad/vad_interface.py
+blob 61787e4f5d src/vad/vad_interface.py	ratio=1.000	tgt_in_up=1.000	up_in_tgt=1.000	tgt_lines=13	up_lines=13
+# vad/pyannote_vad.py
+blob 4f65c6705f src/vad/pyannote_vad.py	ratio=0.885	tgt_in_up=0.900	up_in_tgt=0.878	tgt_lines=51	up_lines=53
+# buffering_strategy/buffering_strategies.py
+blob aca1da599f src/buffering_strategy/buffering_strategies.py	ratio=0.533	tgt_in_up=0.417	up_in_tgt=0.743	tgt_lines=158	up_lines=82
+# buffering_strategy/buffering_strategy_factory.py
+blob 8d3f452507 src/buffering_strategy/buffering_strategy_factory.py	ratio=1.000	tgt_in_up=1.000	up_in_tgt=1.000	tgt_lines=32	up_lines=32
+# buffering_strategy/buffering_strategy_interface.py
+blob 0e884fbf42 src/buffering_strategy/buffering_strategy_interface.py	ratio=1.000	tgt_in_up=1.000	up_in_tgt=1.000	tgt_lines=24	up_lines=24
+# audio_utils.py
+blob 9ee4c7d32f src/audio_utils.py	ratio=0.889	tgt_in_up=0.947	up_in_tgt=0.947	tgt_lines=22	up_lines=23
+# client.py
+blob 3890acb017 src/client.py	ratio=0.639	tgt_in_up=0.538	up_in_tgt=0.854	tgt_lines=74	up_lines=45
+# main.py
+blob 0151d1fee6 src/main.py	ratio=0.322	tgt_in_up=0.202	up_in_tgt=0.638	tgt_lines=222	up_lines=82
+## 無同名上游檔者：對 VoiceStreamAI 全部 .py 歷史 blob 取最佳匹配
+# api/stt_streaming/src/utils.py
+blob 9f84599f80 src/asr/faster_whisper_asr.py	ratio=0.519	tgt_in_up=0.417	up_in_tgt=0.806	tgt_lines=265	up_lines=128
+# api/stt_streaming/src/vad/simple_vad.py
+blob 61787e4f5d src/vad/vad_interface.py	ratio=0.292	tgt_in_up=0.074	up_in_tgt=0.250	tgt_lines=35	up_lines=13
+# api/streaming_asr.py
+blob fdd1f8a6e9 src/buffering_strategy/buffering_strategies.py	ratio=0.045	tgt_in_up=0.037	up_in_tgt=0.059	tgt_lines=473	up_lines=155
+# api/file_asr.py
+blob fdd1f8a6e9 src/buffering_strategy/buffering_strategies.py	ratio=0.034	tgt_in_up=0.018	up_in_tgt=0.042	tgt_lines=738	up_lines=155
+# api/auth_api.py
+blob 229fdb1014 test/server/test_server.py	ratio=0.047	tgt_in_up=0.004	up_in_tgt=0.008	tgt_lines=275	up_lines=150
+# api/auth_shared.py
+blob 4f65c6705f src/vad/pyannote_vad.py	ratio=0.082	tgt_in_up=0.025	up_in_tgt=0.024	tgt_lines=45	up_lines=53
+# api/app.py
+blob a3b95d665a test/vad/test_pyannote_vad.py	ratio=0.050	tgt_in_up=0.027	up_in_tgt=0.034	tgt_lines=91	up_lines=70
+# api/punctuation.py
+blob fdd1f8a6e9 src/buffering_strategy/buffering_strategies.py	ratio=0.067	tgt_in_up=0.020	up_in_tgt=0.025	tgt_lines=173	up_lines=155
+# api/repetition.py
+blob b74efd9e40 src/buffering_strategy/buffering_strategy_factory.py	ratio=0.060	tgt_in_up=0.000	up_in_tgt=0.000	tgt_lines=94	up_lines=39
+# api/build.py
+blob 229fdb1014 test/server/test_server.py	ratio=0.025	tgt_in_up=0.007	up_in_tgt=0.032	tgt_lines=801	up_lines=150
+# cer.py
+blob 229fdb1014 test/server/test_server.py	ratio=0.055	tgt_in_up=0.008	up_in_tgt=0.016	tgt_lines=283	up_lines=150
+# evaluate_asr.py
+blob 229fdb1014 test/server/test_server.py	ratio=0.050	tgt_in_up=0.011	up_in_tgt=0.024	tgt_lines=333	up_lines=150
+## 基準線(noise floor)：與『同類但無關』腳本的相似度
+# train_asr.py vs 同 repo 姊妹範例(CTC、摘要；共用 HF 樣板) 與 第三方 Whisper 微調腳本
+hf/ctc_v4.31.0.py	token_ratio=0.476	tgt_tokens_matched=0.481	up_tokens_matched=0.471	tgt_tokens=5714	up_tokens=5836
+hf/summ_v4.31.0.py	token_ratio=0.432	tgt_tokens_matched=0.438	up_tokens_matched=0.426	tgt_tokens=5714	up_tokens=5870
+base_yeyu_finetune.py	token_ratio=0.086	tgt_tokens_matched=0.055	up_tokens_matched=0.189	tgt_tokens=5714	up_tokens=1675
+hf/ctc_v4.31.0.py	ratio=0.349	tgt_in_up=0.401	up_in_tgt=0.403	tgt_lines=770	up_lines=673
+hf/summ_v4.31.0.py	ratio=0.323	tgt_in_up=0.324	up_in_tgt=0.355	tgt_lines=770	up_lines=672
+base_yeyu_finetune.py	ratio=0.013	tgt_in_up=0.013	up_in_tgt=0.059	tgt_lines=770	up_lines=162
+# stt_streaming 各檔 vs 另一個無關的 Whisper 串流專案 (ufal/whisper_streaming)
+# asr/faster_whisper_asr.py
+base_ufal_server.py	ratio=0.034	tgt_in_up=0.027	up_in_tgt=0.058	tgt_lines=265	up_lines=148
+base_ufal_online.py	ratio=0.019	tgt_in_up=0.035	up_in_tgt=0.011	tgt_lines=265	up_lines=771
+# vad/pyannote_vad.py
+base_ufal_server.py	ratio=0.010	tgt_in_up=0.025	up_in_tgt=0.007	tgt_lines=51	up_lines=148
+base_ufal_online.py	ratio=0.017	tgt_in_up=0.000	up_in_tgt=0.000	tgt_lines=51	up_lines=771
+# buffering_strategy/buffering_strategies.py
+base_ufal_server.py	ratio=0.020	tgt_in_up=0.000	up_in_tgt=0.000	tgt_lines=158	up_lines=148
+base_ufal_online.py	ratio=0.039	tgt_in_up=0.008	up_in_tgt=0.001	tgt_lines=158	up_lines=771
+# client.py
+base_ufal_server.py	ratio=0.000	tgt_in_up=0.000	up_in_tgt=0.000	tgt_lines=74	up_lines=148
+base_ufal_online.py	ratio=0.017	tgt_in_up=0.031	up_in_tgt=0.003	tgt_lines=74	up_lines=771
+# main.py
+base_ufal_server.py	ratio=0.022	tgt_in_up=0.010	up_in_tgt=0.014	tgt_lines=222	up_lines=148
+base_ufal_online.py	ratio=0.014	tgt_in_up=0.016	up_in_tgt=0.004	tgt_lines=222	up_lines=771
+# utils.py
+base_ufal_server.py	ratio=0.015	tgt_in_up=0.013	up_in_tgt=0.029	tgt_lines=265	up_lines=148
+base_ufal_online.py	ratio=0.008	tgt_in_up=0.017	up_in_tgt=0.006	tgt_lines=265	up_lines=771
+# audio_utils.py
+base_ufal_server.py	ratio=0.012	tgt_in_up=0.053	up_in_tgt=0.007	tgt_lines=22	up_lines=148
+base_ufal_online.py	ratio=0.005	tgt_in_up=0.000	up_in_tgt=0.000	tgt_lines=22	up_lines=771

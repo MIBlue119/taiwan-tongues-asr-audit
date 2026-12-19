@@ -1,0 +1,66 @@
+url	status	repo	displayed_downloads
+https://huggingface.co/models?search=whisper-large-v2&sort=downloads	unavailable		
+https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2&sort=downloads	unavailable		
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2&sort=downloads	unavailable		
+https://huggingface.co/models?sort=downloads&search=whisper-large-v2	unavailable		
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	NbAiLab/whisper-large-sme	36
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	simonl0909/whisper-large-v2-cantonese	211
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	vumichien/whisper-large-v2-mix-jp	127
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	byoussef/whisper-large-v2-Ko	165
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-spanish	27
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	golesheed/whisper-native-elderly-9-dutch	40
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	unanam/finetuning_dog	9
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	unanam/whisper-large-dog	12
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	daisyyedda/whisper-large-v2-atcosim_corpus	16
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	ivrit-ai/faster-whisper-v2-d4	804
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	sagarchapara/whisper-small-tel	21
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	vumichien/whisper-large-v2-jp	14
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	mikr/whisper-large2-czech-cv11	7
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	mikr/whisper-large2-czech-cv11-v2	7
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	kpriyanshu256/whisper-large-v2-cy-500-32-1e-05	4
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	mikr/whisper-large2-hu-cv11	5
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	mikr/whisper-audio-concat-test	4
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	EdoAbati/whisper-large-v2-it	111
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	thomas0104/whisper_large_v2_nan_tw	8
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	thomas0104/whisper-large-v2-nan-tw-only-char	6
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	thomas0104/large_v2_nan_tw_so_short_30s	3
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-greek	16
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-french	24
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-german	8
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Apocalypse-19/whisper-large-odiya	3
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-italian	48
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Sandiago21/whisper-large-v2-german-2	13
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Jungwonchang/whisper_finetune_ksponspeech_partial	8
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Jungwonchang/whisper_finetune_ksponspeech_partial_40epoch	7
+https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2	web_index	Jungwonchang/whisper_finetune_ksponspeech_2000steps	3
+https://huggingface.co/api/models?search=whisper-large-v2&sort=downloads&limit=25	unavailable		
+https://huggingface.co/models?search=whisper-large-v2	web_index	chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2	245
+https://huggingface.co/models?search=whisper-large-v2	web_index	vokra/whisper-large-v2	33
+https://huggingface.co/models?search=whisper-large-v2	web_index	openai/whisper-large-v2	80.8k
+https://huggingface.co/models?search=whisper-large-v2	web_index	joey234/whisper-large-v2-vi	7
+https://huggingface.co/models?search=whisper-large-v2	web_index	geninhu/whisper-large-v2-vi	5
+https://huggingface.co/models?search=whisper-large-v2	web_index	vumichien/whisper-large-v2-jp	7
+https://huggingface.co/models?search=whisper-large-v2	web_index	jlondonobo/whisper-large-v2-pt	27
+https://huggingface.co/models?search=whisper-large-v2	web_index	geninhu/whisper-large-v2-multiset-vi	6
+https://huggingface.co/models?search=whisper-large-v2	web_index	hedronstone/whisper-large-v2-sw	5
+https://huggingface.co/models?search=whisper-large-v2	web_index	arpagon/whisper-large-v2-es	7
+https://huggingface.co/models?search=whisper-large-v2	web_index	Zaid/whisper-large-v2-ar-1000	
+https://huggingface.co/models?search=whisper-large-v2	web_index	Zaid/whisper-large-v2-ar	5
+https://huggingface.co/models?search=whisper-large-v2	web_index	simonl0909/whisper-large-v2-cantonese	224
+https://huggingface.co/models?search=whisper-large-v2	web_index	shripadbhat/whisper-large-v2-hindi	5
+https://huggingface.co/models?search=whisper-large-v2	web_index	anuragshas/whisper-large-v2-hi-v2	2
+https://huggingface.co/models?search=whisper-large-v2	web_index	pranay-j/whisper-large-v2-hindi	2
+https://huggingface.co/models?search=whisper-large-v2	web_index	Shiry/whisper-large-v2-he	6
+https://huggingface.co/models?search=whisper-large-v2	web_index	GeoffVdr/whisper-large-v2-nlcv11	3
+https://huggingface.co/models?search=whisper-large-v2	web_index	bardsai/whisper-large-v2-pl	14
+https://huggingface.co/models?search=whisper-large-v2	web_index	AymanMansour/whisper-large-v2-mgb2-non-frozen	
+https://huggingface.co/models?search=whisper-large-v2	web_index	anuragshas/whisper-large-v2-ml	2
+https://huggingface.co/models?search=whisper-large-v2	web_index	anuragshas/whisper-large-v2-pa-IN	3
+https://huggingface.co/models?search=whisper-large-v2	web_index	ethz-mtc/whisper-large-v2-de	3
+https://huggingface.co/models?search=whisper-large-v2	web_index	anuragshas/whisper-large-v2-as	4
+https://huggingface.co/models?search=whisper-large-v2	web_index	DrishtiSharma/whisper-large-v2-vietnamese	4
+https://huggingface.co/models?search=whisper-large-v2	web_index	sgangireddy/whisper-largev2-mls-es	4
+https://huggingface.co/models?search=whisper-large-v2	web_index	DrishtiSharma/whisper-large-v2-azerbaijani	12
+https://huggingface.co/models?search=whisper-large-v2	web_index	DrishtiSharma/whisper-large-v2-kk-v1	5
+https://huggingface.co/models?search=whisper-large-v2	web_index	DrishtiSharma/whisper-large-v2-ne-NP-v1	4
+https://huggingface.co/models?search=whisper-large-v2	web_index	sgangireddy/whisper-largev2-mls-fr	3

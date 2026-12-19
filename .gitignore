@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+cache/
+*.safetensors
+*.pt
+*.bin
+*.arrow
+codex-script-vs-model/mini/
+codex-training-extent/work/
+site/dist/assets/audio/
+node_modules/
+.wrangler/
+site/dist/

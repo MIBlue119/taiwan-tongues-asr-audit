@@ -1,0 +1,10 @@
+{
+  "grades":[
+    {"key":"confirmed","label":"確證","definition":"可直接核對紀錄或重算數值。","example":"逐值比對後，數產署兩版模型的對應權重相同。"},
+    {"key":"strong","label":"強證據","definition":"數項檢查指向同一解釋，仍有其他可能。","example":"設定檔與權重變化都支持模型源自 Whisper large-v2 系列。"},
+    {"key":"suggestive","label":"提示","definition":"觀察到線索，仍需其他證據驗證。","example":"繁簡字的更新方向有差異，可能與訓練文字有關。"},
+    {"key":"absent","label":"未發現證據","definition":"已檢查的範圍內，未找到支持該說法的證據。","example":"受測的公開候選中，未找到數產署直接沿用特定微調版的證據。"},
+    {"key":"unknown","label":"無法判定","definition":"缺少必要資料，或現有方法無法區分不同解釋。","example":"只看最後的權重，無法推算實際用過幾小時的不重複錄音。"}
+  ],
+  "limit":{"title":"還有哪些資料查不到？","gap":"FormoSpeech 客語模型的原始權重須申請授權，本次未取得。","checked":"我們比對了 ouob 公開的第三方轉檔，無法確認轉檔前後完全一致。","need":"若要確認原版與數產署模型的關係，仍需取得原始權重，逐層比對。"}
+}

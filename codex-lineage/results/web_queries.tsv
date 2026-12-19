@@ -1,0 +1,40 @@
+group	query
+0	site:huggingface.co "taiwanese" "whisper-large-v2" -site:huggingface.co/datasets
+0	site:huggingface.co "taigi" "large-v2" whisper
+0	site:huggingface.co "nan-tw" "large-v2" taiwanese
+0	site:huggingface.co "minnan" whisper large v2 ASR
+1	site:huggingface.co "hokkien" "large-v2" whisper Taiwan
+1	site:huggingface.co "hakka" "large-v2" whisper
+1	site:huggingface.co "hak" "whisper" large-v2 ASR 客家
+1	site:huggingface.co "formosan" whisper ASR taiwan
+2	site:huggingface.co "zh-TW" large-v2 whisper ASR Taiwan
+2	site:huggingface.co "tw" "code-switching" whisper-large-v2
+2	site:huggingface.co "whisper-large-v2" Traditional Chinese Taiwan Mandarin fine-tuned
+2	site:huggingface.co "whisper-large-v2" 台湾 國台語 中文 台灣 華語 語音辨識
+3	site:huggingface.co Taiwan Mobile 台灣大哥大 whisper ASR 台灣 多語
+3	site:huggingface.co "TWM" ASR Taiwan Whisper
+3	site:huggingface.co "myvoca" ASR 台灣大哥大 長問
+3	site:huggingface.co ASR "Speech" Chimes AI 台灣 台語 長問科技 語音辨識 Whisper
+4	site:huggingface.co ASR 台語 台灣 whisper "NTUT" 廖元甫
+4	site:huggingface.co 台語 辨識 whisper NTU NTNU "large-v2"
+4	site:huggingface.co "Whisper" "Academia Sinica" 台灣 國語 辨識 ASR Taiwan
+4	site:huggingface.co "Whisper" "NYCU" Taigi ASR Whisper Taiwan large-v2
+5	site:huggingface.co "Taigi" Whisper CT2 Breeze ASR CTranslate2 faster-whisper
+5	site:huggingface.co "Breeze-ASR-25" "ct2"  faster-whisper
+5	site:huggingface.co "Taiwan-Tongues-ASR" conversion "Whisper" model
+5	site:huggingface.co Taiwanese Hakka ASR faster whisper ct2 FormoSpeech v2
+6	site:huggingface.co "whisper-large-v2" "common_voice" zh_tw whisper JacobLinCool
+6	site:huggingface.co "whisper-large-v2" "TAT" Gordon119 cathyi lora 台語
+6	site:huggingface.co "whisper" "Jobaula" taigi Hokkien
+6	site:huggingface.co "large-v2" Taiwan cathyi EricChang ASR
+7	site:huggingface.co "openai/whisper-large-v2" fine-tuned Mandarin Chinese Cantonese ASR large v2 popular
+7	site:huggingface.co "whisper-large-v2" popular fine tuned korean japanese Thai multiple languages large-v2
+7	site:huggingface.co "openai/whisper-large-v2" whisper large v2 finetune chinese Hong Kong speech asr Cantonese faster-whisper
+8	site:huggingface.co "whisper-large-v2" 台灣 中英夾雜 中文 混合語音 中文台語 翻譯
+8	site:huggingface.co "Taiwanese Mandarin" "whisper" Taiwan speech ASR code-switching large-v2 -Breeze
+8	site:huggingface.co "whisper-large-v2" 台灣語音轉文字 台語 識別 ASR  Taiwanese Whisper 台灣腔
+8	site:huggingface.co "faster-whisper-large-v2" "zh-TW" Taiwan
+9	"Taiwan-Tongues-ASR-CE" "Breeze" 抄襲 權重 訓練 台灣大哥大
+9	"數產署" "Whisper" 權重 3000萬 台灣大哥大 訓練 語音辨識 PTT Threads
+9	site:github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE/issues 微調 權重 資料來源
+9	site:threads.com "數產署" 語音辨識 Whisper 抄襲 模型 權重

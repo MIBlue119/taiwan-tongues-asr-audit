@@ -1,0 +1,5 @@
+source	file	sha256	bytes
+https://huggingface.co/EricChang/openai-whisper-large-v2-Lora/commit/bc4e828756f2720df59d43244fbc2d83aa0953b1	model.safetensors	57a1ba2a82c093cabff2541409ae778c97145378b9ddfa722763cb1cb8f9020b	6173370152
+https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/commit/906050b4c56a44c1d3f16013eda50870d8382170	model.bin	2717d6523ece56561eac975d080e3d8d9e42dfb857de77f4c4a9c26069e48fce	1558764253
+https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/commit/57652563066887d96898cce3f57e1d5bf61b8960	model.bin	9c4b0ef7b12fb0055ad313deb891dc6d1532cbd65145f3054557818d67b86aaf	3086913037
+https://huggingface.co/shooding/taiwan-breeze-asr-26/commit/4fa41c69d0df5ff82a9b38851908ce4123ddc8df	model.bin	a563e6cedcbb2c0b4940b50372be7ef5bc6f167abcc7491b8d3a5184a02a1008	3086913037

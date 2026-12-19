@@ -1,0 +1,557 @@
+{
+ "repo": "adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0",
+ "createdAt": "2025-10-01T07:55:06.000Z",
+ "lastModified": "2026-12-16T09:30:56.000Z",
+ "sha": "377a5ad846a925b37caea7e4f3973181b76671d0",
+ "gated": false,
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "zh",
+   "nan",
+   "hak",
+   "en"
+  ],
+  "base_model": "openai/whisper-large-v2",
+  "pipeline_tag": "automatic-speech-recognition",
+  "tags": [
+   "dginfra",
+   "whisper",
+   "taiwanese",
+   "hakka",
+   "ctranslate2",
+   "faster-whisper"
+  ]
+ },
+ "tags": [
+  "dginfra",
+  "whisper",
+  "taiwanese",
+  "hakka",
+  "ctranslate2",
+  "faster-whisper",
+  "automatic-speech-recognition",
+  "zh",
+  "nan",
+  "hak",
+  "en",
+  "base_model:openai/whisper-large-v2",
+  "base_model:finetune:openai/whisper-large-v2",
+  "license:apache-2.0",
+  "region:us"
+ ],
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "lfs_sha256": null,
+   "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+  },
+  {
+   "path": "LICENSE",
+   "size": 11354,
+   "lfs_sha256": null,
+   "blob_id": "ebd2032d9b740ceaff1581ad486c7e3327ce4e20"
+  },
+  {
+   "path": "README.md",
+   "size": 3442,
+   "lfs_sha256": null,
+   "blob_id": "b5d567cd4c8f588fdbfb3659240a956ee18076ae"
+  },
+  {
+   "path": "config.json",
+   "size": 2796,
+   "lfs_sha256": null,
+   "blob_id": "346bb8684801a61c15ce82bcb80c29a63c2d1f94"
+  },
+  {
+   "path": "model.bin",
+   "size": 3086913037,
+   "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00",
+   "blob_id": "d036aa3fe984dc4c094638e522ddbf70c864df30"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 339,
+   "lfs_sha256": null,
+   "blob_id": "91876762a536a746d268353c5cba57286e76b058"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 2480466,
+   "lfs_sha256": null,
+   "blob_id": "1e95340ff836fad1b5932e800fb7b8c5e6d78a74"
+  },
+  {
+   "path": "vocabulary.json",
+   "size": 1068103,
+   "lfs_sha256": null,
+   "blob_id": "4f1403081291fea94e565ed322786d6e7d89246d"
+  }
+ ],
+ "refs": {
+  "tags": [],
+  "branches": [
+   {
+    "name": "main",
+    "ref": "refs/heads/main",
+    "targetCommit": "377a5ad846a925b37caea7e4f3973181b76671d0"
+   }
+  ],
+  "converts": []
+ },
+ "commits": [
+  {
+   "id": "377a5ad846a925b37caea7e4f3973181b76671d0",
+   "date": "2026-12-16T09:30:56.000Z",
+   "title": "Relicense from TRAIL v0.1 to Apache License 2.0 (#2)",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 11354,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 3442,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "46b5eb7ee167ac2fd06cfe02f40e8fac416e5086",
+   "date": "2026-07-11T14:15:55.000Z",
+   "title": "Update README: clarify inference-only role, add v1.0 version info and training script link (#1)",
+   "authors": [
+    "ospo-adi",
+    "ArcherHsieh"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8579,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 3437,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "e120b3f22d8604246d3530089cd56fafe3afe445",
+   "date": "2026-01-02T03:24:00.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8579,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2684,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "fe9e65b2c62f1c006410193992645e3b9b687599",
+   "date": "2025-12-22T08:27:50.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "ospo-adi"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8579,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2671,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "78c321e3fee56d95ffaad105782e924a45dce94a",
+   "date": "2025-10-21T10:01:53.000Z",
+   "title": "Update LICENSE",
+   "authors": [
+    "ospo-adi"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8579,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2656,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "d2b85705083c2ebccc9113e1ba407f3e2a1ecbb7",
+   "date": "2025-10-03T09:33:18.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8744,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2656,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "88dd5e339e7b27212dfac59f3c2a17ca2a8593d6",
+   "date": "2025-10-03T09:27:31.000Z",
+   "title": "Upload LICENSE",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 8744,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2570,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "1e9418fc6253a7308be830d4fb0a3968d59bc5ef",
+   "date": "2025-10-03T07:03:04.000Z",
+   "title": "Create README.md",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2570,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "d7f1af144a6ff842e8ace2333077e2a5aac98380",
+   "date": "2025-10-01T08:35:22.000Z",
+   "title": "upload",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086913037,
+     "lfs_sha256": "69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480466,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068103,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "c4ee836ab56f3ad7487dd53860637ef171ba23e4",
+   "date": "2025-10-01T07:55:06.000Z",
+   "title": "initial commit",
+   "authors": [
+    "suanan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    }
+   ]
+  }
+ ]
+}

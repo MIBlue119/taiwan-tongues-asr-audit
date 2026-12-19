@@ -1,0 +1,95 @@
+{
+ "a": "Systran/faster-whisper-large-v2",
+ "base": "openai/whisper-large-v2",
+ "dtype_a": "float16",
+ "dtype_base": "float32",
+ "base_rounded_to_fp16": true,
+ "n_tensors_a": 1260,
+ "n_tensors_base": 1259,
+ "n_compared": 1259,
+ "not_in_base": [
+  "proj_out.weight"
+ ],
+ "not_in_a": [],
+ "shape_mismatch": [],
+ "summary": {
+  "dec_pos_embed": {
+   "n_tensors": 1,
+   "n_params": 573440,
+   "n_identical": 1,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "decoder.embed_positions.weight",
+   "frac_elements_changed": 0.0
+  },
+  "decoder": {
+   "n_tensors": 770,
+   "n_params": 839559680,
+   "n_identical": 770,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "decoder.layer_norm.bias",
+   "frac_elements_changed": 0.0
+  },
+  "enc_frontend": {
+   "n_tensors": 5,
+   "n_params": 7144960,
+   "n_identical": 5,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "encoder.conv1.bias",
+   "frac_elements_changed": 0.0
+  },
+  "encoder": {
+   "n_tensors": 482,
+   "n_params": 629639680,
+   "n_identical": 482,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "encoder.layer_norm.bias",
+   "frac_elements_changed": 0.0
+  },
+  "tok_embed": {
+   "n_tensors": 1,
+   "n_params": 66387200,
+   "n_identical": 1,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "decoder.embed_tokens.weight",
+   "frac_elements_changed": 0.0
+  },
+  "ALL": {
+   "n_tensors": 1259,
+   "n_params": 1543304960,
+   "n_identical": 1259,
+   "frac_tensors_identical": 1.0,
+   "pooled_rel_delta": 0.0,
+   "mean_rel_delta": 0.0,
+   "median_rel_delta": 0.0,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 0.0,
+   "argmax_rel_delta": "decoder.embed_positions.weight",
+   "frac_elements_changed": 0.0
+  }
+ }
+}

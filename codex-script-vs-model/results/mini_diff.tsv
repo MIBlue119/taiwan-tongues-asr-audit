@@ -1,0 +1,105 @@
+file	key	small	trained_small	release	trained_matches_release
+config.json	_name_or_path	"""openai/whisper-small"""	∅	"""openai/whisper-large-v2"""	False
+config.json	activation_dropout	0.0	0.0	0.0	True
+config.json	activation_function	"""gelu"""	"""gelu"""	"""gelu"""	True
+config.json	apply_spec_augment	∅	false	true	False
+config.json	architectures	"[""WhisperForConditionalGeneration""]"	"[""WhisperForConditionalGeneration""]"	"[""WhisperForConditionalGeneration""]"	True
+config.json	attention_dropout	0.0	0.0	0.0	True
+config.json	begin_suppress_tokens	[220,50257]	null	[220,50257]	False
+config.json	bos_token_id	50257	50257	50257	True
+config.json	classifier_proj_size	∅	256	256	True
+config.json	d_model	768	768	1280	False
+config.json	decoder_attention_heads	12	12	20	False
+config.json	decoder_ffn_dim	3072	3072	5120	False
+config.json	decoder_layerdrop	0.0	0.0	0.0	True
+config.json	decoder_layers	12	12	32	False
+config.json	decoder_start_token_id	50258	50258	50258	True
+config.json	dropout	0.0	0.0	0.1	False
+config.json	dtype	∅	"""float32"""	∅	False
+config.json	encoder_attention_heads	12	12	20	False
+config.json	encoder_ffn_dim	3072	3072	5120	False
+config.json	encoder_layerdrop	0.0	0.0	0.0	True
+config.json	encoder_layers	12	12	32	False
+config.json	eos_token_id	50257	50257	50257	True
+config.json	forced_decoder_ids	[[1,50259],[2,50359],[3,50363]]	null	null	True
+config.json	init_std	0.02	0.02	0.02	True
+config.json	is_encoder_decoder	true	true	true	True
+config.json	mask_feature_length	∅	10	64	False
+config.json	mask_feature_min_masks	∅	0	0	True
+config.json	mask_feature_prob	∅	0.0	0.1	False
+config.json	mask_time_length	∅	10	10	True
+config.json	mask_time_min_masks	∅	2	2	True
+config.json	mask_time_prob	∅	0.05	0.3	False
+config.json	max_length	448	null	448	False
+config.json	max_source_positions	1500	1500	1500	True
+config.json	max_target_positions	448	448	448	True
+config.json	median_filter_width	∅	7	7	True
+config.json	model_type	"""whisper"""	"""whisper"""	"""whisper"""	True
+config.json	num_hidden_layers	12	12	32	False
+config.json	num_mel_bins	80	80	80	True
+config.json	pad_token_id	50257	50257	50257	True
+config.json	scale_embedding	false	false	false	True
+config.json	suppress_tokens	86 sha256=1779e6e656942fbf41f7a4461ca7ba6508ff9487e9a82a43982ff9d329e0c882	∅	∅	True
+config.json	torch_dtype	"""float32"""	∅	"""float16"""	False
+config.json	transformers_version	"""4.27.0.dev0"""	"""4.57.3"""	"""4.36.2"""	False
+config.json	use_cache	true	false	true	False
+config.json	use_weighted_layer_sum	∅	false	false	True
+config.json	vocab_size	51865	51865	51865	True
+generation_config.json	alignment_heads	[[5,3],[5,9],[8,0],[8,4],[8,7],[8,8],[9,0],[9,7],[9,9],[10,5]]	[[5,3],[5,9],[8,0],[8,4],[8,7],[8,8],[9,0],[9,7],[9,9],[10,5]]	[[10,12],[13,17],[16,11],[16,12],[16,13],[17,15],[17,16],[18,4],[18,11],[18,19],[19,11],[21,2],[21,3],[22,3],[22,9],[22,12],[23,5],[23,7],[23,13],[25,5],[26,1],[26,12],[27,15]]	False
+generation_config.json	begin_suppress_tokens	[220,50257]	[220,50257]	[220,50257]	True
+generation_config.json	bos_token_id	50257	50257	50257	True
+generation_config.json	decoder_start_token_id	50258	50258	50258	True
+generation_config.json	eos_token_id	50257	50257	50257	True
+generation_config.json	forced_decoder_ids	[[1,null],[2,50359]]	[[1,null],[2,50359]]	[[1,null],[2,50359]]	True
+generation_config.json	is_multilingual	true	true	true	True
+generation_config.json	lang_to_id	99 sha256=b578da8dfb23f99e84ce24f725eae21666abef1fcf4077312901cd35e84f7873	99 sha256=b578da8dfb23f99e84ce24f725eae21666abef1fcf4077312901cd35e84f7873	99 sha256=b578da8dfb23f99e84ce24f725eae21666abef1fcf4077312901cd35e84f7873	True
+generation_config.json	max_initial_timestamp_index	50	50	50	True
+generation_config.json	max_length	448	448	448	True
+generation_config.json	no_timestamps_token_id	50363	50363	50363	True
+generation_config.json	pad_token_id	50257	50257	50257	True
+generation_config.json	prev_sot_token_id	50361	50361	50361	True
+generation_config.json	return_timestamps	false	false	false	True
+generation_config.json	suppress_tokens	88 sha256=9bd51f975f666d8bbfece08af022de1b6d82feb2e604b87823dbd5ad4ae79d8d	88 sha256=9bd51f975f666d8bbfece08af022de1b6d82feb2e604b87823dbd5ad4ae79d8d	88 sha256=9bd51f975f666d8bbfece08af022de1b6d82feb2e604b87823dbd5ad4ae79d8d	True
+generation_config.json	task_to_id	"{""transcribe"":50359,""translate"":50358}"	"{""transcribe"":50359,""translate"":50358}"	"{""transcribe"":50359,""translate"":50358}"	True
+generation_config.json	transformers_version	"""4.31.0.dev0"""	"""4.57.3"""	"""4.36.2"""	False
+preprocessor_config.json	chunk_length	30	30	30	True
+preprocessor_config.json	dither	∅	0.0	∅	False
+preprocessor_config.json	feature_extractor_type	"""WhisperFeatureExtractor"""	"""WhisperFeatureExtractor"""	"""WhisperFeatureExtractor"""	True
+preprocessor_config.json	feature_size	80	80	80	True
+preprocessor_config.json	hop_length	160	160	160	True
+preprocessor_config.json	mel_filters	80 sha256=caf5779874f82b52482dfa6e753a45d35181e78bb2bbbccdfd0c226c2a6410c1	∅	∅	True
+preprocessor_config.json	n_fft	400	400	400	True
+preprocessor_config.json	n_samples	480000	480000	480000	True
+preprocessor_config.json	nb_max_frames	3000	3000	3000	True
+preprocessor_config.json	padding_side	"""right"""	"""right"""	"""right"""	True
+preprocessor_config.json	padding_value	0.0	0.0	0.0	True
+preprocessor_config.json	processor_class	"""WhisperProcessor"""	"""WhisperProcessor"""	"""WhisperProcessor"""	True
+preprocessor_config.json	return_attention_mask	false	false	false	True
+preprocessor_config.json	sampling_rate	16000	16000	16000	True
+tokenizer_config.json	add_bos_token	false	false	false	True
+tokenizer_config.json	add_prefix_space	false	false	false	True
+tokenizer_config.json	added_tokens_decoder	1608 sha256=0af65a6efcb1b0f46a3ef77beb6bc4c321b020397dad896f54b77a6c9c3dd52a	1608 sha256=0af65a6efcb1b0f46a3ef77beb6bc4c321b020397dad896f54b77a6c9c3dd52a	1608 sha256=0af65a6efcb1b0f46a3ef77beb6bc4c321b020397dad896f54b77a6c9c3dd52a	True
+tokenizer_config.json	additional_special_tokens	107 sha256=2676b5c8919d2996c8dfd9dfb350718da97d4173880140217bb3394bfc2a99ef	107 sha256=2676b5c8919d2996c8dfd9dfb350718da97d4173880140217bb3394bfc2a99ef	107 sha256=2676b5c8919d2996c8dfd9dfb350718da97d4173880140217bb3394bfc2a99ef	True
+tokenizer_config.json	bos_token	"""<|endoftext|>"""	"""<|endoftext|>"""	"""<|endoftext|>"""	True
+tokenizer_config.json	clean_up_tokenization_spaces	true	true	true	True
+tokenizer_config.json	eos_token	"""<|endoftext|>"""	"""<|endoftext|>"""	"""<|endoftext|>"""	True
+tokenizer_config.json	errors	"""replace"""	"""replace"""	"""replace"""	True
+tokenizer_config.json	extra_special_tokens	∅	{}	∅	False
+tokenizer_config.json	model_max_length	1024	1024	1024	True
+tokenizer_config.json	pad_token	"""<|endoftext|>"""	"""<|endoftext|>"""	"""<|endoftext|>"""	True
+tokenizer_config.json	processor_class	"""WhisperProcessor"""	"""WhisperProcessor"""	"""WhisperProcessor"""	True
+tokenizer_config.json	return_attention_mask	false	false	false	True
+tokenizer_config.json	tokenizer_class	"""WhisperTokenizer"""	"""WhisperTokenizer"""	"""WhisperTokenizer"""	True
+tokenizer_config.json	unk_token	"""<|endoftext|>"""	"""<|endoftext|>"""	"""<|endoftext|>"""	True
+tokenizer.json	added_tokens	1608 sha256=af52c3118aaa2a302f0ef8e3d96f4b60ee850a552a254969dcba7381a9db7241	1608 sha256=af52c3118aaa2a302f0ef8e3d96f4b60ee850a552a254969dcba7381a9db7241	1608 sha256=af52c3118aaa2a302f0ef8e3d96f4b60ee850a552a254969dcba7381a9db7241	True
+tokenizer.json	decoder	"{""add_prefix_space"":true,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	"{""add_prefix_space"":true,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	"{""add_prefix_space"":true,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	True
+tokenizer.json	model	9 sha256=ae3eae0a86b2dbb199626e7e9030df323ca59f846f4ec5be0bdc37bbeff718df	10 sha256=809db72676c844a439e3294ce4b4e669007055db31b972190638ca4bb7f37c60	9 sha256=ae3eae0a86b2dbb199626e7e9030df323ca59f846f4ec5be0bdc37bbeff718df	False
+tokenizer.json	normalizer	null	null	null	True
+tokenizer.json	padding	null	null	null	True
+tokenizer.json	post_processor	4 sha256=b7787b722e81c1ef382837d9023bf7dc1059ebf0d4f6ffbffd9a47f35b172d4b	4 sha256=eb01417a2370399ed81ccea86eb7f77dde3c53d9b89150b4509ff5c334385f8d	4 sha256=b7787b722e81c1ef382837d9023bf7dc1059ebf0d4f6ffbffd9a47f35b172d4b	False
+tokenizer.json	single.small	<|startoftranscript|> <|notimestamps|> A <|endoftext|>	—	—	—
+tokenizer.json	single.experiment	—	<|startoftranscript|> <|zh|> <|transcribe|> <|notimestamps|> A <|endoftext|>	—	—
+tokenizer.json	single.release	—	—	<|startoftranscript|> <|notimestamps|> A <|endoftext|>	—
+tokenizer.json	pre_tokenizer	"{""add_prefix_space"":false,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	"{""add_prefix_space"":false,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	"{""add_prefix_space"":false,""trim_offsets"":true,""type"":""ByteLevel"",""use_regex"":true}"	True
+tokenizer.json	truncation	null	null	null	True
+tokenizer.json	version	"""1.0"""	"""1.0"""	"""1.0"""	True

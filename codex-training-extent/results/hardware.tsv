@@ -1,0 +1,2 @@
+source	vram_GB	audio_h	wall_h	ratio	draws	required_mean_s	max_duration
+README.md:104,106; train.sh:48-65	40	200	72	2.7777777777777777	8000	90.0	30.0

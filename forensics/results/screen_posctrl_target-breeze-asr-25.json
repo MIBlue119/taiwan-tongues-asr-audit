@@ -1,0 +1,4023 @@
+{
+ "target": "MediaTek-Research/Breeze-ASR-25",
+ "base": "openai/whisper-large-v2",
+ "probes": [
+  "encoder.conv1.bias",
+  "encoder.conv1.weight",
+  "encoder.layer_norm.weight",
+  "decoder.layer_norm.weight",
+  "decoder.embed_positions.weight",
+  "decoder.layers.31.encoder_attn.q_proj.weight",
+  "encoder.layers.31.self_attn.q_proj.weight",
+  "encoder.layers.0.self_attn.q_proj.bias",
+  "encoder.layers.0.fc2.bias",
+  "encoder.layers.0.final_layer_norm.weight",
+  "encoder.layers.15.self_attn.q_proj.bias",
+  "encoder.layers.15.fc2.bias",
+  "encoder.layers.15.final_layer_norm.weight",
+  "encoder.layers.31.self_attn.q_proj.bias",
+  "encoder.layers.31.fc2.bias",
+  "encoder.layers.31.final_layer_norm.weight",
+  "decoder.layers.0.self_attn.q_proj.bias",
+  "decoder.layers.0.encoder_attn.q_proj.bias",
+  "decoder.layers.0.fc2.bias",
+  "decoder.layers.0.final_layer_norm.weight",
+  "decoder.layers.15.self_attn.q_proj.bias",
+  "decoder.layers.15.encoder_attn.q_proj.bias",
+  "decoder.layers.15.fc2.bias",
+  "decoder.layers.15.final_layer_norm.weight",
+  "decoder.layers.31.self_attn.q_proj.bias",
+  "decoder.layers.31.encoder_attn.q_proj.bias",
+  "decoder.layers.31.fc2.bias",
+  "decoder.layers.31.final_layer_norm.weight"
+ ],
+ "fp16_matched": false,
+ "results": [
+  {
+   "repo": "BELLE-2/Belle-whisper-large-v2-zh",
+   "createdAt": "2023-12-19T01:35:22.000Z",
+   "lastModified": "2026-01-06T07:36:10.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "acb256ea010455c48202681d31da431bf2299b43",
+   "base_model": [
+    "openai/whisper-large-v2"
+   ],
+   "weight_files": {
+    "model.safetensors": {
+     "size": 6173370208,
+     "sha256": "81b48af9d7bbd9f0543af220d8c9afbcfd9bd7cb21eabb525b9f0c5282cce795"
+    },
+    "pytorch_model.bin": {
+     "size": 6173656065,
+     "sha256": "f3838e4447a4cb46aa8aec3222f41b43a610ebe28aa0ef0175805808f381f3cd"
+    }
+   },
+   "config": {
+    "_name_or_path": "output/wenetspeech_aishell_1_2_hkust_all_params_whisper_large_v2_resume/checkpoint-117000",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.34.0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 107,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt",
+     "proj_out.weight": "model.decoder.embed_tokens.weight"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.00941188901360352,
+   "d_ct": 0.011930816333394845,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.009679126633191272,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.01812133735008192,
+     0.01811732139226466,
+     0.04730602055495398
+    ],
+    "encoder.conv1.weight": [
+     0.01628580583237728,
+     0.016373752942665628,
+     -0.0002362065494148079
+    ],
+    "encoder.layer_norm.weight": [
+     0.0005381734659957864,
+     0.0014978082491416942,
+     0.012768622752469766
+    ],
+    "decoder.layer_norm.weight": [
+     0.001003077981724593,
+     0.0022642636926405936,
+     -0.09085488288189354
+    ],
+    "decoder.embed_positions.weight": [
+     0.019382312141636115,
+     0.019458107617360155,
+     -0.002615416076087075
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.021990720465411763,
+     0.03223298835002812,
+     0.01630921146467179
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.01811364817790742,
+     0.01819147514906115,
+     0.0003158004728912592
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.017938694240757887,
+     0.01807165885927115,
+     -0.03264251849962548
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.03683015914249832,
+     0.03679541332664362,
+     0.044327521898070474
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.004782513558708204,
+     0.005082909940734574,
+     -0.019832108414042492
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.0090640711403685,
+     0.009236268384241552,
+     6.274731218340146e-05
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.017848199523358425,
+     0.01794178239621423,
+     -0.012175507252722753
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0018236950759528516,
+     0.0024643037083181786,
+     0.010934214539566302
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.010473319147253302,
+     0.010477070788057668,
+     0.07307457598966764
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.013329886597071757,
+     0.013175981741531652,
+     0.1557798839409033
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0008989774125558621,
+     0.002161417415078689,
+     -0.027582400198768668
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.007313277822623267,
+     0.008318766190617319,
+     -0.038284578037536154
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.020124607051394298,
+     0.029454119518946126,
+     0.056670969385563985
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.01273412482991153,
+     0.037316250160505327,
+     0.09987873810380135
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0014172483725123902,
+     0.002084405333534635,
+     -0.014346779287519443
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.007680161360241649,
+     0.010068013913022351,
+     0.07658910019449926
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.022570209735256922,
+     0.029838715668427336,
+     0.052373752630099996
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.015609185119575965,
+     0.06258945218349077,
+     0.09401599064238825
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0009319532105588996,
+     0.0021105255364741136,
+     -0.028663817891221837
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.007026499138353611,
+     0.010369712707709904,
+     -0.055440552114896784
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.016213587134190615,
+     0.027066397450187067,
+     0.031042593034181633
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.016773435410147683,
+     0.09368960503844988,
+     0.11269396553975644
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.001398695361676347,
+     0.0021781884612160464,
+     -0.01642049988106143
+    ]
+   }
+  },
+  {
+   "repo": "JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1",
+   "createdAt": "2024-10-31T16:21:11.000Z",
+   "lastModified": "2024-10-31T19:27:56.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "37cf946a365a22dced5a7f4d89dff609a7267dbd",
+   "base_model": "openai/whisper-large-v2",
+   "weight_files": {
+    "adapter_model.safetensors": {
+     "size": 230831688,
+     "sha256": "7aac9ad9f043dab58faa589f8c87cdd5a7b4426fbcc1f3f8e9d76124b92a6834"
+    },
+    "last-checkpoint/adapter_model.safetensors": {
+     "size": 230831688,
+     "sha256": "7aac9ad9f043dab58faa589f8c87cdd5a7b4426fbcc1f3f8e9d76124b92a6834"
+    },
+    "last-checkpoint/optimizer.pt": {
+     "size": 462237202,
+     "sha256": "63e227830346235d796b27e7cdc87658463b070bf95bfd1f18dd900b4047d390"
+    },
+    "last-checkpoint/rng_state.pth": {
+     "size": 14244,
+     "sha256": "b7b3cea8d0042b8b09e10e01e5055e708fe305b210f911c7262f4a8e94b8e51c"
+    },
+    "last-checkpoint/scheduler.pt": {
+     "size": 1064,
+     "sha256": "c3c16855fe47325f5d5c2d20ede5bc12414393890320f72fa57e5cd355f5fc5d"
+    },
+    "last-checkpoint/training_args.bin": {
+     "size": 5560,
+     "sha256": "b1783ff7e90f9f207ae39cf141a21737f1bc8b798d08b2d9f4d00bfd2e0e867a"
+    },
+    "training_args.bin": {
+     "size": 5560,
+     "sha256": "b1783ff7e90f9f207ae39cf141a21737f1bc8b798d08b2d9f4d00bfd2e0e867a"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "Kenji8000/Breeze-ASR-25-mlx",
+   "createdAt": "2026-03-30T02:01:20.000Z",
+   "lastModified": "2026-03-30T02:01:28.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "56b8508317e7766d904d1f0b8cc612687dfa39a4",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "Maxkuo/Breeze-ASR-25-ACFT-mlx-q8",
+   "createdAt": "2026-12-12T09:58:14.000Z",
+   "lastModified": "2026-12-13T13:24:41.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "c5d2255468322569025355f7e94c295f011700aa",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 1644525304,
+     "sha256": "b99c3a051916230f2d053100e5f238104116811a25ecbef59e490002bc0a4290"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "Maxkuo/Breeze-ASR-25-draft",
+   "createdAt": "2026-12-16T17:11:24.000Z",
+   "lastModified": "2026-12-17T08:10:06.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "dfc3c78a782ab84e20ef62ba208f5bc4a5967fb6",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model.safetensors": {
+     "size": 95096744,
+     "sha256": "9b9d1122bed3d8515ccbf19e660d44ef2a84e639ec7180e1105a84e88f3acc1e"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": [
+     7,
+     15,
+     23
+    ],
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 34,
+    "st_metadata": {
+     "format": "mlx"
+    },
+    "dtypes": [
+     "F16"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": null,
+    "mel_bins": null,
+    "key_sample": [
+     "blocks.0.f1.bias",
+     "blocks.0.f1.weight"
+    ]
+   },
+   "n_probes": 0,
+   "status": "shape-mismatch (not large-v1/v2 geometry); probes matched=0"
+  },
+  {
+   "repo": "Maxkuo/Breeze-ASR-25-draft-mlx",
+   "createdAt": "2026-12-16T16:13:39.000Z",
+   "lastModified": "2026-12-17T08:10:08.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "d9676491ed59c00ec5aebf086a6f149b0aadc839",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 95096744,
+     "sha256": "9b9d1122bed3d8515ccbf19e660d44ef2a84e639ec7180e1105a84e88f3acc1e"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": [
+     7,
+     15,
+     23
+    ],
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "MediaTek-Research/Breeze-ASR-26",
+   "createdAt": "2025-11-28T04:01:35.000Z",
+   "lastModified": "2026-04-21T07:00:40.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "7b992682e7f5ceedd0a41ebec240f01ba469d19e",
+   "base_model": [
+    "openai/whisper-large-v2"
+   ],
+   "weight_files": {
+    "model-00001-of-00002.safetensors": {
+     "size": 4992706480,
+     "sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 1180663192,
+     "sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    "training_args.bin": {
+     "size": 5304,
+     "sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.49.0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 1607,
+   "added_tokens_max_id": 51864,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.026924835905398518,
+   "d_ct": 0.027949194294772297,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": -0.0024342992237511795,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.01649904340843961,
+     0.016540615391034557,
+     0.023097112235000543
+    ],
+    "encoder.conv1.weight": [
+     0.028191083585285888,
+     0.028235354405798697,
+     0.0038012880292080786
+    ],
+    "encoder.layer_norm.weight": [
+     0.00316330683605827,
+     0.003505129519162542,
+     -0.03441540805075165
+    ],
+    "decoder.layer_norm.weight": [
+     0.01027231786545677,
+     0.01063798630011322,
+     -0.09636820764939225
+    ],
+    "decoder.embed_positions.weight": [
+     0.08922276881064495,
+     0.08923823576270815,
+     -0.0004313385142727905
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.06105323200120775,
+     0.06545858321581083,
+     0.004993594661332235
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.049440569755495906,
+     0.04947190519670783,
+     -0.001432195417334121
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.0175317876372897,
+     0.017698346885678184,
+     -0.05191895700958911
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.052040764415814504,
+     0.052048798290022805,
+     0.013646897730631472
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.008687138312416182,
+     0.00885998670004846,
+     -0.01314467861292575
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.01448228064063199,
+     0.01454070114107296,
+     0.028455018961046658
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.027741975287496442,
+     0.027713404500271318,
+     0.04626419096374745
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.006378460302886056,
+     0.006635956620915195,
+     -0.02495790144148172
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.016658798342397182,
+     0.01665676513181821,
+     0.04813393953949026
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.017939281929600256,
+     0.017944045241698767,
+     0.04466851387706796
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.006170678785889926,
+     0.006484116127203866,
+     -0.008255194360384618
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.014934630338742731,
+     0.015600840123178535,
+     -0.060250993565186185
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.04167993379570393,
+     0.047787975708538245,
+     -0.017067798526997646
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.02145010386673984,
+     0.04209327564882927,
+     0.006977381793774787
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.004823248471022562,
+     0.00506233023529981,
+     -0.00603671526929553
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.02138158061034362,
+     0.022227677665951927,
+     0.04585054131579144
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.03515669197907356,
+     0.04109947771038685,
+     -0.016034702288608985
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.031162207161450205,
+     0.06630447374209367,
+     0.11165248137985172
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.006932384720568035,
+     0.0072298613523487515,
+     -0.027891824250830227
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.01710542998382551,
+     0.018872717986299647,
+     -0.044655457934971776
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.028978268502221266,
+     0.03697086533838859,
+     -0.02732102524875321
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.059662932615210856,
+     0.10566305688982647,
+     0.11453375926710672
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0043535480940471456,
+     0.004676215813724967,
+     -0.013886530563396352
+    ]
+   }
+  },
+  {
+   "repo": "MomoSoft/Breeze-ASR-25-ggml",
+   "createdAt": "2026-08-31T16:32:35.000Z",
+   "lastModified": "2026-08-31T16:33:44.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "2d7175d3779836970c47178d2e9c8e0f0d2a6c1d",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "ggml-breeze-asr-25-q5_0.bin": {
+     "size": 1080732108,
+     "sha256": "2cb3fed23e52f706b8e4e01403131860e95ab60b51ee0b1bed538a3b484d6a40"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "Moofon/Breeze-ASR-25-mlx-4bit",
+   "createdAt": "2026-11-27T10:08:58.000Z",
+   "lastModified": "2026-11-27T10:09:11.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "153c913cc9c318509a4a3d49dbb0e702ef87a23c",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 877326617,
+     "sha256": "227594802adb5ee02568c5f2a6859c954a7086385948d7ff4997907e69922ca9"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "PMTC/Breeze-ASR-25-mlx-fp16",
+   "createdAt": "2026-10-23T08:40:37.000Z",
+   "lastModified": "2026-10-23T08:42:10.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "c86f191777774b6bff7e530047ef1939bb57bcf4",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model.safetensors": {
+     "size": 3082904232,
+     "sha256": "7fcccba09388610723996a47be5f8861e73ab5175b45ceb0caff544814c537a4"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.48.3",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float16",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1258,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F16"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": null,
+    "mel_bins": 3,
+    "key_sample": [
+     "decoder.blocks.0.attn.key.weight",
+     "decoder.blocks.0.attn.out.bias"
+    ]
+   },
+   "n_probes": 1,
+   "status": "shape-mismatch (not large-v1/v2 geometry); probes matched=1"
+  },
+  {
+   "repo": "Sandiago21/whisper-large-v2-german",
+   "createdAt": "2023-07-18T09:34:13.000Z",
+   "lastModified": "2023-09-13T19:36:08.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "32d3b63b0c81157e13de01f3d27161ea9887ecc1",
+   "base_model": "openai/whisper-large-v2",
+   "weight_files": {
+    "pytorch_model.bin": {
+     "size": 6173655480,
+     "sha256": "b5a01b75644ec215e199f168d5c81993a7c9c9d2433f7fd537ef053e176b393f"
+    },
+    "training_args.bin": {
+     "size": 4091,
+     "sha256": "c94bebd1f98bad042ee01cf14f7c21a3cf8bf72d07a0547e28851d0d8ad8d721"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.30.0.dev0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 106,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "torch-zip",
+    "n_tensors": 1259,
+    "dtypes": [
+     "FloatStorage"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.encoder.conv1.weight",
+     "model.encoder.conv1.bias"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.03570387176548534,
+   "d_ct": 0.036466803540717435,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.0005351597823618639,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.03443656569212056,
+     0.034425243080872366,
+     0.031488431609142845
+    ],
+    "encoder.conv1.weight": [
+     0.04915982754204398,
+     0.04918552724550922,
+     0.0020235814369881423
+    ],
+    "encoder.layer_norm.weight": [
+     0.01007140912379127,
+     0.010199370266601476,
+     -0.02176699593640966
+    ],
+    "decoder.layer_norm.weight": [
+     0.003015357297708882,
+     0.003724768309761301,
+     -0.0864321375638297
+    ],
+    "decoder.embed_positions.weight": [
+     0.1364499556273917,
+     0.13645957443142406,
+     -0.00042636595511107064
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.07784803796254437,
+     0.08136897817034823,
+     0.0029206329112869225
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.07163432606745358,
+     0.07165491247524032,
+     -0.0002852842033145175
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.021684369065790347,
+     0.02173725552907307,
+     0.007831469117985252
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.11546541198047638,
+     0.11545260671664659,
+     0.0168131705051364
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.008144992919783694,
+     0.0082903268098744,
+     0.010228087895318863
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.02310614707737082,
+     0.02323466993404997,
+     -0.03395014272118766
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.044764816658659015,
+     0.0447986846675877,
+     -0.0035758201347093955
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.012071101839010778,
+     0.012225000161175049,
+     -0.022541329636745013
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.03919187964024891,
+     0.03920999681527018,
+     0.00672909474382623
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.03684644385496755,
+     0.03690063426552379,
+     -0.007239821455533882
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.010488630495199741,
+     0.010672090336744907,
+     -0.002717478137374213
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.025621366124180825,
+     0.025913832626362137,
+     -0.006634367172554268
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.08620969820713603,
+     0.09089068615000433,
+     -0.08057841670824867
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.07402115411048583,
+     0.08099764978324296,
+     0.044131283475728464
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.020013733165627205,
+     0.020085571356731613,
+     -0.009782715712920276
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.050112954307932805,
+     0.05026695806708735,
+     0.050347199588863085
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.08606975406830096,
+     0.08903571789752689,
+     -0.02547735900476703
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.06313077239690636,
+     0.08814634452954428,
+     0.010159197401438199
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.012246320934164393,
+     0.012432923415484458,
+     -0.024137346986420793
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.026838284810431195,
+     0.027598741428535266,
+     0.028576760793698964
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.050064782416872816,
+     0.05498717393169899,
+     -0.01138482455841856
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.08089133640280258,
+     0.1164055975156104,
+     0.12618688071381706
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.00695970611227564,
+     0.0071947830191702354,
+     -0.02658656018247868
+    ]
+   }
+  },
+  {
+   "repo": "SoybeanMilk/faster-whisper-Breeze-ASR-25",
+   "createdAt": "2025-06-19T17:26:11.000Z",
+   "lastModified": "2025-06-20T01:28:35.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "85be11de5f67aaa6a92e931622f1c2b55cc1dd3a",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "model.bin": {
+     "size": 3086913037,
+     "sha256": "32110e9b5e9c79d19c870c78a181adc1c7119cb91be0cb5f3d4ac8cb4d91ed38"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "Vonernue/WhisperLiveKit-Breeze-ASR-25",
+   "createdAt": "2026-03-24T07:46:05.000Z",
+   "lastModified": "2026-03-24T07:47:52.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "b50b3c29610ff8075af0fb1a21b8b9aa6d88df00",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "breeze-asr-25.pt": {
+     "size": 6173616862,
+     "sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    },
+    "model.bin": {
+     "size": 3086913037,
+     "sha256": "32110e9b5e9c79d19c870c78a181adc1c7119cb91be0cb5f3d4ac8cb4d91ed38"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "WizardForest/faster-whisper-Breeze-ASR-25-int8",
+   "createdAt": "2026-04-18T10:09:46.000Z",
+   "lastModified": "2026-04-18T11:30:04.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "73c5054c2c58a26fb58b2f674f7965385bd275ee",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "model.bin": {
+     "size": 1558764253,
+     "sha256": "2717d6523ece56561eac975d080e3d8d9e42dfb857de77f4c4a9c26069e48fce"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0",
+   "createdAt": "2025-10-01T09:07:30.000Z",
+   "lastModified": "2026-12-16T09:30:35.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "44a55e62fef44a5508ad146ca6120e850a98ecaf",
+   "base_model": "openai/whisper-large-v2",
+   "weight_files": {
+    "model.safetensors": {
+     "size": 3219534264,
+     "sha256": "4296fd2ed08fcaa4f72f5fd156b653d3b48bcacc2228169f5f9c7d414da300c0"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.36.2",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float16",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": true,
+    "mask_time_prob": 0.3,
+    "mask_feature_prob": 0.1,
+    "dropout": 0.1
+   },
+   "added_tokens_n": 1607,
+   "added_tokens_max_id": 51864,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1260,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F16"
+    ],
+    "has_proj_out": true,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.021333634231273504,
+   "d_ct": 0.02254965138795864,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.0057525178057071654,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.08454656511200906,
+     0.08449658578959453,
+     0.04353932823377631
+    ],
+    "encoder.conv1.weight": [
+     0.05636387941644927,
+     0.05639115805337112,
+     -0.001103681049689758
+    ],
+    "encoder.layer_norm.weight": [
+     0.003484307697623868,
+     0.0037848709035238773,
+     -0.021572736899550814
+    ],
+    "decoder.layer_norm.weight": [
+     0.002866487457400231,
+     0.0035889492882136657,
+     -0.08037044215804752
+    ],
+    "decoder.embed_positions.weight": [
+     0.12159641016582068,
+     0.12160657472976141,
+     7.687947515255205e-05
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.044939535679633234,
+     0.050649680827720936,
+     0.012283202367340295
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.03711319934344067,
+     0.0371522034667185,
+     -0.00035133119859581576
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.03137957179719431,
+     0.03149270497484131,
+     -0.039745715948544
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.10388472465260921,
+     0.10386350179484713,
+     0.022173778878516934
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.013630282320860701,
+     0.013745171153603195,
+     -0.01059864759015368
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.019857598923570686,
+     0.019917117877426883,
+     0.011325804048250981
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.05219213706829546,
+     0.05224716623512919,
+     -0.019319349297728463
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.009398542375296392,
+     0.009585011781827529,
+     -0.022790169120924953
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.01962235559286464,
+     0.01963798113591271,
+     0.029653616823795702
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.0237991141727113,
+     0.02392727457641875,
+     -0.04112662099863347
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.003922763374840668,
+     0.004387674494521374,
+     -0.006287611759687647
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.013659231351851169,
+     0.01420023776676283,
+     -0.013732609728238759
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.0435657649700074,
+     0.048247122925934575,
+     0.0427104172148887
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.031078409468956954,
+     0.047690494771682586,
+     0.006081151419660315
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0100685732416399,
+     0.010199954869815658,
+     -0.012652901922326478
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.024795877826971863,
+     0.025694282742264225,
+     0.015702449613753573
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.035398817657328004,
+     0.04146698966842165,
+     -0.02496060992451637
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.07421316350024758,
+     0.09440714734868016,
+     0.05008291377677079
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.006697072444134152,
+     0.007008284904402928,
+     -0.030977913855448607
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.017082111849794263,
+     0.01879975274184068,
+     -0.036833577577490735
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.038220222383890376,
+     0.04389018712945946,
+     0.015545860912655368
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.10223014710706259,
+     0.128085940616567,
+     0.15693332756463063
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0035632135225242565,
+     0.003954080501612641,
+     -0.019128475080800154
+    ]
+   }
+  },
+  {
+   "repo": "aoiandroid/breeze-asr-25-whisperkit-coreml",
+   "createdAt": "2026-04-11T21:45:32.000Z",
+   "lastModified": "2026-04-11T22:35:16.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "5bb4945f60dab6c9e501d06b0e92ea72a15ff2f8",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "bfef0c363592ba371e95534adde8fdd876966d83523ba8a6d696b88c9b92ab5a"
+    },
+    "AudioEncoder.mlmodelc/coremldata.bin": {
+     "size": 408,
+     "sha256": "8e1eca9027233741d0b3354071e02e85217c26345d678d54b0a8959ad6da8e9a"
+    },
+    "AudioEncoder.mlmodelc/weights/weight.bin": {
+     "size": 420098432,
+     "sha256": "38ddff0836a4c988323fc6e8631168f56c76c853954c6377c7547694057a4c79"
+    },
+    "MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "65c0a27cbb08458a17a5f2f26f63590ac7445ae42ecd2faf19fe233803362452"
+    },
+    "MelSpectrogram.mlmodelc/coremldata.bin": {
+     "size": 389,
+     "sha256": "bab29405bb558e6fc737dbc16d705084e6362a864815f5fef6ddbcc403547b8c"
+    },
+    "MelSpectrogram.mlmodelc/weights/weight.bin": {
+     "size": 354080,
+     "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "TextDecoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "c203626fa3c05da84525b6582c40e504508be28e301f2a1c17d7cb0cfdc42232"
+    },
+    "TextDecoder.mlmodelc/coremldata.bin": {
+     "size": 698,
+     "sha256": "df224d749ecc3044fa1c14514a3f04fd5c0f1d994e744f0c9f6949a81a397dee"
+    },
+    "TextDecoder.mlmodelc/weights/weight.bin": {
+     "size": 667840114,
+     "sha256": "abe0a4a639225f029bcebe94418052b54c1007a4bd29627af0d4667605179c54"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "bofenghuang/whisper-large-v2-french",
+   "createdAt": "2023-01-11T09:44:46.000Z",
+   "lastModified": "2023-12-20T22:20:01.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "563cec65616b4d7af66e92144a03d9a10b5f2e08",
+   "base_model": null,
+   "weight_files": {
+    "pytorch_model.bin": {
+     "size": 3086784957,
+     "sha256": "96912d69f7fd4cf51270261b75afa0482389b179b141a3f18a797207f302cfdf"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.26.0.dev0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float16",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 107,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "torch-zip",
+    "n_tensors": 1259,
+    "dtypes": [
+     "HalfStorage"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.encoder.conv1.weight",
+     "model.encoder.conv1.bias"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.009841734911723963,
+   "d_ct": 0.012336568761863013,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": -0.0014804308661841255,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.012789532855990705,
+     0.012862690032620151,
+     0.017226075291938894
+    ],
+    "encoder.conv1.weight": [
+     0.012852152902233193,
+     0.012960021904594598,
+     0.0017202097738691603
+    ],
+    "encoder.layer_norm.weight": [
+     0.0005010705055579354,
+     0.001485943351664319,
+     0.011470047209755795
+    ],
+    "decoder.layer_norm.weight": [
+     0.002584253043458856,
+     0.003368877788790199,
+     -0.08991548210091149
+    ],
+    "decoder.embed_positions.weight": [
+     0.034587514748247734,
+     0.03463021472835437,
+     -0.0017008191024121412
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.023770127298770802,
+     0.03367793185064498,
+     0.0029338273379976043
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.017382137858254598,
+     0.017465783754115723,
+     -0.001199022907286092
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.011378902886531973,
+     0.011594436493452336,
+     -0.056678784846358445
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.03367928234441003,
+     0.03364875486281542,
+     0.04421048438266001
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.002298254335866439,
+     0.0027945440906217926,
+     0.016692105033476574
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.005252777592036553,
+     0.005534242085717566,
+     0.00616514302364317
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.016509255464950055,
+     0.016502868464147166,
+     0.052962034906013145
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0013860826677482352,
+     0.0021430025654371665,
+     0.030637840273293856
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.008856458089683354,
+     0.008905228642366564,
+     0.058683385998341435
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.010432930018932812,
+     0.010417127446944327,
+     0.08954588013341969
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0009390127834200167,
+     0.0021579399537136235,
+     -0.0020984455154795345
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.005593885044998214,
+     0.00668288007720902,
+     0.00663985580929528
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.021803538742222257,
+     0.030600809444804065,
+     0.053851086351010345
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.01225406344282955,
+     0.03763025878498536,
+     0.06392943113044208
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0010760809838111732,
+     0.0018759014089031302,
+     -0.0265773378376893
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.007713512158641114,
+     0.010443799803578286,
+     0.010800136547368801
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.021119397966964618,
+     0.029077176992641143,
+     0.03484430266675437
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.014315032584906563,
+     0.06234310410622602,
+     0.09800321452419478
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0010047267947071784,
+     0.002130646807194278,
+     -0.011764573383101355
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.005708982648383195,
+     0.0091515649978765,
+     0.016373080568489243
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.016858521179546743,
+     0.028353636174072605,
+     -0.03701496584548485
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.02410664462735074,
+     0.09063116641743671,
+     0.26839762970637987
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.001524787159737794,
+     0.0022730428349798507,
+     -0.025724124865519813
+    ]
+   }
+  },
+  {
+   "repo": "c1ayvveng/Breeze-ASR-25-faster-whisper",
+   "createdAt": "2026-09-16T07:48:31.000Z",
+   "lastModified": "2026-09-16T07:56:00.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "d3e37318a9baf251f6e04c5b597a324049caf81b",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "model.bin": {
+     "size": 3086913037,
+     "sha256": "32110e9b5e9c79d19c870c78a181adc1c7119cb91be0cb5f3d4ac8cb4d91ed38"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "c1ayvveng/Breeze-ASR-25-mlx",
+   "createdAt": "2026-10-02T05:59:34.000Z",
+   "lastModified": "2026-10-02T06:17:37.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "fbf75df9ef70efd345b54cdd65f80cb14f1ab87e",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "danielkao0421/Breeze-ASR-25-ggml",
+   "createdAt": "2026-03-22T07:06:38.000Z",
+   "lastModified": "2026-03-22T07:17:07.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "2e35863e21c0e259b74d4caffe11f064380d2d70",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "ggml-model.bin": {
+     "size": 3094623708,
+     "sha256": "c687f9af3ca45d99d651d092d3dc0ff6fcb63c6c75b8782927c23a9372492b3e"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "david20571015/Breeze-ASR-25-mlx-fp16",
+   "createdAt": "2026-05-27T19:14:58.000Z",
+   "lastModified": "2026-05-27T19:15:06.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "6d16e4927aab3a6e1bbd2531bddfb7e49435a369",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "eoleedi/Breeze-ASR-25-mlx",
+   "createdAt": "2025-07-01T15:27:07.000Z",
+   "lastModified": "2025-07-01T16:29:40.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "172151e3fd93ab6dc841d639f23dd48b24bc8301",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "fredchu/breeze-asr-25-whisperkit-coreml",
+   "createdAt": "2026-03-23T04:47:50.000Z",
+   "lastModified": "2026-03-23T04:49:19.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "5316c7dff7e17061b75f3a8cc9112b9c1bb66916",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "bfef0c363592ba371e95534adde8fdd876966d83523ba8a6d696b88c9b92ab5a"
+    },
+    "AudioEncoder.mlmodelc/coremldata.bin": {
+     "size": 408,
+     "sha256": "8e1eca9027233741d0b3354071e02e85217c26345d678d54b0a8959ad6da8e9a"
+    },
+    "AudioEncoder.mlmodelc/weights/weight.bin": {
+     "size": 420098432,
+     "sha256": "38ddff0836a4c988323fc6e8631168f56c76c853954c6377c7547694057a4c79"
+    },
+    "MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "65c0a27cbb08458a17a5f2f26f63590ac7445ae42ecd2faf19fe233803362452"
+    },
+    "MelSpectrogram.mlmodelc/coremldata.bin": {
+     "size": 389,
+     "sha256": "bab29405bb558e6fc737dbc16d705084e6362a864815f5fef6ddbcc403547b8c"
+    },
+    "MelSpectrogram.mlmodelc/weights/weight.bin": {
+     "size": 354080,
+     "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "TextDecoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "c203626fa3c05da84525b6582c40e504508be28e301f2a1c17d7cb0cfdc42232"
+    },
+    "TextDecoder.mlmodelc/coremldata.bin": {
+     "size": 698,
+     "sha256": "df224d749ecc3044fa1c14514a3f04fd5c0f1d994e744f0c9f6949a81a397dee"
+    },
+    "TextDecoder.mlmodelc/weights/weight.bin": {
+     "size": 667840114,
+     "sha256": "abe0a4a639225f029bcebe94418052b54c1007a4bd29627af0d4667605179c54"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "imeipopo18/Breeze-ASR-25-mlx",
+   "createdAt": "2026-07-11T14:01:07.000Z",
+   "lastModified": "2026-07-11T14:01:17.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "096d619bcfaf7aceb8bcc2f4ba96b28b6b28dc38",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "jonatasgrosman/whisper-large-zh-cv11",
+   "createdAt": "2022-12-18T07:28:34.000Z",
+   "lastModified": "2022-12-22T23:51:35.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "610376127f3016bdef82c7887224aaa41b4e0cea",
+   "base_model": null,
+   "weight_files": {
+    "pytorch_model.bin": {
+     "size": 6173655480,
+     "sha256": "97b9a9680abffa915fcec1e9ed1beb2221c7f10b582f071a1344b42fe7619c97"
+    },
+    "training_args.bin": {
+     "size": 3643,
+     "sha256": "dd369a0bd16e799d9d6f09e91dd28c4a51b3417c3ef55077daa5b66ad2e92d9d"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.26.0.dev0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 107,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "trainer_state": {
+    "global_step": 13000,
+    "epoch": 10.770186335403727,
+    "best_model_checkpoint": "data/model/whisper-large-zh-cv11/checkpoint-10000",
+    "max_steps": 20000
+   },
+   "weights_info": {
+    "format": "torch-zip",
+    "n_tensors": 1259,
+    "dtypes": [
+     "FloatStorage"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.encoder.conv1.weight",
+     "model.encoder.conv1.bias"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.009981156137608915,
+   "d_ct": 0.012418737214908292,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.0034675465000288453,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.0051280568659097525,
+     0.005347959517993754,
+     0.0160531124598409
+    ],
+    "encoder.conv1.weight": [
+     0.01120746063376466,
+     0.011334134268660569,
+     9.460559332038869e-05
+    ],
+    "encoder.layer_norm.weight": [
+     0.0007714660548912303,
+     0.0015944681805010856,
+     0.011973177526662672
+    ],
+    "decoder.layer_norm.weight": [
+     0.0017327092947878656,
+     0.0027090816476673376,
+     -0.08462181402580643
+    ],
+    "decoder.embed_positions.weight": [
+     0.027953482575118337,
+     0.028005560310546268,
+     -0.0015768825642572346
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.02543125010377963,
+     0.034781540753068156,
+     0.007805001991913499
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.017280522695182498,
+     0.017363929338288946,
+     -0.0007721833437086674
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.004169824899224675,
+     0.004523242613521694,
+     -0.02093472232579771
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.028841345691703702,
+     0.028930176349812563,
+     -0.017902432681610413
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0015569392631944263,
+     0.0023039732014114313,
+     -0.04577532299143164
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.004222852471237011,
+     0.004569698124896417,
+     0.006742637905363902
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.01526840450064264,
+     0.015350573277044772,
+     0.0026193190256134924
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0011778370066735594,
+     0.0020901075457789454,
+     -0.04241231422350236
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.006988196524294276,
+     0.007184901244825901,
+     -0.011750510486169926
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.013391339585495437,
+     0.013384480348971587,
+     0.06692658545913441
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0009124076643049683,
+     0.002177703765729071,
+     -0.040259675050415014
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.00489274269784612,
+     0.006025704291413707,
+     0.03518295162911767
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.018142467705195592,
+     0.02856485069992188,
+     0.03338854602399145
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.009501310328339577,
+     0.03782455594474078,
+     -0.025382729182679
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0011604018083080795,
+     0.0019297066743069683,
+     -0.02926631978949083
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.008808056022632876,
+     0.011102424333143368,
+     0.04051198894372225
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.017922416699141373,
+     0.027523781508875186,
+     -0.00853757157319935
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.0176017571914663,
+     0.06331931909219257,
+     0.0716814867223962
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0012293882934145677,
+     0.0022798511321367935,
+     -0.04361518952222303
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.007683665884074671,
+     0.010292743535686004,
+     0.0503902666274966
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.014519429575044516,
+     0.02705848677403821,
+     -0.04549599360737627
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.01715624980706859,
+     0.093079965234346,
+     0.14926346235459317
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0013328646049213212,
+     0.002166106160665708,
+     -0.0462382706282098
+    ]
+   }
+  },
+  {
+   "repo": "nikolas-doan/VoiceTecx-models",
+   "createdAt": "2026-11-26T02:55:56.000Z",
+   "lastModified": "2026-12-08T11:13:46.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "2c59215f460081e84b3ae8c08c9394e014307df2",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25",
+    "vinai/PhoWhisper-large"
+   ],
+   "weight_files": {
+    "ggml-breeze-asr-25-q5_0.bin": {
+     "size": 1080732108,
+     "sha256": "9be65cda66ee424a261cae9e9864e5aceb2f1be63cc01e5b670e57d022fdf335"
+    },
+    "ggml-breeze-asr-25-q8_0.bin": {
+     "size": 1656129691,
+     "sha256": "d4b187c40ffbf1f620734b77821e2ca8a97c8ecf5754d02b2a175069348cafcf"
+    },
+    "ggml-breeze-asr-26-q8_0.bin": {
+     "size": 1656129708,
+     "sha256": "e878f611bf3ef407cff3c1e2ecf5f60dc92bc6dd09a85b22166731c0d92764a1"
+    },
+    "ggml-phowhisper-large-q6_k.bin": {
+     "size": 1284518758,
+     "sha256": "c89299f8abbd8ba66df976b642b02560a0993f3461ab8a96dfb289122d70db25"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "otter-app/breeze-asr-25-ggml",
+   "createdAt": "2026-11-23T07:22:49.000Z",
+   "lastModified": "2026-11-23T07:22:56.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "67fa2dc77e0e38eb3c6fe3eefea3f158e28db5a8",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "ggml-breeze-asr-25-q8_0.bin": {
+     "size": 1656129691,
+     "sha256": "d4b187c40ffbf1f620734b77821e2ca8a97c8ecf5754d02b2a175069348cafcf"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "passpoo/breeze-asr-25-whisperkit-coreml",
+   "createdAt": "2026-06-05T06:08:19.000Z",
+   "lastModified": "2026-06-05T07:36:14.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "e3b601047250db0c1c04e73dbbd8a4175ad142e6",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "breeze-asr-25-4bit/AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "bfef0c363592ba371e95534adde8fdd876966d83523ba8a6d696b88c9b92ab5a"
+    },
+    "breeze-asr-25-4bit/AudioEncoder.mlmodelc/coremldata.bin": {
+     "size": 408,
+     "sha256": "8e1eca9027233741d0b3354071e02e85217c26345d678d54b0a8959ad6da8e9a"
+    },
+    "breeze-asr-25-4bit/AudioEncoder.mlmodelc/weights/weight.bin": {
+     "size": 420098432,
+     "sha256": "38ddff0836a4c988323fc6e8631168f56c76c853954c6377c7547694057a4c79"
+    },
+    "breeze-asr-25-4bit/MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "65c0a27cbb08458a17a5f2f26f63590ac7445ae42ecd2faf19fe233803362452"
+    },
+    "breeze-asr-25-4bit/MelSpectrogram.mlmodelc/coremldata.bin": {
+     "size": 389,
+     "sha256": "bab29405bb558e6fc737dbc16d705084e6362a864815f5fef6ddbcc403547b8c"
+    },
+    "breeze-asr-25-4bit/MelSpectrogram.mlmodelc/weights/weight.bin": {
+     "size": 354080,
+     "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "breeze-asr-25-4bit/TextDecoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "c203626fa3c05da84525b6582c40e504508be28e301f2a1c17d7cb0cfdc42232"
+    },
+    "breeze-asr-25-4bit/TextDecoder.mlmodelc/coremldata.bin": {
+     "size": 698,
+     "sha256": "df224d749ecc3044fa1c14514a3f04fd5c0f1d994e744f0c9f6949a81a397dee"
+    },
+    "breeze-asr-25-4bit/TextDecoder.mlmodelc/weights/weight.bin": {
+     "size": 667840114,
+     "sha256": "abe0a4a639225f029bcebe94418052b54c1007a4bd29627af0d4667605179c54"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "phate334/Breeze-ASR-25-ct2",
+   "createdAt": "2025-06-19T15:13:39.000Z",
+   "lastModified": "2025-06-21T07:06:59.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "ac4ec98cf46e00218e29e704b3181a2d7bd94f77",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25",
+    "openai/whisper-large-v2"
+   ],
+   "weight_files": {
+    "model.bin": {
+     "size": 3086913037,
+     "sha256": "32110e9b5e9c79d19c870c78a181adc1c7119cb91be0cb5f3d4ac8cb4d91ed38"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "rickylin20260522/Breeze-ASR-25-mlx",
+   "createdAt": "2026-07-22T02:06:14.000Z",
+   "lastModified": "2026-07-22T02:12:30.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "f1bab153906872b6779fcfb89001e38d7db3e6ec",
+   "base_model": [
+    "openai/whisper-large-v2",
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "model.safetensors": {
+     "size": 3082904192,
+     "sha256": "dbe62a8df37d0de2e3bae26b581420b0190d25c879c6d9c45c1e4a82f468fadc"
+    },
+    "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt": {
+     "size": 6173616862,
+     "sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    },
+    "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt": {
+     "size": 3087008569,
+     "sha256": "9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.48.3",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 1607,
+   "added_tokens_max_id": 51864,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1258,
+    "st_metadata": {
+     "format": "mlx"
+    },
+    "dtypes": [
+     "F16"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": null,
+    "mel_bins": 3,
+    "key_sample": [
+     "decoder.blocks.0.attn.key.weight",
+     "decoder.blocks.0.attn.out.bias"
+    ]
+   },
+   "n_probes": 1,
+   "status": "shape-mismatch (not large-v1/v2 geometry); probes matched=1"
+  },
+  {
+   "repo": "rueispaw/Breeze-ASR-25-mlx-q8",
+   "createdAt": "2026-07-11T07:55:35.000Z",
+   "lastModified": "2026-07-11T07:57:04.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "eac9a5507907ef1b811e033e146052e95be22280",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 1644525304,
+     "sha256": "e4f8afaf5f5dc4c1a8d9e74e0101f5c66f4d6148db17b73d005fb753d071a8cf"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "schsu/breeze-asr-25-coreai-fp16",
+   "createdAt": "2026-11-30T03:19:22.000Z",
+   "lastModified": "2026-11-30T12:39:52.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "f6201aab634c828e648c0c98fc9ba0ec312d1972",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {},
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "schsu/breeze-asr-25-mlx",
+   "createdAt": "2026-04-24T08:31:19.000Z",
+   "lastModified": "2026-04-24T08:48:33.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "6e48985d562fcf19e80daf8bebf84fb994fb3cc7",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "weights.safetensors": {
+     "size": 3082909389,
+     "sha256": "c75f7bf32b82421d73d5e6f198883a60863613ae63cb59dc66a78edd72c62364"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "shaobai880824/breeze-asr-25-final-chinese",
+   "createdAt": "2025-07-22T07:04:54.000Z",
+   "lastModified": "2025-07-22T18:01:36.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "61d6299d3da4b3577b957f89d524dabec6969bdb",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model-00001-of-00002.safetensors": {
+     "size": 4992706480,
+     "sha256": "d8714db796b0e03e43ec876a6facf74dc61760b2f81f19ce8ff7feabd738589b"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 1180663192,
+     "sha256": "59f2ea39ea6923d473b2a3ccc3ddf95e2722f4fd3def5aeb9421023bd57d681a"
+    },
+    "training_args.bin": {
+     "size": 5496,
+     "sha256": "0d5182c27d4b71a819a1e0c2bf6d2809bb422ff961d86ed62a7ab03685779c6e"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.53.2",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.007884164421959706,
+   "d_ct": 0.002649515060009137,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.9418540973490346,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.0025653920184078114,
+     0.002010513104101532,
+     0.6211930127323438
+    ],
+    "encoder.conv1.weight": [
+     0.005918332836320583,
+     0.00567484298093186,
+     0.28389394551197383
+    ],
+    "encoder.layer_norm.weight": [
+     0.0014068243956625699,
+     0.00016081632888792147,
+     0.9934577698136683
+    ],
+    "decoder.layer_norm.weight": [
+     0.0019395793454066422,
+     7.098248430956666e-05,
+     0.9993309570059091
+    ],
+    "decoder.embed_positions.weight": [
+     0.007349355027717922,
+     0.007153473462474894,
+     0.22931011855688346
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.02472294056711722,
+     0.006143902099054174,
+     0.9686234078326863
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.00528502042302326,
+     0.005009150441065093,
+     0.31887149071311416
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.0022844138822349525,
+     0.0016080458575385796,
+     0.7105945724614808
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.020857645608729238,
+     0.020730349132344093,
+     0.11404899998465053
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0017371087286747184,
+     0.0005750906913264075,
+     0.9436368530425229
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.002402259877044958,
+     0.0016039654760843477,
+     0.7444727115611155
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.014036501781131349,
+     0.013953919181371097,
+     0.10826338625735846
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0017283153764146564,
+     0.0003739733278679007,
+     0.9763288096801291
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.0028568977334271005,
+     0.0023484481601088987,
+     0.5694701060751715
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.00768553048669,
+     0.0075078112279430165,
+     0.2144524804434422
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0019626700081921537,
+     0.0002521930596242526,
+     0.9917144471901052
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.004116950111946124,
+     0.0017365990784629414,
+     0.9067630265729918
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.02339853287143359,
+     0.00506242903638639,
+     0.9763391549644035
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.036811579690743536,
+     0.008689970323159888,
+     0.9718576389053745
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0015473362436458952,
+     0.0003212221261092567,
+     0.9782216349910337
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.0076006415462092965,
+     0.002674793389309985,
+     0.936049384617507
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.02095119271729104,
+     0.004501265027082143,
+     0.9767321580793171
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.061092122860603414,
+     0.011836024905295032,
+     0.9816704779852531
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.001879678307089304,
+     0.00027165843360049837,
+     0.9895094252067594
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.007571848742917104,
+     0.0022062055399753528,
+     0.9566106444342294
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.02269344287190695,
+     0.005424068713245702,
+     0.9710348185688211
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.09372478702771601,
+     0.013958080125990126,
+     0.9890319841904425
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.001663541485795711,
+     0.00033589993520255837,
+     0.979460765113525
+    ]
+   }
+  },
+  {
+   "repo": "shaobai880824/breeze-asr-25-final-corrected",
+   "createdAt": "2025-07-21T17:26:57.000Z",
+   "lastModified": "2025-07-22T06:07:25.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "1dd4fe4e8f93ff07d44033010e84e39d936bf650",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model-00001-of-00002.safetensors": {
+     "size": 4992706480,
+     "sha256": "c946d214579bbad6a39ffdad7be3ef8ba37ed103b3bf4d9132821817a0274201"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 1180663192,
+     "sha256": "f727133a89d941c4e6f6bca454ca2030e60f37fbe99d1a73dfb3205ef1bf9ab4"
+    },
+    "training_args.bin": {
+     "size": 5496,
+     "sha256": "5aa513d988a4fec7fc62552dab34398306b8e132d2732981efaa171532c8df4e"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.53.2",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.007929590940433925,
+   "d_ct": 0.002785012924075437,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.9363067378148809,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.002710580330732573,
+     0.0022212094883111056,
+     0.5734626592757075
+    ],
+    "encoder.conv1.weight": [
+     0.005887057828631603,
+     0.005639697010779449,
+     0.28683104306998425
+    ],
+    "encoder.layer_norm.weight": [
+     0.0014104420662604522,
+     0.00018035229621483472,
+     0.9917998197263542
+    ],
+    "decoder.layer_norm.weight": [
+     0.0019401879289049674,
+     9.513978748800984e-05,
+     0.9987982910183075
+    ],
+    "decoder.embed_positions.weight": [
+     0.0060700610415909285,
+     0.005835334382587633,
+     0.2753665462496329
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.024866919300065217,
+     0.006713728915032757,
+     0.9628570409131477
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.005390894587499347,
+     0.0051195708287285506,
+     0.3132634043945084
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.002156445207498982,
+     0.0014211368018525337,
+     0.7524553992567782
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.020760632805594703,
+     0.02060028430793717,
+     0.1325178850409889
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0017194405003070942,
+     0.0005739162829027536,
+     0.9426679839542436
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.0026382281990114777,
+     0.001918728001682749,
+     0.6864954210114395
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.014803657801749314,
+     0.014732634727721794,
+     0.09819447485899248
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.001719404842544587,
+     0.0004019773858345789,
+     0.9722951863702209
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.0029447611961119537,
+     0.002409558518333461,
+     0.5758238939405509
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.00839389369567593,
+     0.008159681649412878,
+     0.23895849246761466
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.001950895213329845,
+     0.0002634238045164581,
+     0.9908504539405311
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.003931912475042179,
+     0.0013997657951407853,
+     0.9345149929370095
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.023337801197891795,
+     0.005227960781627674,
+     0.9745891768673057
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.036712821830747686,
+     0.008379322199112575,
+     0.9737402628896927
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0015465722317986022,
+     0.0003079813033061047,
+     0.9799839759328899
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.007571953417698598,
+     0.0026205768507900945,
+     0.9382214035281456
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.02144115065679759,
+     0.004747335091715298,
+     0.9752065413500487
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.061104933916053074,
+     0.012014073403783805,
+     0.9811121647528388
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0018796089160292428,
+     0.0002613544222017567,
+     0.9902912515505757
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.00772786248283988,
+     0.002457901268742747,
+     0.9481285743313941
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.02261447205799374,
+     0.00551193508374274,
+     0.9699018229690997
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.09351726569025508,
+     0.017344959720153007,
+     0.983019006460453
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0016805283031951451,
+     0.0003740335793121722,
+     0.9749326926209704
+    ]
+   }
+  },
+  {
+   "repo": "shaobai880824/breeze-asr-25-local-hokkien_v1",
+   "createdAt": "2025-07-31T10:41:32.000Z",
+   "lastModified": "2025-08-03T11:36:06.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "6e94cde52d0bb86cd41f33ddfa639ce01d726d22",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model-00001-of-00002.safetensors": {
+     "size": 4992706480,
+     "sha256": "8ce549dd97dcf93213e62f95e0ebded5b82716367e0cf4860a20e2f2d708c904"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 1180663192,
+     "sha256": "6fcb0b2af461ca06eef6d09d2b487861f4d622ffb8911e08fe95fea843d351f9"
+    },
+    "training_args.bin": {
+     "size": 5969,
+     "sha256": "8601273889ae465210c9be9fb3d768ecacc35ab6a413da9f79aa56b99e50c225"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.53.3",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 1607,
+   "added_tokens_max_id": 51864,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.011145971439487626,
+   "d_ct": 0.008304959676890714,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.6670253726823453,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.005943913491651126,
+     0.005729141740583052,
+     0.26658858217045733
+    ],
+    "encoder.conv1.weight": [
+     0.012412044099256721,
+     0.01229694114845704,
+     0.13587923281280773
+    ],
+    "encoder.layer_norm.weight": [
+     0.0014847264473913748,
+     0.000526624548499359,
+     0.9350502005316416
+    ],
+    "decoder.layer_norm.weight": [
+     0.001950963011902603,
+     0.00036199577335766376,
+     0.9827133221991854
+    ],
+    "decoder.embed_positions.weight": [
+     0.026636230209374712,
+     0.026581822049770144,
+     0.06374640102985282
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.031032795641340354,
+     0.019683610995871917,
+     0.7730526517605713
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.015879676626671165,
+     0.015790688365246008,
+     0.10575450876089572
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.004524067929493762,
+     0.004182292040158576,
+     0.38172816347358784
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.03892074826881919,
+     0.03884529394633708,
+     0.06568002189335863
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0023149180119829034,
+     0.0015916246508879245,
+     0.7265442576854848
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.005044249709267366,
+     0.004670275756272065,
+     0.37887388489177337
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.021281799531408657,
+     0.021205802485118098,
+     0.08432861585082922
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.002058977905874936,
+     0.0011803034063199607,
+     0.8194139956485373
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.007367546740422956,
+     0.007158367475891881,
+     0.2371740365637847
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.012827369183091014,
+     0.012706595836272375,
+     0.13827541147921635
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0022071608432745584,
+     0.0010267801384805312,
+     0.885227551586152
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.0064758947971033575,
+     0.005286786347839488,
+     0.5777258950320662
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.02874567617980207,
+     0.01665982689175146,
+     0.8153481729420325
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.03818277175150634,
+     0.014858534191617947,
+     0.9216497039618724
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0021110492503655705,
+     0.0015032978299348713,
+     0.7021891128500952
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.01255291446529881,
+     0.009634762523987761,
+     0.6459211217217429
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.025375255834186747,
+     0.014970599459994533,
+     0.8074389848503449
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.060677160811741036,
+     0.022041213158487137,
+     0.9358393291697226
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0021356472533547977,
+     0.0011034564431395217,
+     0.8563771002774782
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.010009073202385869,
+     0.0067483293431370595,
+     0.7386747901590376
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.02535402470678721,
+     0.013294772427341232,
+     0.8517926799434772
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.09314197084060125,
+     0.02407681623621158,
+     0.9671523792124399
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0019956367678785336,
+     0.0011535722792782037,
+     0.8160780581401244
+    ]
+   }
+  },
+  {
+   "repo": "shaobai880824/breeze-asr-25-zh-t4",
+   "createdAt": "2025-07-18T12:47:37.000Z",
+   "lastModified": "2025-07-19T14:11:24.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "7b0aef3c1c3617f47195806ac21fc455abf398e0",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model-00001-of-00002.safetensors": {
+     "size": 4992706480,
+     "sha256": "b3508d59734fe44bab3c9b3f1f413d0d808cdeba5dbf8ce0a6fc76cdd9982e2d"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 1180663192,
+     "sha256": "d3b6b78a5b694bed18907c4ee943758dfae3d579257411381e7786d6300d0a58"
+    },
+    "model.safetensors": {
+     "size": 3086759768,
+     "sha256": "7c93430fb7cda2452dc7b574bf67dec1428e9a8e59c0da6865bab8a2dd39baf6"
+    },
+    "training_args.bin": {
+     "size": 5560,
+     "sha256": "137d0929f18565db19c616bcb7392ee4c71db13d6459f3f5e43b4d22e421d5b2"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.53.2",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F16"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.00742193916098141,
+   "d_ct": 3.732320099005652e-09,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.9999999999998737,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.0016013244107545958,
+     0.0,
+     1.0
+    ],
+    "encoder.conv1.weight": [
+     0.001690780993611276,
+     0.0,
+     1.0
+    ],
+    "encoder.layer_norm.weight": [
+     0.0014046334773959621,
+     0.0,
+     1.0
+    ],
+    "decoder.layer_norm.weight": [
+     0.0019404298235538777,
+     0.0,
+     1.0
+    ],
+    "decoder.embed_positions.weight": [
+     0.0016679211574126425,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.023931950315167594,
+     1.2253549874125535e-08,
+     0.9999999999998689
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.0016859177902435612,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.0016666246434799204,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.001796421878524858,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.001628336588252933,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.001774794627743637,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.0016323433749552301,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0016772866952931794,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.0015923709661923556,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.0016496406754473534,
+     0.0,
+     1.0
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0019409101568805044,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.0036920503508171836,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.022678515440017845,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.03638536952381891,
+     9.201747158842733e-08,
+     0.9999999999968017
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.001508195715308548,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.0071226839788606725,
+     1.9165200790115093e-08,
+     0.9999999999964607
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.020740482522907524,
+     3.37687249840846e-08,
+     0.9999999999986782
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.06202998578336061,
+     1.0372211756701595e-07,
+     0.9999999999986052
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0018669700103757989,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.007246619373499475,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.02218356996006509,
+     0.0,
+     1.0
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.09343758217698704,
+     1.497080803850195e-07,
+     0.9999999999987338
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0016468032817149435,
+     0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "repo": "talkyon/breeze-asr-25-whisper-cpp",
+   "createdAt": "2026-01-31T15:27:37.000Z",
+   "lastModified": "2026-09-04T13:41:38.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "746250942669bcd137b19a30ded3bf6723618d58",
+   "base_model": [
+    "MediaTek-Research/Breeze-ASR-25"
+   ],
+   "weight_files": {
+    "ggml-breeze-asr-25-q8_0.bin": {
+     "size": 1656129708,
+     "sha256": "669eb226a0e23b42465a6d2f60ce1902fbd534e19faab59511730420eb25e90d"
+    },
+    "ggml-breeze-asr-25.bin": {
+     "size": 3094623708,
+     "sha256": "c687f9af3ca45d99d651d092d3dc0ff6fcb63c6c75b8782927c23a9372492b3e"
+    },
+    "ggml-breeze-asr-26-q8_0.bin": {
+     "size": 1656129691,
+     "sha256": "718b3741462d355c9ab66716f57f78d3b4f6fafcc68befad7edcd61665e75f35"
+    },
+    "ggml-breeze-asr-26.bin": {
+     "size": 3094623691,
+     "sha256": "52ef40145d0b5d7ecb012e9dd6d92f4865bf58f01a27e62e852b71945944d676"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "tecxmate/VoiceTecx-models",
+   "createdAt": "2026-11-28T07:01:12.000Z",
+   "lastModified": "2026-12-06T15:38:09.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "78a07b019e807ef3879f69b94df62790e6463a76",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "ggml-breeze-asr-25-q5_0.bin": {
+     "size": 1080732108,
+     "sha256": "9be65cda66ee424a261cae9e9864e5aceb2f1be63cc01e5b670e57d022fdf335"
+    },
+    "ggml-breeze-asr-25-q6_k.bin": {
+     "size": 1284518758,
+     "sha256": "f1caf5fa0dc2f7b0b32c37dc30c36d90e8e5b028fc1e912f2d2b52bb6d8c60ad"
+    },
+    "ggml-large-v3-turbo-q4_k.bin": {
+     "size": 473992235,
+     "sha256": "d38365546b666ebf35d903cd7da8a665a33a2c0e4817a7268c69c4997b225c33"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "thomas0104/whisper-large-v2-nan-tw-only-char",
+   "createdAt": "2023-03-01T08:08:34.000Z",
+   "lastModified": "2023-09-18T09:58:56.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "ff827938e8072c2f02c90cec2ef79602ad2581d7",
+   "base_model": "openai/whisper-large-v2",
+   "weight_files": {
+    "model.safetensors": {
+     "size": 6173370152,
+     "sha256": "d17c864aaf5735c52e68577518fc29a2aa25658226a41827947915ed1a04e96f"
+    },
+    "pytorch_model.bin": {
+     "size": 6173655480,
+     "sha256": "4ef4e1637cc218a82689705eefba3dfb4c61dd4754c6462e1492eb4c9dee2738"
+    },
+    "training_args.bin": {
+     "size": 3643,
+     "sha256": "2b78218ecb7d4932704318f2257ac662fee836470cd82b3faba3d2cce28a97be"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.27.0.dev0",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 106,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "trainer_state": {
+    "global_step": 5000,
+    "epoch": 6.0532,
+    "best_model_checkpoint": null,
+    "max_steps": 5000
+   },
+   "weights_info": {
+    "format": "safetensors",
+    "n_tensors": 1259,
+    "st_metadata": {
+     "format": "pt"
+    },
+    "dtypes": [
+     "F32"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.decoder.embed_positions.weight",
+     "model.decoder.embed_tokens.weight"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.003221638257485832,
+   "d_ct": 0.008093550262871741,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": -0.0005986242686963076,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.002735315145922685,
+     0.0031360810947036197,
+     0.024229166138401606
+    ],
+    "encoder.conv1.weight": [
+     0.006751043264292894,
+     0.006961318289740602,
+     -0.0010742724735927957
+    ],
+    "encoder.layer_norm.weight": [
+     0.00020511318201366002,
+     0.0014302723245222856,
+     -0.05295504876808299
+    ],
+    "decoder.layer_norm.weight": [
+     7.809047405777713e-05,
+     0.001937130538627651,
+     0.06662576871592972
+    ],
+    "decoder.embed_positions.weight": [
+     0.005039387153106371,
+     0.005304733217425599,
+     0.002180705940572991
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.007732853158857265,
+     0.025156954967947117,
+     -0.0012367607936337893
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.005969798430298768,
+     0.006203707142758938,
+     -0.0002424839005924011
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.0018890054047334115,
+     0.0025584452252114575,
+     -0.031523362418820415
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.021819583223252934,
+     0.021910723344310646,
+     -0.009311519680540283
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0008198037517394004,
+     0.0018169074622826575,
+     0.008543847627193058
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.0021516902882506616,
+     0.0027894947355150174,
+     -0.00017080193235790092
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.01588601361317818,
+     0.015910768435067398,
+     0.03582568335813093
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.00047856770333100054,
+     0.001723854440816105,
+     0.04416578409522126
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.0032954909300731004,
+     0.003645226790773917,
+     0.0100852700577979
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.008392907169043683,
+     0.00848987535203349,
+     0.03990990911204225
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.00030390968126771904,
+     0.001958193118340036,
+     0.0212932306437658
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.002002487384029422,
+     0.004191011661218945,
+     0.005510122183393046
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.0063017767499848895,
+     0.023064975971015683,
+     0.07700127654025647
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.00966698183418751,
+     0.03763209868255356,
+     0.00022480558710203773
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0005316308239431099,
+     0.0016066508467261103,
+     -0.014930440693780364
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.0040060568235933776,
+     0.00820971770897845,
+     -0.010523781622026662
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.005219293009825119,
+     0.021110328668249235,
+     0.05387091123535338
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.014308606457489704,
+     0.06336354770443506,
+     0.025830262881894536
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.0003089910520202864,
+     0.0019035259001682191,
+     -0.036390430312357155
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.002598483298392244,
+     0.00759863478351007,
+     0.040527671989852035
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.006544428541384644,
+     0.023251922062438635,
+     -0.01985074850493349
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.013962655189489534,
+     0.09470947254685033,
+     0.029630920770512034
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0004187433389308186,
+     0.001676468167359588,
+     0.05589377726486874
+    ]
+   }
+  },
+  {
+   "repo": "thomas0104/whisper_large_v2_nan_tw",
+   "createdAt": "2023-01-04T16:30:10.000Z",
+   "lastModified": "2023-09-27T18:15:08.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "f1d11439c1968b3b6abbc9a33a6f6f6d57e8aab9",
+   "base_model": "openai/whisper-large-v2",
+   "weight_files": {
+    "pytorch_model.bin": {
+     "size": 6173655480,
+     "sha256": "3188774266c73ada0739b0fd1490a8539b9c520bebadbceba50c4f2827534b84"
+    },
+    "training_args.bin": {
+     "size": 3515,
+     "sha256": "a39e756ebfd11d5574326d04a3fbcc24fe52c770ac2a1ed2a69eaadffe5d2ddd"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.25.1",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 107,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "trainer_state": {
+    "global_step": 5000,
+    "epoch": 6.0532,
+    "best_model_checkpoint": null,
+    "max_steps": 5000
+   },
+   "weights_info": {
+    "format": "torch-zip",
+    "n_tensors": 1259,
+    "dtypes": [
+     "FloatStorage"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.encoder.conv1.weight",
+     "model.encoder.conv1.bias"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.007962457774527724,
+   "d_ct": 0.010902562299862929,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": -0.003018203012258005,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.00477166654221752,
+     0.005068242647168088,
+     -0.02298452345690118
+    ],
+    "encoder.conv1.weight": [
+     0.0124232609505637,
+     0.012538999467515861,
+     -0.000714666680990169
+    ],
+    "encoder.layer_norm.weight": [
+     0.0005038797553731865,
+     0.0014966556869192079,
+     -0.009169831618766186
+    ],
+    "decoder.layer_norm.weight": [
+     0.0003066507667668847,
+     0.001984113463445844,
+     -0.06389516115898558
+    ],
+    "decoder.embed_positions.weight": [
+     0.020288063712927823,
+     0.02035889252402791,
+     -0.0015489089473661908
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.01966341565541161,
+     0.031024290782529503,
+     -0.0035083298559263746
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.014500781583107246,
+     0.014600149936843089,
+     -0.0009774351012747805
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.00478912547436468,
+     0.005142252417628553,
+     -0.04539473363518352
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.03851625862720173,
+     0.03849367828697778,
+     0.03652153340841319
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.0016747195312702477,
+     0.002357449446055262,
+     -0.01846718374188135
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.004954131408819197,
+     0.005217356392025137,
+     0.02693117434236153
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.023593856575852,
+     0.02360420817555883,
+     0.02769531753156592
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.0010909965069316589,
+     0.0020060531799277366,
+     -0.005555878736772651
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.007159137465669271,
+     0.00733893260784718,
+     -0.0035387121378432198
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.013012061335028411,
+     0.013126351111099778,
+     -0.00503286235507771
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0007697973322171415,
+     0.002111406130587377,
+     -0.03284392215090421
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.004538253860305545,
+     0.005828273296911615,
+     0.00798602441608047
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.019235660253927606,
+     0.028692492296358858,
+     0.06994808643517764
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.014699005050171101,
+     0.03886356446375853,
+     0.02664331141476964
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.0017005808553974472,
+     0.002285466886705735,
+     -0.011020222374173199
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.009028414853939336,
+     0.011465013110554855,
+     0.006477468039138004
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.012877206814171462,
+     0.024364613967379482,
+     0.004161765118325974
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.020382229903634717,
+     0.06472535658363797,
+     0.032618822125633044
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.00080239608493027,
+     0.002060547967798343,
+     -0.038718562515249313
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.00680664266101644,
+     0.00989403490216783,
+     0.00964858617062066
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.014067623529131525,
+     0.026691584236193312,
+     -0.036050748425113514
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.024284403059486048,
+     0.09474411541761664,
+     0.10260068305479
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.0010254407964928115,
+     0.0019631658849721604,
+     -0.02667248624648434
+    ]
+   }
+  },
+  {
+   "repo": "thuniverse-ai/Breeze-ASR-25-ct2",
+   "createdAt": "2026-06-25T01:52:48.000Z",
+   "lastModified": "2026-11-12T03:55:52.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "38ae147b049822fae5cfd4b60e3cf670fd4b2809",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "model.bin": {
+     "size": 6173768717,
+     "sha256": "4b802df7d0bcde4d88ce7000dd3179d58155243472368fd187bfcc50a43e9c28"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "vasista22/whisper-hindi-large-v2",
+   "createdAt": "2023-01-14T14:34:03.000Z",
+   "lastModified": "2023-04-24T21:14:45.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "f98540cee2b8cba5b3f7d1b123608dda0a5f5a95",
+   "base_model": null,
+   "weight_files": {
+    "flax_model.msgpack": {
+     "size": 6173264923,
+     "sha256": "19ce1401808782bed996a352441d0ed88060aa2342db82201397e01b74d3cbb0"
+    },
+    "pytorch_model.bin": {
+     "size": 6173647530,
+     "sha256": "4202d803d6855f2d147a2dd657b968a9680633d879cf41a13976d98159d21883"
+    },
+    "training_args.bin": {
+     "size": 3631,
+     "sha256": "fccb8a934e12ede04a821a30d8ff09058fe616e8ef0e91291b17859c7a1d6c5b"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.27.4",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "added_tokens_n": 107,
+   "added_tokens_max_id": 50363,
+   "added_tokens_nonstandard": null,
+   "weights_info": {
+    "format": "torch-zip",
+    "n_tensors": 1259,
+    "dtypes": [
+     "FloatStorage"
+    ],
+    "has_proj_out": false,
+    "vocab_rows": 51865,
+    "mel_bins": 80,
+    "key_sample": [
+     "model.encoder.conv1.weight",
+     "model.encoder.conv1.bias"
+    ]
+   },
+   "n_probes": 28,
+   "status": "ok",
+   "d_c0": 0.03219761470299699,
+   "d_ct": 0.03300048145169388,
+   "d_t0": 0.0074219391565936545,
+   "cos_d": 0.006177609133820289,
+   "per_probe": {
+    "encoder.conv1.bias": [
+     0.02925692709552799,
+     0.029237927823786855,
+     0.04021953535202849
+    ],
+    "encoder.conv1.weight": [
+     0.03855708322111223,
+     0.038586175958789964,
+     0.00473658272676118
+    ],
+    "encoder.layer_norm.weight": [
+     0.002302502936043878,
+     0.00268590223806365,
+     0.009398397265904815
+    ],
+    "decoder.layer_norm.weight": [
+     0.0011967583838955356,
+     0.002318309481118166,
+     -0.037722024007235413
+    ],
+    "decoder.embed_positions.weight": [
+     0.1334047678225527,
+     0.13340910002597087,
+     0.002900148164904534
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.weight": [
+     0.07712156782258588,
+     0.08053144328443562,
+     0.009190407043979604
+    ],
+    "encoder.layers.31.self_attn.q_proj.weight": [
+     0.05946985920103108,
+     0.05949497404464299,
+     -0.0005927727857511114
+    ],
+    "encoder.layers.0.self_attn.q_proj.bias": [
+     0.022507278260904668,
+     0.02260340522054915,
+     -0.01955400172302528
+    ],
+    "encoder.layers.0.fc2.bias": [
+     0.06778796896472872,
+     0.0677879547598036,
+     0.014377622371269707
+    ],
+    "encoder.layers.0.final_layer_norm.weight": [
+     0.007961546284858666,
+     0.008140492065999186,
+     -0.008553599811368528
+    ],
+    "encoder.layers.15.self_attn.q_proj.bias": [
+     0.019871143647599072,
+     0.01991521186709452,
+     0.020023519795785396
+    ],
+    "encoder.layers.15.fc2.bias": [
+     0.031131050913253834,
+     0.03113791017366173,
+     0.021283694924852353
+    ],
+    "encoder.layers.15.final_layer_norm.weight": [
+     0.007268564141497778,
+     0.00750041522426322,
+     -0.024853277535597944
+    ],
+    "encoder.layers.31.self_attn.q_proj.bias": [
+     0.028236386893036012,
+     0.02822789401682967,
+     0.03194300298173657
+    ],
+    "encoder.layers.31.fc2.bias": [
+     0.02153152309907856,
+     0.021627269975409032,
+     -0.01795275492003416
+    ],
+    "encoder.layers.31.final_layer_norm.weight": [
+     0.0066863276771957515,
+     0.006960454390014051,
+     0.0010804366156245608
+    ],
+    "decoder.layers.0.self_attn.q_proj.bias": [
+     0.024155184757627807,
+     0.024355408948962803,
+     0.022888401933690336
+    ],
+    "decoder.layers.0.encoder_attn.q_proj.bias": [
+     0.0488675929591372,
+     0.05531900087094879,
+     -0.0712746020586139
+    ],
+    "decoder.layers.0.fc2.bias": [
+     0.03232687673483326,
+     0.0476058004905376,
+     0.042929433403437335
+    ],
+    "decoder.layers.0.final_layer_norm.weight": [
+     0.004058778471276308,
+     0.004354567262596184,
+     -0.017413711237151085
+    ],
+    "decoder.layers.15.self_attn.q_proj.bias": [
+     0.03060596220414138,
+     0.031201271875342346,
+     0.03255904588185034
+    ],
+    "decoder.layers.15.encoder_attn.q_proj.bias": [
+     0.07151938136744933,
+     0.07313842076319943,
+     0.0656506576447604
+    ],
+    "decoder.layers.15.fc2.bias": [
+     0.031729268334786814,
+     0.06943571986996872,
+     0.010963593550763389
+    ],
+    "decoder.layers.15.final_layer_norm.weight": [
+     0.007830260957502885,
+     0.008067883248918918,
+     -0.00976410674240673
+    ],
+    "decoder.layers.31.self_attn.q_proj.bias": [
+     0.022790610268554102,
+     0.02409648640959042,
+     -0.02638712686888964
+    ],
+    "decoder.layers.31.encoder_attn.q_proj.bias": [
+     0.04893784324774617,
+     0.05516339969231471,
+     -0.07197365327022841
+    ],
+    "decoder.layers.31.fc2.bias": [
+     0.11906641491863902,
+     0.14882924327120428,
+     0.047535000956946585
+    ],
+    "decoder.layers.31.final_layer_norm.weight": [
+     0.004280846695254633,
+     0.00459828619859381,
+     -0.007388614665477498
+    ]
+   }
+  },
+  {
+   "repo": "weiren119/Breeze-ASR-25-coreml-4bit-palette",
+   "createdAt": "2026-03-02T22:58:17.000Z",
+   "lastModified": "2026-03-02T22:58:22.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "3fc162355f3460de6b1e53518a1678cea06464d9",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "3d2c177132259e47e55414523380b3d58181718fced2f5d930d1f87e1eb27dc6"
+    },
+    "AudioEncoder.mlmodelc/coremldata.bin": {
+     "size": 408,
+     "sha256": "dffe85812f672bdef4b92b97366b5a1327fa07384428c3c36fbc166769dc2cfc"
+    },
+    "AudioEncoder.mlmodelc/weights/weight.bin": {
+     "size": 420098432,
+     "sha256": "38ddff0836a4c988323fc6e8631168f56c76c853954c6377c7547694057a4c79"
+    },
+    "MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "f13344ac39a8b1fa051393b4350f2e7bccd47d2029dcc870accc7ff6afda9e6a"
+    },
+    "MelSpectrogram.mlmodelc/coremldata.bin": {
+     "size": 389,
+     "sha256": "177ccfd895f787f8e7fa774eddc45b5bcf27c1040eb0508d38bfd673377e6013"
+    },
+    "MelSpectrogram.mlmodelc/weights/weight.bin": {
+     "size": 354080,
+     "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "TextDecoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "4726ff88313e447dd214007c45cdd2bef517fb1e388cda5feb58fd348cdf1e1a"
+    },
+    "TextDecoder.mlmodelc/coremldata.bin": {
+     "size": 698,
+     "sha256": "4381727fcd9f430df03ca107178c617710458d053908956a54418282af4a9ed4"
+    },
+    "TextDecoder.mlmodelc/weights/weight.bin": {
+     "size": 677670386,
+     "sha256": "90ff4a23e121fca7cc47fc5d5c19d723c127d7ea9af113ef1e918fdba9cf2f72"
+    }
+   },
+   "config": {
+    "_name_or_path": "openai/whisper-large-v2",
+    "architectures": [
+     "WhisperForConditionalGeneration"
+    ],
+    "transformers_version": "4.48.3",
+    "vocab_size": 51865,
+    "num_mel_bins": 80,
+    "torch_dtype": "float32",
+    "d_model": 1280,
+    "encoder_layers": 32,
+    "decoder_layers": 32,
+    "apply_spec_augment": false,
+    "mask_time_prob": 0.05,
+    "mask_feature_prob": 0.0,
+    "dropout": 0.0
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  },
+  {
+   "repo": "weiren119/Breeze-ASR-25-coreml-int8",
+   "createdAt": "2026-02-26T00:45:23.000Z",
+   "lastModified": "2026-02-28T03:02:25.000Z",
+   "gated": false,
+   "private": false,
+   "sha": "439bfde34a69b1dd8e0f319fda64f0dac0b3608c",
+   "base_model": "MediaTek-Research/Breeze-ASR-25",
+   "weight_files": {
+    "AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "9b2b8e48f6fa6bb3ac0c734ebe19d1b0755bb951bc6d64c91d92668b908ce0f3"
+    },
+    "AudioEncoder.mlmodelc/coremldata.bin": {
+     "size": 318,
+     "sha256": "538f3fd028a3760cf9764711844f211934352c76a15d9978ec15df7705c8d9f3"
+    },
+    "AudioEncoder.mlmodelc/weights/weight.bin": {
+     "size": 638081152,
+     "sha256": "a737196bbf0d5ad87724df53250a2f474a01998938f72ac57ec66a9c8710d6a3"
+    },
+    "MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "e956e295dc0fe24b0dc7035ab4d4240df5739ee07c6bc8c9728371887a0a47a5"
+    },
+    "MelSpectrogram.mlmodelc/coremldata.bin": {
+     "size": 330,
+     "sha256": "5505452cb69b6ff7d83320e346c0aa48e90c768d189c0e634215a4c98ffc468c"
+    },
+    "MelSpectrogram.mlmodelc/weights/weight.bin": {
+     "size": 354080,
+     "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "TextDecoder.mlmodelc/analytics/coremldata.bin": {
+     "size": 243,
+     "sha256": "dfbfa0905af0c19196c6aafc39011e1fe03d4dd904d0994a2eb0bbf7b25b4cc7"
+    },
+    "TextDecoder.mlmodelc/coremldata.bin": {
+     "size": 344,
+     "sha256": "c1fba1623ab31cdbf7aadd78345ce01f9d8a1681bd030649891908724411fa43"
+    },
+    "TextDecoder.mlmodelc/weights/weight.bin": {
+     "size": 908050674,
+     "sha256": "243ba063f86259cd274f28904d0c36360599fd6c65dfd9af166c8080b12af85c"
+    }
+   },
+   "config": {
+    "_name_or_path": null,
+    "architectures": null,
+    "transformers_version": null,
+    "vocab_size": null,
+    "num_mel_bins": null,
+    "torch_dtype": null,
+    "d_model": null,
+    "encoder_layers": null,
+    "decoder_layers": null,
+    "apply_spec_augment": null,
+    "mask_time_prob": null,
+    "mask_feature_prob": null,
+    "dropout": null
+   },
+   "status": "no-hf-weights (CT2/GGML/adapter-only or other)"
+  }
+ ]
+}

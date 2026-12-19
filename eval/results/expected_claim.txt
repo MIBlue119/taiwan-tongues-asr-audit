@@ -1,0 +1,58 @@
+Expected claim, written 2026-12-19 21:18 (+0800), before any model produced a single hypothesis.
+Known at this point: dataset READMEs, test.tsv contents, model cards, upstream evaluate_asr.py.
+Not yet known: any CER.
+
+Sentence I expect to be able to write after the run
+---------------------------------------------------
+"On the ministry's own demo test sets, with identical decoding and identical text
+normalisation, Taiwan-Tongues-ASR-CE-v1.0 has a lower CER than openai/whisper-large-v2 on
+Mandarin (Common Voice zh-TW, N=1267), and a much lower CER on Hakka (TTS, N=50). On
+Hokkien (Common Voice nan-tw, N=302) every model has a CER above 40%."
+
+Per-language expectations and what I think bounds each number
+--------------------------------------------------------------
+zhtw (N=1267, read Common Voice, ~8 Han characters per utterance)
+  expect: all four models between 5% and 15% CER; ministry <= whisper-large-v2 by a few points.
+  bound : homophones and variant characters in very short context-free sentences;
+          Common Voice may be in the training data of any of these models.
+
+hokkien (N=302, Common Voice nan-tw, dictionary-style entries, ~4 Han characters)
+  expect: whisper-large-v2, Breeze-ASR-25 and Breeze-ASR-26 above 60% CER because the references
+          are Taiwanese Han orthography and these models write Mandarin; ministry model unknown,
+          lower only if it was trained to write Taiwanese Han.
+  bound : orthography mismatch, not acoustics. Utterances are 2 to 6 characters, so one wrong
+          character is 17 to 50% CER.
+
+hakka (N=50, TTS, references are Mandarin sentences)
+  expect: ministry model below 15% CER, whisper-large-v2 above 50%.
+  bound : N=50 gives a wide CI; the audio is synthetic speech from the ministry team's own
+          TTS, which may be the same TTS family used to build the model's training data.
+
+What would change the claim
+---------------------------
+- a 95% bootstrap CI of the paired difference (ministry minus other) that includes 0;
+- empty outputs, failed decodes or missing utterances in any hypothesis file;
+- a different result when the same models run through transformers instead of CTranslate2;
+- a different ranking under the upstream decoding settings (VAD on, temperature fallback).
+
+Noise floor
+-----------
+Decoding is deterministic in the headline setting (beam 5, temperature 0), so run-to-run spread
+should be 0. I will verify that by decoding a subset twice. Sampling noise is covered by the
+bootstrap CI over utterances.
+
+Addendum, 2026-12-19 22:05 (+0800): English added as a fourth language on request
+---------------------------------------------------------------------------------
+Written before any English hypothesis existed. At this time the Mandarin/Hokkien/Hakka runs
+were in progress and I had seen only the 20-clip sanity outputs of two models.
+
+en (N=267, Common Voice en, 267 different speakers, none of them in train.tsv)
+  expect: with the <|en|> token, whisper-large-v2 WER between 8% and 15%; Breeze-ASR-25 close to
+          it (its training data includes Common Voice 17 English); the ministry model and
+          Breeze-ASR-26 the same or worse, because fine-tuning on other languages usually
+          costs some English accuracy.
+          With the <|zh|> token, which is what the ministry's code sends for every clip, I
+          expect some English clips to come out translated into Chinese, giving a much
+          higher WER for models that follow the token.
+  bound : accents and proper names in Common Voice; the language token.
+  would change the claim: paired-bootstrap CI of the WER difference including 0.

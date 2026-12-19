@@ -1,0 +1,130 @@
+{
+ "new/zhtw/train": {
+  "n": 82140,
+  "median": 12.0,
+  "p99": 23.0,
+  "max": 42,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/zhtw/test": {
+  "n": 1267,
+  "median": 12.0,
+  "p99": 22.0,
+  "max": 26,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/hokkien/train": {
+  "n": 28310,
+  "median": 23.0,
+  "p99": 57.0,
+  "max": 79,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/hokkien/test": {
+  "n": 302,
+  "median": 23.0,
+  "p99": 55.98000000000002,
+  "max": 69,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/hakka/train": {
+  "n": 5538,
+  "median": 36.0,
+  "p99": 61.0,
+  "max": 80,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/hakka/test": {
+  "n": 50,
+  "median": 37.5,
+  "p99": 58.019999999999996,
+  "max": 59,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/en/train": {
+  "n": 31528,
+  "median": 16.0,
+  "p99": 28.0,
+  "max": 46,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "new/en/test": {
+  "n": 267,
+  "median": 16.0,
+  "p99": 25.339999999999975,
+  "max": 37,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/zhtw/train": {
+  "n": 118695,
+  "median": 13.0,
+  "p99": 40.0,
+  "max": 102,
+  "n_over_100": 1,
+  "n_over_448": 0
+ },
+ "old/zhtw/test": {
+  "n": 1317,
+  "median": 12.0,
+  "p99": 24.0,
+  "max": 44,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/hokkien/train": {
+  "n": 31482,
+  "median": 23.0,
+  "p99": 51.0,
+  "max": 75,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/hokkien/test": {
+  "n": 323,
+  "median": 23.0,
+  "p99": 46.77999999999997,
+  "max": 60,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/hakka/train": {
+  "n": 5550,
+  "median": 36.0,
+  "p99": 61.51000000000022,
+  "max": 80,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/hakka/test": {
+  "n": 50,
+  "median": 37.5,
+  "p99": 58.019999999999996,
+  "max": 59,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/en/train": {
+  "n": 31736,
+  "median": 16.0,
+  "p99": 29.0,
+  "max": 50,
+  "n_over_100": 0,
+  "n_over_448": 0
+ },
+ "old/en/test": {
+  "n": 268,
+  "median": 16.0,
+  "p99": 27.329999999999984,
+  "max": 47,
+  "n_over_100": 0,
+  "n_over_448": 0
+ }
+}

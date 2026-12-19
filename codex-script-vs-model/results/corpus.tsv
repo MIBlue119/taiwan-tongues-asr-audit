@@ -1,0 +1,41 @@
+commit	path	line	sentence	lower	bytes	label_upper_bound	default
+506bc68	sample_corpus/train_ds_01/train.tsv	2	text_01	text_01	7	11	overwritten
+506bc68	sample_corpus/train_ds_01/train.tsv	3	text_02	text_02	7	11	overwritten
+506bc68	sample_corpus/train_ds_01/validated.tsv	2	text_01	text_01	7	11	overwritten
+506bc68	sample_corpus/train_ds_01/validated.tsv	3	text_02	text_02	7	11	overwritten
+506bc68	sample_corpus/train_ds_02/train.tsv	2	text_01	text_01	7	11	retained
+506bc68	sample_corpus/train_ds_02/train.tsv	3	text_02	text_02	7	11	retained
+506bc68	sample_corpus/train_ds_02/validated.tsv	2	text_01	text_01	7	11	retained
+506bc68	sample_corpus/train_ds_02/validated.tsv	3	text_02	text_02	7	11	retained
+0c28344	sample_corpus/train_ds_01/train.tsv	2	text_01	text_01	7	11	overwritten
+0c28344	sample_corpus/train_ds_01/train.tsv	3	text_02	text_02	7	11	overwritten
+0c28344	sample_corpus/train_ds_01/validated.tsv	2	text_01	text_01	7	11	overwritten
+0c28344	sample_corpus/train_ds_01/validated.tsv	3	text_02	text_02	7	11	overwritten
+0c28344	sample_corpus/train_ds_02/train.tsv	2	text_01	text_01	7	11	retained
+0c28344	sample_corpus/train_ds_02/train.tsv	3	text_02	text_02	7	11	retained
+0c28344	sample_corpus/train_ds_02/validated.tsv	2	text_01	text_01	7	11	retained
+0c28344	sample_corpus/train_ds_02/validated.tsv	3	text_02	text_02	7	11	retained
+294334c	sample_corpus/train_ds_01/train.tsv	2	text_01	text_01	7	11	overwritten
+294334c	sample_corpus/train_ds_01/train.tsv	3	text_02	text_02	7	11	overwritten
+294334c	sample_corpus/train_ds_01/validated.tsv	2	text_01	text_01	7	11	overwritten
+294334c	sample_corpus/train_ds_01/validated.tsv	3	text_02	text_02	7	11	overwritten
+294334c	sample_corpus/train_ds_02/train.tsv	2	text_01	text_01	7	11	retained
+294334c	sample_corpus/train_ds_02/train.tsv	3	text_02	text_02	7	11	retained
+294334c	sample_corpus/train_ds_02/validated.tsv	2	text_01	text_01	7	11	retained
+294334c	sample_corpus/train_ds_02/validated.tsv	3	text_02	text_02	7	11	retained
+0429c1e	sample_corpus/train_ds_01/train.tsv	2	你好，今天天氣很好。	你好，今天天氣很好。	30	34	retained
+0429c1e	sample_corpus/train_ds_01/train.tsv	3	我喜歡學習語音辨識。	我喜歡學習語音辨識。	30	34	retained
+0429c1e	sample_corpus/train_ds_01/validated.tsv	2	你好，今天天氣很好。	你好，今天天氣很好。	30	34	retained
+0429c1e	sample_corpus/train_ds_01/validated.tsv	3	我喜歡學習語音辨識。	我喜歡學習語音辨識。	30	34	retained
+0429c1e	sample_corpus/train_ds_02/train.tsv	2	Hello, the weather is nice today.	hello, the weather is nice today.	33	37	retained
+0429c1e	sample_corpus/train_ds_02/train.tsv	3	I enjoy learning speech recognition.	i enjoy learning speech recognition.	36	40	retained
+0429c1e	sample_corpus/train_ds_02/validated.tsv	2	Hello, the weather is nice today.	hello, the weather is nice today.	33	37	retained
+0429c1e	sample_corpus/train_ds_02/validated.tsv	3	I enjoy learning speech recognition.	i enjoy learning speech recognition.	36	40	retained
+c4b2c27	sample_corpus/train_ds_01/train.tsv	2	你好，今天天氣很好。	你好，今天天氣很好。	30	34	retained
+c4b2c27	sample_corpus/train_ds_01/train.tsv	3	我喜歡學習語音辨識。	我喜歡學習語音辨識。	30	34	retained
+c4b2c27	sample_corpus/train_ds_01/validated.tsv	2	你好，今天天氣很好。	你好，今天天氣很好。	30	34	retained
+c4b2c27	sample_corpus/train_ds_01/validated.tsv	3	我喜歡學習語音辨識。	我喜歡學習語音辨識。	30	34	retained
+c4b2c27	sample_corpus/train_ds_02/train.tsv	2	Hello, the weather is nice today.	hello, the weather is nice today.	33	37	retained
+c4b2c27	sample_corpus/train_ds_02/train.tsv	3	I enjoy learning speech recognition.	i enjoy learning speech recognition.	36	40	retained
+c4b2c27	sample_corpus/train_ds_02/validated.tsv	2	Hello, the weather is nice today.	hello, the weather is nice today.	33	37	retained
+c4b2c27	sample_corpus/train_ds_02/validated.tsv	3	I enjoy learning speech recognition.	i enjoy learning speech recognition.	36	40	retained

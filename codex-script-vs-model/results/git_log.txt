@@ -1,0 +1,24 @@
+shallow false commits 47 refs c4b2c275ab46b2ba85cac9c3a54c1d11849ca4b0 refs/heads/main
+c4b2c275ab46b2ba85cac9c3a54c1d11849ca4b0 refs/remotes/origin/HEAD
+c4b2c275ab46b2ba85cac9c3a54c1d11849ca4b0 refs/remotes/origin/main
+train_asr.py 0429c1e 2026-06-15T21:08:26+08:00 feat(train): support multilingual training with ds:lang dataset config
+294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+506bc68 2025-10-02T16:00:14+08:00 init
+run.sh 0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+506bc68 2025-10-02T16:00:14+08:00 init
+train.sh 0429c1e 2026-06-15T21:08:26+08:00 feat(train): support multilingual training with ds:lang dataset config
+294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+train.bat 0429c1e 2026-06-15T21:08:26+08:00 feat(train): support multilingual training with ds:lang dataset config
+294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+requirements.txt 294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+506bc68 2025-10-02T16:00:14+08:00 init
+setup_venv.bat 0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+506bc68 2025-10-02T16:00:14+08:00 init
+setup_train_env.sh 294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts
+setup_train_env.bat 294334c 2026-05-10T22:49:06+08:00 Update README, requirements, and setup scripts for Python 3.10+ compatibility and punctuation processing
+0c28344 2026-05-10T18:40:58+08:00 Refactor API structure and reorganize training/setup scripts

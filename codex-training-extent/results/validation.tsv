@@ -1,0 +1,13 @@
+check	result
+base_difference_vs_lineage	PASS
+tied_projection	PASS
+spectra_energy_order	PASS
+FP64_SVD_subset	PASS
+last_position_not_scalar_decay	PASS
+token_energy	PASS
+demo_frequencies	PASS
+rank_correlations	PASS
+synthetic_label_disjointness	PASS
+unit_transfer	PASS
+adam_boundary	PASS
+HF_training_files_absent	PASS

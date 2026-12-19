@@ -1,0 +1,27 @@
+4.44.0 2.4.1+cu121 $CONDA_ENVS/env-t44/bin/python
+Some non-default generation parameters are set in the model config. These should go into a GenerationConfig file (https://huggingface.co/docs/transformers/generation_strategies#save-a-custom-decoding-strategy-with-your-model) instead. This warning will be raised to an exception in v4.41.
+Non-default generation parameters: {'max_length': 448, 'begin_suppress_tokens': [220, 50257]}
+nan ValueError Unsupported language: nan. Language should be one of: ['english',
+hak ValueError Unsupported language: hak. Language should be one of: ['english',
+en WhisperTokenizerFast [50258, 50259, 50359, 50363, 675, 1913, 50257]
+zh WhisperTokenizerFast [50258, 50260, 50359, 50363, 675, 1913, 50257]
+config after update {'_name_or_path': 'model_for_finetune', 'activation_dropout': 0.0, 'activation_function': 'gelu', 'apply_spec_augment': False, 'architectures': ['WhisperForConditionalGeneration'], 'attention_dropout': 0.0, 'begin_suppress_tokens': [220, 50257], 'bos_token_id': 50257, 'classifier_proj_size': 256, 'd_model': 1280, 'decoder_attention_heads': 20, 'decoder_ffn_dim': 5120, 'decoder_layerdrop': 0.0, 'decoder_layers': 32, 'decoder_start_token_id': 50258, 'dropout': 0.0, 'encoder_attention_heads': 20, 'encoder_ffn_dim': 5120, 'encoder_layerdrop': 0.0, 'encoder_layers': 32, 'eos_token_id': 50257, 'forced_decoder_ids': None, 'init_std': 0.02, 'is_encoder_decoder': True, 'mask_feature_length': 10, 'mask_feature_min_masks': 0, 'mask_feature_prob': 0.0, 'mask_time_length': 10, 'mask_time_min_masks': 2, 'mask_time_prob': 0.05, 'max_length': 448, 'max_source_positions': 1500, 'max_target_positions': 448, 'median_filter_width': 7, 'model_type': 'whisper', 'num_hidden_layers': 32, 'num_mel_bins': 80, 'pad_token_id': 50257, 'scale_embedding': False, 'torch_dtype': 'float32', 'transformers_version': '4.44.0', 'use_cache': True, 'use_weighted_layer_sum': False, 'vocab_size': 51865}
+files ['added_tokens.json', 'config.json', 'merges.txt', 'normalizer.json', 'preprocessor_config.json', 'special_tokens_map.json', 'tokenizer.json', 'tokenizer_config.json', 'vocab.json']
+tokenizer.json vs P, same_bytes= False changed keys= ['post_processor']
+template [{'SpecialToken': {'id': '<|startoftranscript|>', 'type_id': 0}}, {'SpecialToken': {'id': '<|zh|>', 'type_id': 0}}, {'SpecialToken': {'id': '<|transcribe|>', 'type_id': 0}}, {'SpecialToken': {'id': '<|notimestamps|>', 'type_id': 0}}, {'Sequence': {'id': 'A', 'type_id': 0}}, {'SpecialToken': {'id': '<|endoftext|>', 'type_id': 0}}]
+tokenizer_config.json vs P, same_bytes= True changed keys= []
+added_tokens.json vs P, same_bytes= True changed keys= []
+special_tokens_map.json vs P, same_bytes= True changed keys= []
+normalizer.json vs P, same_bytes= True changed keys= []
+vocab.json vs P, same_bytes= True changed keys= []
+preprocessor_config.json vs P, same_bytes= True changed keys= []
+[2026-12-19 23:18:13,186] [INFO] [real_accelerator.py:110:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+$CONDA_ENVS/env-t44/lib/python3.10/site-packages/deepspeed/runtime/zero/linear.py:49: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, input, weight, bias=None):
+$CONDA_ENVS/env-t44/lib/python3.10/site-packages/deepspeed/runtime/zero/linear.py:67: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+Some non-default generation parameters are set in the model config. These should go into a GenerationConfig file (https://huggingface.co/docs/transformers/generation_strategies#save-a-custom-decoding-strategy-with-your-model) instead. This warning will be raised to an exception in v4.41.
+Non-default generation parameters: {'begin_suppress_tokens': [220, 50256]}
+tied True saved proj_out.weight False
+dtype TypeError WhisperForConditionalGeneration.__init__() got an unexpected keyword argument 'dtype'
+torch_dtype OK $REPO/codex-script-vs-model/results/save_4.44.0/tiny

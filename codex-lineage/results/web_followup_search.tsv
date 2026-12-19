@@ -1,0 +1,105 @@
+group	query	url
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?search=openai%2Fwhisper-&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?search=openai%2Fwhisper&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?p=0&search=openai&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?other=whisper&p=0&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?p=0&search=openai%2Fwhisper&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?other=whisper&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?other=hf-asr-leaderboard&p=1&sort=downloads
+0	site:huggingface.co "whisper-large-v2" "Most downloads" finetunes models fine-tunes openai/whisper-large-v2 downloads	https://huggingface.co/models?other=am&p=2&sort=downloads
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/Shiry/whisper-large-v2-he
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/Shiry/whisper-large-v2-he-1?library=transformers
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/Shiry/whisper-large-v2-he-1
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/tree/refs%2Fpr%2F18
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/Shiry/whisper-large-v2-he-1/blob/main/README.md
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/discussions/18
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/ivrit-ai/whisper-v2-d4
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/tree/55b872f5c860ae8edd7134293b2fd22a1357a007
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/edwixx/whisper-large-hebrew-finetune/blob/03880bb0c64f49bf460778fb2789b953f57c0e8e/README.md?code=true
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/commits/main/added_tokens.json
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/commits/b67b6db88a44a61b8c15f32f9a7fa892a1285aa0
+1	site:huggingface.co "openai/whisper-large-v2" popular fine tune "Hebrew" ivrit-ai whisper large v2 pytorch_model.bin	https://huggingface.co/openai/whisper-large-v2/commits/1187dc6c3ac03c2a692ec03a891bc13059980144/README.md
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/schsu/breeze-asr-25-mlx
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/5542f59dc4f8780f31509fff816ede5cfcc53565/README.md
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/Kenji8000/Breeze-ASR-25-mlx?library=mlx
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/shdennlin/breeze-asr-25-ggml
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/MarkChen1214/Breeze-ASR-25-MLX-5bit?library=mlx
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/thuniverse-ai/Breeze-ASR-25-ct2
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/formospeech/whisper-large-v2-taiwanese-hakka-v1
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blame/main/README.md
+2	site:huggingface.co "whisper-large-v2" "Taiwan" OR "zh-TW" OR "hakka" common_voice taiwan whisper ASR models -large-v3	https://huggingface.co/shdennlin/breeze-asr-25-ct2
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/5542f59dc4f8780f31509fff816ede5cfcc53565/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/main/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/blob/main/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/Ahdaa/kong-tai-gi-ggml
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/blob/main/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blob/26f44dc0e75a5044d81c27f8e9679a95619686b6/README.md?code=true
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blame/main/README.md
+3	site:huggingface.co whisper-large-v2 台語 臺灣華語 客語 交通大學 語音辨識 "whisper" 模型	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/blob/main/README.md?code=true
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=a800-80gb
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/AImpower/StutteredSpeechASR
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=apple-m4-16gb
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/jonatasgrosman/whisper-large-zh-cv11
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=jetson-agx-orin-32gb
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/317604eb1e37ee5f87e0470bec0aafde395cd9ae/README.md
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/168express/Breeze-ASR-25
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/shdennlin/breeze-asr-25-ct2
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/tryambientai/Breeze-ASR-25-gguf
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=rtx-a5000-12gb
+4	site:huggingface.co "whisper-large-v2" "chinese" -large-v3 Mandarin Chinese fine-tuned ASR simplified traditional models	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=apple-m1-ultra-128gb
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-4bit
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/blob/main/README.md
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-8bit?library=mlx
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-4bit?library=mlx
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/blob/main/README.md
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/markno5/Breeze-ASR-25-ONNX
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr?library=peft
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/rueispaw/Breeze-ASR-25-mlx-q8
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/formospeech
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/Maxkuo/Qwen3-ASR-0.6B-zh-TW/blob/main/README.md
+5	site:huggingface.co "whisper-large-v2" "台灣" OR "台语" OR "台語" -breeze -tongues	https://huggingface.co/markno5/Breeze-ASR-25-ONNX?library=transformers.js
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-distilwhisper-large-v2-zh?library=transformers
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/blob/b6e71166a361b2c26b67bda2ff2e432cc2607ce9/README.md?code=true
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/blob/b6e71166a361b2c26b67bda2ff2e432cc2607ce9/README.md
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-distilwhisper-large-v2-zh
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/jonatasgrosman/whisper-large-zh-cv11
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/blob/949b624c0ed8b2866a000351a7a27f79c4e5dd8c/README.md
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/blackmount8/Belle-whisper-large-v2-zh-ct2-float16
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/blame/b6e71166a361b2c26b67bda2ff2e432cc2607ce9/README.md
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=jetson-agx-orin-32gb
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/317604eb1e37ee5f87e0470bec0aafde395cd9ae/README.md
+6	site:huggingface.co "Whisper Large V2" "zh" chinese transcription whisper large v2 Chinese ASR fine-tuned Mandarin Belle-2	https://huggingface.co/jonatasgrosman/whisper-large-zh-cv11/blob/main/README.md
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/8e6a5aa1f72cf8693b254d6dcb334ad67d080964/README.md
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/README.md
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/db254cb22ee5363ba41009659cea6e30be8a52f7/README.md
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2/tree/main
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/hoshiishi/Breeze-ASR-25
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/xix3r/voxix-Breeze-ASR-25-gguf
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/shdennlin/breeze-asr-25-ct2
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/5542f59dc4f8780f31509fff816ede5cfcc53565/README.md
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/sandy1990418/whisper-large-v3-turbo-zh-tw/discussions/1
+7	site:huggingface.co "whisper-large-v2" taiwanese CV16.1 dylanewbie Taiwanese Hokkien Minnan "zh-TW"	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=mi250
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/Qwen2.5-1.5B-Simple-RL
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/activity/all
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/commit/7b992682e7f5ceedd0a41ebec240f01ba469d19e
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/Speech-AI-Research-Center/Breeze-ASR-26/tree/main
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/whisper-large-v3-turbo/commit/38dcdfbe79f81d93cb9a4ab0e5e3c4f02abe6594
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/Qwen2.5-1.5B-Open-R1-Distill/tree/main
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/Qwen2.5-1.5B-Open-R1-Distill?local-app=vllm
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/Qwen2.5-1.5B-Open-R1-Distill
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/Speech-AI-Research-Center/SARC-Taigi-LLM-27b/tree/9711f2122f0256a0b74cb2e0203d10d9b33e4f58
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/Speech-AI-Research-Center/SARC-Taigi-LLM-27b-GGUF/commits/main/README.md
+8	site:huggingface.co 蒸餾 whisper-large-v2 廖元甫 客語 BSL-3 "yfliao" ouob	https://huggingface.co/yfliao/llama3-8b-oig-unsloth-merged?local-app=docker-model-runner

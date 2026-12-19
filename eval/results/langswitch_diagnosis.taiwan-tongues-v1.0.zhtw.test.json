@@ -1,0 +1,2405 @@
+{
+  "model": "taiwan-tongues-v1.0",
+  "lang": "zhtw",
+  "split": "test",
+  "config": "common",
+  "language_argument": "zh",
+  "faster_whisper_prompt_ids": [
+    50258,
+    50260,
+    50359
+  ],
+  "faster_whisper_prompt_tokens": [
+    "<|startoftranscript|>",
+    "<|zh|>",
+    "<|transcribe|>"
+  ],
+  "n_switch": 24,
+  "n_control": 24,
+  "clips": [
+    {
+      "id": "common_voice_zh-TW_17729068",
+      "group": "switch",
+      "ref": "他們衝進來了",
+      "headline_hyp": "tamil taunting rider",
+      "duration": 2.664,
+      "leading_silence": 0.06,
+      "rms_dbfs": -19.9,
+      "locale": "zh-TW",
+      "speaker": "80201a4e",
+      "variants": {
+        "direct_ct2_manual_prompt": "tamil taunting rider",
+        "rerun_headline": "tamil taunting rider",
+        "no_timestamps": "tarmul taunting rider",
+        "greedy": "tamil taunting rider",
+        "upstream_evaluate_asr": "hamiltonty niger",
+        "upstream_api_file_asr": "hamiltonty niger",
+        "auto_language": "tamil taunting rider",
+        "ct2_float32": "tamil taunting rider",
+        "other:whisper-large-v2": "他們衝進來了",
+        "other:taiwan-tongues-pretrained-v1.0": "tamil taunting rider",
+        "hf_checkpoint": "tarmul tonti naira"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|en|>": 0.0003,
+        "<|de|>": 0.0,
+        "<|la|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9805,
+          "<|vi|>": 0.0058,
+          "<|nn|>": 0.004,
+          "<|en|>": 0.0025,
+          "<|jw|>": 0.001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|en|>": 0.0003,
+          "<|de|>": 0.0,
+          "<|la|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17834663",
+      "group": "switch",
+      "ref": "我無法登入",
+      "headline_hyp": "what was that then",
+      "duration": 2.664,
+      "leading_silence": 1.16,
+      "rms_dbfs": -18.9,
+      "locale": "zh-TW",
+      "speaker": "8e1fd3e7",
+      "variants": {
+        "direct_ct2_manual_prompt": "what was that then",
+        "rerun_headline": "what was that then",
+        "no_timestamps": "what was that then",
+        "greedy": "woah that's new",
+        "upstream_evaluate_asr": "我無法登入",
+        "upstream_api_file_asr": "我無法登入",
+        "auto_language": "what was that then",
+        "ct2_float32": "what was that then",
+        "other:whisper-large-v2": "我无法登录。",
+        "other:taiwan-tongues-pretrained-v1.0": "what was that then",
+        "hf_checkpoint": "我無法登入"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|nl|>": 0.0,
+        "<|da|>": 0.0,
+        "<|en|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9673,
+          "<|en|>": 0.0104,
+          "<|nn|>": 0.0041,
+          "<|cy|>": 0.0039,
+          "<|ar|>": 0.0027
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|nl|>": 0.0,
+          "<|da|>": 0.0,
+          "<|en|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18500696",
+      "group": "switch",
+      "ref": "但是時間不多了",
+      "headline_hyp": "saint anthony central gorka",
+      "duration": 1.896,
+      "leading_silence": 0.04,
+      "rms_dbfs": -24.7,
+      "locale": "zh-TW",
+      "speaker": "57763d3c",
+      "variants": {
+        "direct_ct2_manual_prompt": "saint anthony central gorka",
+        "rerun_headline": "saint anthony central gorka",
+        "no_timestamps": "he was then sent for goola",
+        "greedy": "the present time central gorilla",
+        "upstream_evaluate_asr": "saint anthony central gorka",
+        "upstream_api_file_asr": "saint anthony central gorka",
+        "auto_language": "saint anthony central gorka",
+        "ct2_float32": "saint anthony central gorka",
+        "other:whisper-large-v2": "但是時間不多了",
+        "other:taiwan-tongues-pretrained-v1.0": "saint anthony central gorka",
+        "hf_checkpoint": "淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋淋"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|en|>": 0.0001,
+        "<|my|>": 0.0,
+        "<|sv|>": 0.0,
+        "<|nn|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9517,
+          "<|en|>": 0.0176,
+          "<|fr|>": 0.0042,
+          "<|cy|>": 0.0025,
+          "<|ms|>": 0.0025
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|en|>": 0.0001,
+          "<|my|>": 0.0,
+          "<|sv|>": 0.0,
+          "<|nn|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18705606",
+      "group": "switch",
+      "ref": "換發開業證書",
+      "headline_hyp": "on barcaliates and snowlings",
+      "duration": 2.976,
+      "leading_silence": 1.36,
+      "rms_dbfs": -21.7,
+      "locale": "zh-TW",
+      "speaker": "c1a8a200",
+      "variants": {
+        "direct_ct2_manual_prompt": "on barcalayers and snowlings",
+        "rerun_headline": "on barcaliates and snowlings",
+        "no_timestamps": "on barcalayers and snowlings",
+        "greedy": "on park hallyards and snow lakes",
+        "upstream_evaluate_asr": "on barcalayers and snowlings",
+        "upstream_api_file_asr": "on barcalayers and snowlings",
+        "auto_language": "on barcaliates and snowlings",
+        "ct2_float32": "on barcaliates and snowlings",
+        "other:whisper-large-v2": "本報開業正式完結",
+        "other:taiwan-tongues-pretrained-v1.0": "on barcaliates and snowlings",
+        "hf_checkpoint": "on barker's age and slowlings"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9985,
+        "<|en|>": 0.001,
+        "<|bo|>": 0.0001,
+        "<|ur|>": 0.0,
+        "<|es|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|en|>": 0.6362,
+          "<|ur|>": 0.1168,
+          "<|tr|>": 0.0329,
+          "<|zh|>": 0.0277,
+          "<|fa|>": 0.0275
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9985,
+          "<|en|>": 0.001,
+          "<|bo|>": 0.0001,
+          "<|ur|>": 0.0,
+          "<|es|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19233417",
+      "group": "switch",
+      "ref": "今天決定人數分配比率",
+      "headline_hyp": "seems he was expecting a shot of a pitbull",
+      "duration": 4.104,
+      "leading_silence": 0.66,
+      "rms_dbfs": -26.4,
+      "locale": "zh-TW",
+      "speaker": "984bea03",
+      "variants": {
+        "direct_ct2_manual_prompt": "seems he was expecting a shot of a pitbull",
+        "rerun_headline": "seems he was expecting a shot of a pitbull",
+        "no_timestamps": "seems he was expecting a shot of a pitbull",
+        "greedy": "seem to have a pretty short pit pit",
+        "upstream_evaluate_asr": "seem to have been put into a sharper pit pit",
+        "upstream_api_file_asr": "seem to have been put into a sharper pit pit",
+        "auto_language": "seems he was expecting a shot of a pitbull",
+        "ct2_float32": "seems he was expecting a shot of a pitbull",
+        "other:whisper-large-v2": "今天決定整數和配比",
+        "other:taiwan-tongues-pretrained-v1.0": "seems he was expecting a shot of a pitbull",
+        "hf_checkpoint": "simpson is waiting to show the baby"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|bo|>": 0.0001,
+        "<|en|>": 0.0001,
+        "<|la|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9468,
+          "<|nn|>": 0.0214,
+          "<|jw|>": 0.0072,
+          "<|en|>": 0.0067,
+          "<|ko|>": 0.0031
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|bo|>": 0.0001,
+          "<|en|>": 0.0001,
+          "<|la|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19585055",
+      "group": "switch",
+      "ref": "本局不克派員出席",
+      "headline_hyp": "banjubikar payuan's oshi",
+      "duration": 3.216,
+      "leading_silence": 0.6,
+      "rms_dbfs": -18.3,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "banjubikar payuan's oshi",
+        "rerun_headline": "banjubikar payuan's oshi",
+        "no_timestamps": "banjubikar payuan's oshi",
+        "greedy": "banjubikar payans oshi",
+        "upstream_evaluate_asr": "本局不可派員休息",
+        "upstream_api_file_asr": "本局不可派員休息",
+        "auto_language": "banjubikar payuan's oshi",
+        "ct2_float32": "banjubikar payuan's oshi",
+        "other:whisper-large-v2": "本局不客派員出席",
+        "other:taiwan-tongues-pretrained-v1.0": "banjubikar payuan's oshi",
+        "hf_checkpoint": "本局不可派員休息"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|bo|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9668,
+          "<|en|>": 0.0172,
+          "<|nn|>": 0.0025,
+          "<|ko|>": 0.0023,
+          "<|la|>": 0.0016
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|bo|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19585805",
+      "group": "switch",
+      "ref": "在退休當天才知道他要退休的消息",
+      "headline_hyp": "titular show townkins had to sit out higher to show the show",
+      "duration": 4.224,
+      "leading_silence": 0.38,
+      "rms_dbfs": -23.0,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "titular show townkins had to sit out higher to show the show",
+        "rerun_headline": "titular show townkins had to sit out higher to show the show",
+        "no_timestamps": "titular show townkins had to sit out higher to show the show",
+        "greedy": "titles show towntown's head sits out higher to show the snow she",
+        "upstream_evaluate_asr": "titular show townkins had to sit out higher to show the show",
+        "upstream_api_file_asr": "titular show townkins had to sit out higher to show the show",
+        "auto_language": "titular show townkins had to sit out higher to show the show",
+        "ct2_float32": "titular show townkins had to sit out higher to show the show",
+        "other:whisper-large-v2": "才退休當天才知道他要退休的消息",
+        "other:taiwan-tongues-pretrained-v1.0": "titular show townkins had to sit out higher to show the show",
+        "hf_checkpoint": "才退休當天才知道他要退休的消息"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|bo|>": 0.0,
+        "<|fa|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.981,
+          "<|en|>": 0.0114,
+          "<|ja|>": 0.0015,
+          "<|nn|>": 0.0012,
+          "<|ko|>": 0.0007
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|bo|>": 0.0,
+          "<|fa|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19587150",
+      "group": "switch",
+      "ref": "原本組織內成員也會改變工作內容",
+      "headline_hyp": "rubin's origination during the earthquake had been mounted on the railroad",
+      "duration": 3.456,
+      "leading_silence": 0.6,
+      "rms_dbfs": -21.5,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "rubin's origination during the earthquake had been mounted on the railroad",
+        "rerun_headline": "rubin's origination during the earthquake had been mounted on the railroad",
+        "no_timestamps": "rubin's origination during the earthquake had been mounted on the railroad",
+        "greedy": "rubin's original training was to play the game months on the hero",
+        "upstream_evaluate_asr": "日本組織內成員也會改變帽子 on the earring",
+        "upstream_api_file_asr": "日本組織內成員也會改變帽子 on the earring",
+        "auto_language": "rubin's origination during the earthquake had been mounted on the railroad",
+        "ct2_float32": "rubin's origination during the earthquake had been mounted on the railroad",
+        "other:whisper-large-v2": "原本組織內的成員也會改變工作內容",
+        "other:taiwan-tongues-pretrained-v1.0": "rubin's origination during the earthquake had been mounted on the railroad",
+        "hf_checkpoint": "原本組織內成員也會改變工作內容"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|bo|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9941,
+          "<|nn|>": 0.0017,
+          "<|en|>": 0.0013,
+          "<|ko|>": 0.0005,
+          "<|ja|>": 0.0005
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|bo|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19866441",
+      "group": "switch",
+      "ref": "本案負擔比例",
+      "headline_hyp": "a man food and a baby",
+      "duration": 2.736,
+      "leading_silence": 0.74,
+      "rms_dbfs": -20.0,
+      "locale": "zh-TW",
+      "speaker": "79f2ca8b",
+      "variants": {
+        "direct_ct2_manual_prompt": "a man food and a baby",
+        "rerun_headline": "a man food and a baby",
+        "no_timestamps": "a man food and a baby",
+        "greedy": "a hand food and a baby",
+        "upstream_evaluate_asr": "a hand food and pee pee",
+        "upstream_api_file_asr": "a hand food and pee pee",
+        "auto_language": "a man food and a baby",
+        "ct2_float32": "a man food and a baby",
+        "other:whisper-large-v2": "等待副丹丙丽",
+        "other:taiwan-tongues-pretrained-v1.0": "a man food and a baby",
+        "hf_checkpoint": "本案負擔比例"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.998,
+        "<|ms|>": 0.0009,
+        "<|th|>": 0.0005,
+        "<|my|>": 0.0003,
+        "<|en|>": 0.0001
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|en|>": 0.6846,
+          "<|ms|>": 0.1492,
+          "<|th|>": 0.0441,
+          "<|nn|>": 0.0173,
+          "<|km|>": 0.0139
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.998,
+          "<|ms|>": 0.0009,
+          "<|th|>": 0.0005,
+          "<|my|>": 0.0003,
+          "<|en|>": 0.0001
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20129715",
+      "group": "switch",
+      "ref": "臺灣有超過一半的水管",
+      "headline_hyp": "however its ugly appendage required",
+      "duration": 2.544,
+      "leading_silence": 0.48,
+      "rms_dbfs": -15.6,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "however its ugly appendage required",
+        "rerun_headline": "however its ugly appendage required",
+        "no_timestamps": "however its ugly appendage required",
+        "greedy": "however its ugly appendage required",
+        "upstream_evaluate_asr": "however its ugly appendage required",
+        "upstream_api_file_asr": "however its ugly appendage required",
+        "auto_language": "however its ugly appendage required",
+        "ct2_float32": "however its ugly appendage required",
+        "other:whisper-large-v2": "台灣也超過一半的水果",
+        "other:taiwan-tongues-pretrained-v1.0": "however its ugly appendage required",
+        "hf_checkpoint": "台灣也是好過一半的水瓜"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0001,
+        "<|ja|>": 0.0,
+        "<|fi|>": 0.0,
+        "<|cy|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9917,
+          "<|en|>": 0.0033,
+          "<|nn|>": 0.002,
+          "<|la|>": 0.0005,
+          "<|cy|>": 0.0004
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0001,
+          "<|ja|>": 0.0,
+          "<|fi|>": 0.0,
+          "<|cy|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20140171",
+      "group": "switch",
+      "ref": "我是他們的黑數",
+      "headline_hyp": "also come on the haystruck",
+      "duration": 2.544,
+      "leading_silence": 0.44,
+      "rms_dbfs": -16.6,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "also come on the hay strip",
+        "rerun_headline": "also come on the haystruck",
+        "no_timestamps": "also come on the haystruck",
+        "greedy": "also common the haystruck",
+        "upstream_evaluate_asr": "also town on the hay strip",
+        "upstream_api_file_asr": "also town on the hay strip",
+        "auto_language": "also come on the haystruck",
+        "ct2_float32": "also come on the haystruck",
+        "other:whisper-large-v2": "我是他們的黑樹",
+        "other:taiwan-tongues-pretrained-v1.0": "also come on the haystruck",
+        "hf_checkpoint": "also come on the haystruck"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|bo|>": 0.0001,
+        "<|en|>": 0.0001,
+        "<|ja|>": 0.0,
+        "<|ko|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9116,
+          "<|en|>": 0.0359,
+          "<|ko|>": 0.0122,
+          "<|nn|>": 0.0074,
+          "<|ja|>": 0.0054
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|bo|>": 0.0001,
+          "<|en|>": 0.0001,
+          "<|ja|>": 0.0,
+          "<|ko|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20140211",
+      "group": "switch",
+      "ref": "我突然覺得科技發展一日千里",
+      "headline_hyp": "otterland dreaded cuttypads and weird chindy",
+      "duration": 3.384,
+      "leading_silence": 0.2,
+      "rms_dbfs": -14.2,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "otterland dreaded cuttypads and weird chindy",
+        "rerun_headline": "otterland dreaded cuttypads and weird chindy",
+        "no_timestamps": "otterland dreaded cuttypads and weird chindy",
+        "greedy": "otterland dreaded cutiepads and weird chindy",
+        "upstream_evaluate_asr": "otterland dreaded cuttypads and weird chindy",
+        "upstream_api_file_asr": "otterland dreaded cuttypads and weird chindy",
+        "auto_language": "otterland dreaded cuttypads and weird chindy",
+        "ct2_float32": "otterland dreaded cuttypads and weird chindy",
+        "other:whisper-large-v2": "我突然覺得科技發展一日千里",
+        "other:taiwan-tongues-pretrained-v1.0": "otterland dreaded cuttypads and weird chindy",
+        "hf_checkpoint": "otterland dreaded cutie pods and weird chindy"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|en|>": 0.0002,
+        "<|ja|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|bo|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9883,
+          "<|en|>": 0.0057,
+          "<|nn|>": 0.0015,
+          "<|cy|>": 0.0011,
+          "<|ja|>": 0.0008
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|en|>": 0.0002,
+          "<|ja|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|bo|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20140705",
+      "group": "switch",
+      "ref": "分類亦值得思索",
+      "headline_hyp": "when they eat they just see food",
+      "duration": 2.616,
+      "leading_silence": 0.54,
+      "rms_dbfs": -15.6,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "when they eat they just see food",
+        "rerun_headline": "when they eat they just see food",
+        "no_timestamps": "when they each adjust",
+        "greedy": "when they eat it just see so",
+        "upstream_evaluate_asr": "when they eat the sushi",
+        "upstream_api_file_asr": "when they eat the sushi",
+        "auto_language": "when they eat they just see food",
+        "ct2_float32": "when they eat they just see food",
+        "other:whisper-large-v2": "分裂抑制著思索",
+        "other:taiwan-tongues-pretrained-v1.0": "when they eat they just see food",
+        "hf_checkpoint": "本人一直在思索"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|bo|>": 0.0001,
+        "<|en|>": 0.0001,
+        "<|ml|>": 0.0001,
+        "<|la|>": 0.0001
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.8926,
+          "<|en|>": 0.0232,
+          "<|la|>": 0.0181,
+          "<|nn|>": 0.0139,
+          "<|haw|>": 0.0087
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|bo|>": 0.0001,
+          "<|en|>": 0.0001,
+          "<|ml|>": 0.0001,
+          "<|la|>": 0.0001
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20141021",
+      "group": "switch",
+      "ref": "下雨天了怎麼辦我沒帶雨傘",
+      "headline_hyp": "chagula is a mopah on the derbys",
+      "duration": 2.976,
+      "leading_silence": 0.48,
+      "rms_dbfs": -17.1,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "chagula is a mopah on the derbys",
+        "rerun_headline": "chagula is a mopah on the derbys",
+        "no_timestamps": "chagula is a mopah on the derbys",
+        "greedy": "chagula is a mopah on the derby stand",
+        "upstream_evaluate_asr": "charry learns more power when the day is done",
+        "upstream_api_file_asr": "charry learns more power when the day is done",
+        "auto_language": "chagula is a mopah on the derbys",
+        "ct2_float32": "chagula is a mopah on the derbys",
+        "other:whisper-large-v2": "下雨了怎麼辦我沒帶雨傘",
+        "other:taiwan-tongues-pretrained-v1.0": "chagula is a mopah on the derbys",
+        "hf_checkpoint": "shortly there was no power on the derbys"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|fa|>": 0.0001,
+        "<|la|>": 0.0001,
+        "<|fr|>": 0.0001,
+        "<|ja|>": 0.0001
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9858,
+          "<|nn|>": 0.0051,
+          "<|en|>": 0.0022,
+          "<|la|>": 0.001,
+          "<|jw|>": 0.0009
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|fa|>": 0.0001,
+          "<|la|>": 0.0001,
+          "<|fr|>": 0.0001,
+          "<|ja|>": 0.0001
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20141032",
+      "group": "switch",
+      "ref": "付出的點數是票數的平方",
+      "headline_hyp": "this led the anzusa council to confound",
+      "duration": 2.784,
+      "leading_silence": 0.6,
+      "rms_dbfs": -13.8,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "this led the anzusa council to confound",
+        "rerun_headline": "this led the anzusa council to confound",
+        "no_timestamps": "this led the anzusa council to confound",
+        "greedy": "this led to the ensuza council became a firm",
+        "upstream_evaluate_asr": "before the game was a票據 of a game found",
+        "upstream_api_file_asr": "before the game was a票據 of a game found",
+        "auto_language": "this led the anzusa council to confound",
+        "ct2_float32": "this led the anzusa council to confound",
+        "other:whisper-large-v2": "複數的點數是票數的平方",
+        "other:taiwan-tongues-pretrained-v1.0": "this led the anzusa council to confound",
+        "hf_checkpoint": "不說的點數是票據的狀況"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|bo|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9883,
+          "<|en|>": 0.0031,
+          "<|nn|>": 0.0025,
+          "<|cy|>": 0.0012,
+          "<|ja|>": 0.0008
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|bo|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_20447262",
+      "group": "switch",
+      "ref": "隨便幫我畫一下就好，很簡單的",
+      "headline_hyp": "seemingly wise at your heart is it better",
+      "duration": 3.096,
+      "leading_silence": 0.08,
+      "rms_dbfs": -18.9,
+      "locale": "zh-TW",
+      "speaker": "5d304e74",
+      "variants": {
+        "direct_ct2_manual_prompt": "seemingly wise at your heart is it better",
+        "rerun_headline": "seemingly wise at your heart is it better",
+        "no_timestamps": "seemingly wise at your heart is a bender",
+        "greedy": "submit more wise at your heart and say better",
+        "upstream_evaluate_asr": "submit more or file a schedule how can you submit it",
+        "upstream_api_file_asr": "submit more or file a schedule how can you submit it",
+        "auto_language": "seemingly wise at your heart is it better",
+        "ct2_float32": "seemingly wise at your heart is it better",
+        "other:whisper-large-v2": "隨便幫我畫一下就好 很簡單的",
+        "other:taiwan-tongues-pretrained-v1.0": "seemingly wise at your heart is it better",
+        "hf_checkpoint": "隨便幫我畫一下就好很值得"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|bo|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|en|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9961,
+          "<|nn|>": 0.0013,
+          "<|en|>": 0.0009,
+          "<|jw|>": 0.0003,
+          "<|ja|>": 0.0003
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|bo|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|en|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_21956442",
+      "group": "switch",
+      "ref": "西方的傳統戲劇",
+      "headline_hyp": "see on the line for seat free",
+      "duration": 3.792,
+      "leading_silence": 1.2,
+      "rms_dbfs": -22.7,
+      "locale": "zh-TW",
+      "speaker": "77e76ee0",
+      "variants": {
+        "direct_ct2_manual_prompt": "see on the line for seat free",
+        "rerun_headline": "see on the line for seat free",
+        "no_timestamps": "see on the line for seat free",
+        "greedy": "see on the time fox see tree",
+        "upstream_evaluate_asr": "西方的傳統戲劇",
+        "upstream_api_file_asr": "西方的傳統戲劇",
+        "auto_language": "see on the line for seat free",
+        "ct2_float32": "see on the line for seat free",
+        "other:whisper-large-v2": "西方的传统性质",
+        "other:taiwan-tongues-pretrained-v1.0": "see on the line for seat free",
+        "hf_checkpoint": "西方的傳統戲劇"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9995,
+        "<|ms|>": 0.0004,
+        "<|bo|>": 0.0,
+        "<|en|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9761,
+          "<|nn|>": 0.0056,
+          "<|en|>": 0.0047,
+          "<|ko|>": 0.0029,
+          "<|ja|>": 0.0029
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9995,
+          "<|ms|>": 0.0004,
+          "<|bo|>": 0.0,
+          "<|en|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_22053534",
+      "group": "switch",
+      "ref": "稱奶茶者",
+      "headline_hyp": "chemnitata",
+      "duration": 2.808,
+      "leading_silence": 0.8,
+      "rms_dbfs": -23.6,
+      "locale": "zh-TW",
+      "speaker": "09c89486",
+      "variants": {
+        "direct_ct2_manual_prompt": "chemnitata",
+        "rerun_headline": "chemnitata",
+        "no_timestamps": "chemnitata",
+        "greedy": "chemnitata",
+        "upstream_evaluate_asr": "乘奶茶車",
+        "upstream_api_file_asr": "乘奶茶車",
+        "auto_language": "chemnitata",
+        "ct2_float32": "chemnitata",
+        "other:whisper-large-v2": "乘奶茶者",
+        "other:taiwan-tongues-pretrained-v1.0": "chemnitata",
+        "hf_checkpoint": "成乃茶者"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9976,
+          "<|en|>": 0.0004,
+          "<|vi|>": 0.0003,
+          "<|ko|>": 0.0003,
+          "<|nn|>": 0.0003
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_22787812",
+      "group": "switch",
+      "ref": "鄧不利多，多不利鄧",
+      "headline_hyp": "temperatotoperated",
+      "duration": 2.64,
+      "leading_silence": 0.54,
+      "rms_dbfs": -37.7,
+      "locale": "zh-TW",
+      "speaker": "d070d9ec",
+      "variants": {
+        "direct_ct2_manual_prompt": "temperatotoperated",
+        "rerun_headline": "temperatotoperated",
+        "no_timestamps": "temperatotoperated",
+        "greedy": "temporito topoletat",
+        "upstream_evaluate_asr": "temporito populated",
+        "upstream_api_file_asr": "temporito populated",
+        "auto_language": "temperatotoperated",
+        "ct2_float32": "temperatotoperated",
+        "other:whisper-large-v2": "咱不理多多,不理一大堆",
+        "other:taiwan-tongues-pretrained-v1.0": "temperatotoperated",
+        "hf_checkpoint": "dopoletotopoletot"
+      },
+      "language_id_top5": {
+        "<|zh|>": 0.9985,
+        "<|ms|>": 0.0009,
+        "<|id|>": 0.0001,
+        "<|ja|>": 0.0001,
+        "<|bo|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|en|>": 0.1476,
+          "<|mi|>": 0.1242,
+          "<|tl|>": 0.0815,
+          "<|ja|>": 0.0771,
+          "<|id|>": 0.0649
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 0.9985,
+          "<|ms|>": 0.0009,
+          "<|id|>": 0.0001,
+          "<|ja|>": 0.0001,
+          "<|bo|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_26047686",
+      "group": "switch",
+      "ref": "第一天的事",
+      "headline_hyp": "peat hen dessert",
+      "duration": 2.268,
+      "leading_silence": 0.86,
+      "rms_dbfs": -23.7,
+      "locale": "zh-TW",
+      "speaker": "7db9912b",
+      "variants": {
+        "direct_ct2_manual_prompt": "peat hen dessert",
+        "rerun_headline": "peat hen dessert",
+        "no_timestamps": "peat hen dessert",
+        "greedy": "peat hen dessert",
+        "upstream_evaluate_asr": "peat hen dessert",
+        "upstream_api_file_asr": "peat hen dessert",
+        "auto_language": "peat hen dessert",
+        "ct2_float32": "peat hen dessert",
+        "other:whisper-large-v2": "第一天的事。",
+        "other:taiwan-tongues-pretrained-v1.0": "peat hen dessert",
+        "hf_checkpoint": "第一天的事"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ko|>": 0.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|bo|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9941,
+          "<|en|>": 0.0036,
+          "<|ko|>": 0.0009,
+          "<|ar|>": 0.0003,
+          "<|cy|>": 0.0002
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ko|>": 0.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|bo|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_26754531",
+      "group": "switch",
+      "ref": "比室溫冷或熱",
+      "headline_hyp": "it's when the war broke",
+      "duration": 3.168,
+      "leading_silence": 0.86,
+      "rms_dbfs": -20.0,
+      "locale": "zh-TW",
+      "speaker": "13f50014",
+      "variants": {
+        "direct_ct2_manual_prompt": "it's when the water's hot",
+        "rerun_headline": "it's when the war broke",
+        "no_timestamps": "it's when the war broke",
+        "greedy": "visit venere",
+        "upstream_evaluate_asr": "以四溫冷和熱",
+        "upstream_api_file_asr": "以四溫冷和熱",
+        "auto_language": "it's when the war broke",
+        "ct2_float32": "it's when the war broke",
+        "other:whisper-large-v2": "體適溫 忍火熱",
+        "other:taiwan-tongues-pretrained-v1.0": "it's when the war broke",
+        "hf_checkpoint": "it's when the water's hot"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|th|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.8501,
+          "<|en|>": 0.0433,
+          "<|ms|>": 0.0312,
+          "<|nn|>": 0.028,
+          "<|ko|>": 0.0058
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|th|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_26779435",
+      "group": "switch",
+      "ref": "主因在於降低關稅",
+      "headline_hyp": "williams died in changi guangzhou",
+      "duration": 4.068,
+      "leading_silence": 1.38,
+      "rms_dbfs": -38.8,
+      "locale": "zh-TW",
+      "speaker": "13f50014",
+      "variants": {
+        "direct_ct2_manual_prompt": "williams died in changi guangzhou",
+        "rerun_headline": "williams died in changi guangzhou",
+        "no_timestamps": "williams died in changi guangzhou",
+        "greedy": "weinstein and changee guantrez",
+        "upstream_evaluate_asr": "雖然在不降低管制",
+        "upstream_api_file_asr": "雖然在不降低管制",
+        "auto_language": "williams died in changi guangzhou",
+        "ct2_float32": "williams died in changi guangzhou",
+        "other:whisper-large-v2": "讀音再於降低關稅",
+        "other:taiwan-tongues-pretrained-v1.0": "williams died in changi guangzhou",
+        "hf_checkpoint": "雖然在不降低管制"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.957,
+          "<|nn|>": 0.0146,
+          "<|en|>": 0.0092,
+          "<|ko|>": 0.0019,
+          "<|ja|>": 0.0019
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_30636858",
+      "group": "switch",
+      "ref": "台中市區復興路",
+      "headline_hyp": "they don't shoot you for a single",
+      "duration": 3.6,
+      "leading_silence": 0.72,
+      "rms_dbfs": -23.7,
+      "locale": "zh-TW",
+      "speaker": "1019d87a",
+      "variants": {
+        "direct_ct2_manual_prompt": "they don't shoot you for a single",
+        "rerun_headline": "they don't shoot you for a single",
+        "no_timestamps": "they don't shoot you for a single",
+        "greedy": "tayton's duty was to know",
+        "upstream_evaluate_asr": "they don't shoot two for single",
+        "upstream_api_file_asr": "they don't shoot two for single",
+        "auto_language": "they don't shoot you for a single",
+        "ct2_float32": "they don't shoot you for a single",
+        "other:whisper-large-v2": "最終敘述服刑錄",
+        "other:taiwan-tongues-pretrained-v1.0": "they don't shoot you for a single",
+        "hf_checkpoint": "台中市區補行路"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ja|>": 0.0001,
+        "<|en|>": 0.0001,
+        "<|ko|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.686,
+          "<|en|>": 0.1935,
+          "<|nn|>": 0.0219,
+          "<|ko|>": 0.019,
+          "<|cy|>": 0.0142
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ja|>": 0.0001,
+          "<|en|>": 0.0001,
+          "<|ko|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_35100919",
+      "group": "switch",
+      "ref": "停止腦中小劇場",
+      "headline_hyp": "and you know don't talk too much",
+      "duration": 3.78,
+      "leading_silence": 0.66,
+      "rms_dbfs": -18.6,
+      "locale": "zh-TW",
+      "speaker": "72c909b8",
+      "variants": {
+        "direct_ct2_manual_prompt": "and you know don't talk too much",
+        "rerun_headline": "and you know don't talk too much",
+        "no_timestamps": "and you know don't talk too much",
+        "greedy": "in unio don't solve the problem",
+        "upstream_evaluate_asr": "and you know don't talk too much",
+        "upstream_api_file_asr": "and you know don't talk too much",
+        "auto_language": "and you know don't talk too much",
+        "ct2_float32": "and you know don't talk too much",
+        "other:whisper-large-v2": "精知腦中所至誠",
+        "other:taiwan-tongues-pretrained-v1.0": "and you know don't talk too much",
+        "hf_checkpoint": "銀魚腦中小割草"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|bo|>": 0.0,
+        "<|my|>": 0.0,
+        "<|en|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9619,
+          "<|en|>": 0.0166,
+          "<|nn|>": 0.0044,
+          "<|cy|>": 0.0026,
+          "<|ja|>": 0.0023
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|bo|>": 0.0,
+          "<|my|>": 0.0,
+          "<|en|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17434033",
+      "group": "control",
+      "ref": "青年職涯發展中心",
+      "headline_hyp": "青年池牙發展中心",
+      "duration": 5.232,
+      "leading_silence": 0.98,
+      "rms_dbfs": -24.6,
+      "locale": "zh-TW",
+      "speaker": "df256ab3",
+      "variants": {
+        "direct_ct2_manual_prompt": "青年石牙發展中心",
+        "rerun_headline": "青年池牙發展中心",
+        "no_timestamps": "青年池牙發展中心",
+        "greedy": "青年石牙發展中心",
+        "upstream_evaluate_asr": "青年池牙發展中心",
+        "upstream_api_file_asr": "青年池牙發展中心",
+        "auto_language": "青年池牙發展中心",
+        "ct2_float32": "青年池牙發展中心",
+        "other:whisper-large-v2": "青年職涯發展中心",
+        "other:taiwan-tongues-pretrained-v1.0": "青年池牙發展中心",
+        "hf_checkpoint": "青年石牙發展中心"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|en|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9414,
+          "<|en|>": 0.0275,
+          "<|ko|>": 0.0064,
+          "<|ja|>": 0.0059,
+          "<|nn|>": 0.0056
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|en|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17478346",
+      "group": "control",
+      "ref": "順帶一提",
+      "headline_hyp": "分代議題",
+      "duration": 1.056,
+      "leading_silence": 0.46,
+      "rms_dbfs": -27.4,
+      "locale": "zh-TW",
+      "speaker": "71d86495",
+      "variants": {
+        "direct_ct2_manual_prompt": "分代議題",
+        "rerun_headline": "分代議題",
+        "no_timestamps": "分代議題",
+        "greedy": "分代議題",
+        "upstream_evaluate_asr": "分代議題",
+        "upstream_api_file_asr": "分代議題",
+        "auto_language": "分代議題",
+        "ct2_float32": "分代議題",
+        "other:whisper-large-v2": "分代一體",
+        "other:taiwan-tongues-pretrained-v1.0": "分代議題",
+        "hf_checkpoint": "生態議題"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|pl|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|th|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|en|>": 0.5044,
+          "<|zh|>": 0.1676,
+          "<|de|>": 0.0527,
+          "<|cy|>": 0.0441,
+          "<|ja|>": 0.0179
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|pl|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|th|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17581488",
+      "group": "control",
+      "ref": "一切又充滿了希望",
+      "headline_hyp": "一切又充滿了希望",
+      "duration": 1.8,
+      "leading_silence": 0.6,
+      "rms_dbfs": -18.7,
+      "locale": "zh-TW",
+      "speaker": "120d64b5",
+      "variants": {
+        "direct_ct2_manual_prompt": "一切又充滿了希望",
+        "rerun_headline": "一切又充滿了希望",
+        "no_timestamps": "一切又充滿了希望",
+        "greedy": "一切又充滿了希望",
+        "upstream_evaluate_asr": "一切又充滿了希望",
+        "upstream_api_file_asr": "一切又充滿了希望",
+        "auto_language": "一切又充滿了希望",
+        "ct2_float32": "一切又充滿了希望",
+        "other:whisper-large-v2": "一切又充满了希望",
+        "other:taiwan-tongues-pretrained-v1.0": "一切又充滿了希望",
+        "hf_checkpoint": "一切又充滿了希望"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|km|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9912,
+          "<|en|>": 0.0032,
+          "<|nn|>": 0.0007,
+          "<|ko|>": 0.0006,
+          "<|la|>": 0.0005
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|km|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17621865",
+      "group": "control",
+      "ref": "超級塞車，果然不能搭車",
+      "headline_hyp": "超級賽車果然不能大車",
+      "duration": 3.576,
+      "leading_silence": 0.1,
+      "rms_dbfs": -24.7,
+      "locale": "zh-TW",
+      "speaker": "a551182b",
+      "variants": {
+        "direct_ct2_manual_prompt": "超級賽車果然不能大車",
+        "rerun_headline": "超級賽車果然不能大車",
+        "no_timestamps": "超級賽車果然不能大車",
+        "greedy": "超級賽車果然不能大車",
+        "upstream_evaluate_asr": "超級賽車果然不能大車",
+        "upstream_api_file_asr": "超級賽車果然不能大車",
+        "auto_language": "超級賽車果然不能大車",
+        "ct2_float32": "超級賽車果然不能大車",
+        "other:whisper-large-v2": "超級塞車,果然不能搭車",
+        "other:taiwan-tongues-pretrained-v1.0": "超級賽車果然不能大車",
+        "hf_checkpoint": "超級賽車果然不能大車"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ms|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|my|>": 0.0,
+        "<|th|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9951,
+          "<|en|>": 0.0018,
+          "<|ko|>": 0.0007,
+          "<|nn|>": 0.0005,
+          "<|ms|>": 0.0003
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ms|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|my|>": 0.0,
+          "<|th|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_17800453",
+      "group": "control",
+      "ref": "她三十歲時生了最小的女兒",
+      "headline_hyp": "他三十歲時生了最小的女兒 ",
+      "duration": 5.472,
+      "leading_silence": 1.24,
+      "rms_dbfs": -18.7,
+      "locale": "zh-TW",
+      "speaker": "95c9008d",
+      "variants": {
+        "direct_ct2_manual_prompt": "他三十歲時生了最小的女兒 ",
+        "rerun_headline": "他三十歲時生了最小的女兒 ",
+        "no_timestamps": "他三十歲時生了最小的女兒 ",
+        "greedy": "他三十歲時生了最小的女兒 ",
+        "upstream_evaluate_asr": "他三十歲時生了最小的女兒",
+        "upstream_api_file_asr": "他三十歲時生了最小的女兒",
+        "auto_language": "他三十歲時生了最小的女兒 ",
+        "ct2_float32": "他三十歲時生了最小的女兒 ",
+        "other:whisper-large-v2": "大三十歲時生了最小的女兒",
+        "other:taiwan-tongues-pretrained-v1.0": "他三十歲時生了最小的女兒 ",
+        "hf_checkpoint": "他三十歲時生了最小的女兒"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|ms|>": 0.0,
+        "<|my|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9771,
+          "<|en|>": 0.0104,
+          "<|ko|>": 0.0034,
+          "<|nn|>": 0.0022,
+          "<|ja|>": 0.0016
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|ms|>": 0.0,
+          "<|my|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18063584",
+      "group": "control",
+      "ref": "千萬不要跟錢過不去",
+      "headline_hyp": "千萬不要跟錢過不去",
+      "duration": 3.144,
+      "leading_silence": 0.6,
+      "rms_dbfs": -19.3,
+      "locale": "zh-TW",
+      "speaker": "9a53ba0f",
+      "variants": {
+        "direct_ct2_manual_prompt": "千萬不要跟錢過不去",
+        "rerun_headline": "千萬不要跟錢過不去",
+        "no_timestamps": "千萬不要跟錢過不去",
+        "greedy": "千萬不要跟錢過不去",
+        "upstream_evaluate_asr": "千萬不要跟錢過不去",
+        "upstream_api_file_asr": "千萬不要跟錢過不去",
+        "auto_language": "千萬不要跟錢過不去",
+        "ct2_float32": "千萬不要跟錢過不去",
+        "other:whisper-large-v2": "千萬不要跟錢過不去",
+        "other:taiwan-tongues-pretrained-v1.0": "千萬不要跟錢過不去",
+        "hf_checkpoint": "千萬不要跟錢過不去"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|is|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9976,
+          "<|en|>": 0.0004,
+          "<|nn|>": 0.0004,
+          "<|ko|>": 0.0002,
+          "<|th|>": 0.0002
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|is|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18715166",
+      "group": "control",
+      "ref": "也能藉由輿論力量予以化解",
+      "headline_hyp": "也能藉由輿論力量予以化解",
+      "duration": 4.824,
+      "leading_silence": 0.94,
+      "rms_dbfs": -19.7,
+      "locale": "zh-TW",
+      "speaker": "c69453a9",
+      "variants": {
+        "direct_ct2_manual_prompt": "也能藉由輿論力量予以化解",
+        "rerun_headline": "也能藉由輿論力量予以化解",
+        "no_timestamps": "也能藉由輿論力量予以化解",
+        "greedy": "也能藉由輿論力量予以化解",
+        "upstream_evaluate_asr": "也能藉由輿論力量予以化解",
+        "upstream_api_file_asr": "也能藉由輿論力量予以化解",
+        "auto_language": "也能藉由輿論力量予以化解",
+        "ct2_float32": "也能藉由輿論力量予以化解",
+        "other:whisper-large-v2": "也能藉由輿論力量予以化解",
+        "other:taiwan-tongues-pretrained-v1.0": "也能藉由輿論力量予以化解",
+        "hf_checkpoint": "也能藉由輿論力量予以化解"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|eu|>": 0.0,
+        "<|sd|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9985,
+          "<|en|>": 0.0003,
+          "<|vi|>": 0.0002,
+          "<|ja|>": 0.0001,
+          "<|nn|>": 0.0001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|eu|>": 0.0,
+          "<|sd|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18861951",
+      "group": "control",
+      "ref": "我有一個女兒",
+      "headline_hyp": "我有一個女兒",
+      "duration": 2.352,
+      "leading_silence": 0.04,
+      "rms_dbfs": -14.7,
+      "locale": "zh-TW",
+      "speaker": "c69453a9",
+      "variants": {
+        "direct_ct2_manual_prompt": "我有一個女兒",
+        "rerun_headline": "我有一個女兒",
+        "no_timestamps": "我有一個女兒",
+        "greedy": "我有一個女兒",
+        "upstream_evaluate_asr": "我有一個女兒",
+        "upstream_api_file_asr": "我有一個女兒",
+        "auto_language": "我有一個女兒",
+        "ct2_float32": "我有一個女兒",
+        "other:whisper-large-v2": "我有一個女兒",
+        "other:taiwan-tongues-pretrained-v1.0": "我有一個女兒",
+        "hf_checkpoint": "我有一個女兒"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|ms|>": 0.0,
+        "<|gu|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9736,
+          "<|en|>": 0.0125,
+          "<|ko|>": 0.0059,
+          "<|nn|>": 0.0015,
+          "<|fr|>": 0.0007
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|ms|>": 0.0,
+          "<|gu|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18941433",
+      "group": "control",
+      "ref": "日子平安",
+      "headline_hyp": "日子平安",
+      "duration": 2.376,
+      "leading_silence": 0.72,
+      "rms_dbfs": -22.6,
+      "locale": "zh-TW",
+      "speaker": "75b218b6",
+      "variants": {
+        "direct_ct2_manual_prompt": "日子平安",
+        "rerun_headline": "日子平安",
+        "no_timestamps": "日子平安",
+        "greedy": "日子平安",
+        "upstream_evaluate_asr": "日子平安",
+        "upstream_api_file_asr": "日子平安",
+        "auto_language": "日子平安",
+        "ct2_float32": "日子平安",
+        "other:whisper-large-v2": "日子平安",
+        "other:taiwan-tongues-pretrained-v1.0": "日子平安",
+        "hf_checkpoint": "日子平安"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|de|>": 0.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0,
+        "<|ko|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9614,
+          "<|en|>": 0.0233,
+          "<|de|>": 0.0024,
+          "<|nn|>": 0.0024,
+          "<|cy|>": 0.0015
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|de|>": 0.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0,
+          "<|ko|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_18974045",
+      "group": "control",
+      "ref": "因為看了試閱版本",
+      "headline_hyp": "因為看了四月版本",
+      "duration": 2.544,
+      "leading_silence": 0.26,
+      "rms_dbfs": -34.1,
+      "locale": "zh-TW",
+      "speaker": "5d3d8726",
+      "variants": {
+        "direct_ct2_manual_prompt": "因為看了四月版本",
+        "rerun_headline": "因為看了四月版本",
+        "no_timestamps": "因為看了四月版本",
+        "greedy": "因為看了四月版本",
+        "upstream_evaluate_asr": "因為看了四月版本",
+        "upstream_api_file_asr": "因為看了四月版本",
+        "auto_language": "因為看了四月版本",
+        "ct2_float32": "因為看了四月版本",
+        "other:whisper-large-v2": "因為看的是月版本",
+        "other:taiwan-tongues-pretrained-v1.0": "因為看了四月版本",
+        "hf_checkpoint": "因為看了四月版本"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|jw|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|th|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9858,
+          "<|en|>": 0.0035,
+          "<|nn|>": 0.003,
+          "<|jw|>": 0.0017,
+          "<|ko|>": 0.001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|jw|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|th|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19290743",
+      "group": "control",
+      "ref": "各方意見及相關資料",
+      "headline_hyp": "各方意見及相關資料",
+      "duration": 5.064,
+      "leading_silence": 1.0,
+      "rms_dbfs": -15.3,
+      "locale": "zh-TW",
+      "speaker": "9e0b9915",
+      "variants": {
+        "direct_ct2_manual_prompt": "各方意見及相關資料",
+        "rerun_headline": "各方意見及相關資料",
+        "no_timestamps": "各方意見及相關資料",
+        "greedy": "各方意見及相關資料",
+        "upstream_evaluate_asr": "各方意見及相關資料",
+        "upstream_api_file_asr": "各方意見及相關資料",
+        "auto_language": "各方意見及相關資料",
+        "ct2_float32": "各方意見及相關資料",
+        "other:whisper-large-v2": "各方意見及相關資料",
+        "other:taiwan-tongues-pretrained-v1.0": "各方意見及相關資料",
+        "hf_checkpoint": "各方意見及相關資料"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|vi|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9878,
+          "<|en|>": 0.0033,
+          "<|nn|>": 0.0026,
+          "<|ja|>": 0.0012,
+          "<|cy|>": 0.001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|vi|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19314926",
+      "group": "control",
+      "ref": "不顧北京反對",
+      "headline_hyp": "不顧北京反對",
+      "duration": 2.736,
+      "leading_silence": 0.5,
+      "rms_dbfs": -20.1,
+      "locale": "zh-TW",
+      "speaker": "c76ddd41",
+      "variants": {
+        "direct_ct2_manual_prompt": "不顧北京反對",
+        "rerun_headline": "不顧北京反對",
+        "no_timestamps": "不顧北京反對",
+        "greedy": "不顧北京反對",
+        "upstream_evaluate_asr": "不顧北京反對",
+        "upstream_api_file_asr": "不顧北京反對",
+        "auto_language": "不顧北京反對",
+        "ct2_float32": "不顧北京反對",
+        "other:whisper-large-v2": "不顧北京反對",
+        "other:taiwan-tongues-pretrained-v1.0": "不顧北京反對",
+        "hf_checkpoint": "不顧北京反對"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|ms|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9893,
+          "<|en|>": 0.0026,
+          "<|ko|>": 0.0017,
+          "<|nn|>": 0.0012,
+          "<|ja|>": 0.001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|ms|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19366499",
+      "group": "control",
+      "ref": "但還是會拿到一堆明細和優惠券",
+      "headline_hyp": "但還是為了得到一堆明細和優惠券",
+      "duration": 5.184,
+      "leading_silence": 0.92,
+      "rms_dbfs": -12.9,
+      "locale": "zh-TW",
+      "speaker": "9e0b9915",
+      "variants": {
+        "direct_ct2_manual_prompt": "但還是為了得到一堆明細和優惠券",
+        "rerun_headline": "但還是為了得到一堆明細和優惠券",
+        "no_timestamps": "但還是為了得到一堆明細和優惠券",
+        "greedy": "但還是為了帶來一堆明細和優惠券",
+        "upstream_evaluate_asr": "但還是會拿到一堆明細和優惠券",
+        "upstream_api_file_asr": "但還是會拿到一堆明細和優惠券",
+        "auto_language": "但還是為了得到一堆明細和優惠券",
+        "ct2_float32": "但還是為了得到一堆明細和優惠券",
+        "other:whisper-large-v2": "但還是會拿到一堆明信和優惠券",
+        "other:taiwan-tongues-pretrained-v1.0": "但還是為了得到一堆明細和優惠券",
+        "hf_checkpoint": "但還是會拿到一堆明細和優惠券"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|th|>": 0.0,
+        "<|my|>": 0.0,
+        "<|ja|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9639,
+          "<|nn|>": 0.0131,
+          "<|en|>": 0.0072,
+          "<|jw|>": 0.0038,
+          "<|cy|>": 0.0027
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|th|>": 0.0,
+          "<|my|>": 0.0,
+          "<|ja|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_19580285",
+      "group": "control",
+      "ref": "於臺北高等行政法院",
+      "headline_hyp": "於臺北高等行政法院",
+      "duration": 3.288,
+      "leading_silence": 0.4,
+      "rms_dbfs": -22.3,
+      "locale": "zh-TW",
+      "speaker": "a5cdc947",
+      "variants": {
+        "direct_ct2_manual_prompt": "於臺北高等行政法院",
+        "rerun_headline": "於臺北高等行政法院",
+        "no_timestamps": "於臺北高等行政法院",
+        "greedy": "於臺北高等行政法院",
+        "upstream_evaluate_asr": "於臺北高等行政法院",
+        "upstream_api_file_asr": "於臺北高等行政法院",
+        "auto_language": "於臺北高等行政法院",
+        "ct2_float32": "於臺北高等行政法院",
+        "other:whisper-large-v2": "於台北高等行政法院",
+        "other:taiwan-tongues-pretrained-v1.0": "於臺北高等行政法院",
+        "hf_checkpoint": "於臺北高等行政法院"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0,
+        "<|ko|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9878,
+          "<|en|>": 0.0049,
+          "<|ko|>": 0.0018,
+          "<|ja|>": 0.001,
+          "<|vi|>": 0.0007
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0,
+          "<|ko|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_21956399",
+      "group": "control",
+      "ref": "不可以",
+      "headline_hyp": "不可以",
+      "duration": 2.472,
+      "leading_silence": 0.08,
+      "rms_dbfs": -21.7,
+      "locale": "zh-TW",
+      "speaker": "77e76ee0",
+      "variants": {
+        "direct_ct2_manual_prompt": "不可以",
+        "rerun_headline": "不可以",
+        "no_timestamps": "不可以",
+        "greedy": "不可以",
+        "upstream_evaluate_asr": "不可以",
+        "upstream_api_file_asr": "不可以",
+        "auto_language": "不可以",
+        "ct2_float32": "不可以",
+        "other:whisper-large-v2": "不可以",
+        "other:taiwan-tongues-pretrained-v1.0": "不可以",
+        "hf_checkpoint": "不可以"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|pa|>": 0.0,
+        "<|sd|>": 0.0,
+        "<|tg|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9932,
+          "<|en|>": 0.0018,
+          "<|nn|>": 0.0014,
+          "<|jw|>": 0.0005,
+          "<|ja|>": 0.0003
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|pa|>": 0.0,
+          "<|sd|>": 0.0,
+          "<|tg|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_21958986",
+      "group": "control",
+      "ref": "我在政府中參與專案",
+      "headline_hyp": "我在政府中參與專案",
+      "duration": 4.44,
+      "leading_silence": 0.9,
+      "rms_dbfs": -29.6,
+      "locale": "zh-TW",
+      "speaker": "c361ad8d",
+      "variants": {
+        "direct_ct2_manual_prompt": "我在政府中參與專案",
+        "rerun_headline": "我在政府中參與專案",
+        "no_timestamps": "我在政府中參與專案",
+        "greedy": "我在政府中參與專案",
+        "upstream_evaluate_asr": "我在政府中參與專案",
+        "upstream_api_file_asr": "我在政府中參與專案",
+        "auto_language": "我在政府中參與專案",
+        "ct2_float32": "我在政府中參與專案",
+        "other:whisper-large-v2": "我在政府中參與專案",
+        "other:taiwan-tongues-pretrained-v1.0": "我在政府中參與專案",
+        "hf_checkpoint": "我在政府中參與專案"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ja|>": 0.0,
+        "<|en|>": 0.0,
+        "<|th|>": 0.0,
+        "<|ko|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9868,
+          "<|en|>": 0.0042,
+          "<|nn|>": 0.003,
+          "<|cy|>": 0.0011,
+          "<|ko|>": 0.0008
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ja|>": 0.0,
+          "<|en|>": 0.0,
+          "<|th|>": 0.0,
+          "<|ko|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_22773689",
+      "group": "control",
+      "ref": "中心會處理",
+      "headline_hyp": "總協會處理",
+      "duration": 2.712,
+      "leading_silence": 0.8,
+      "rms_dbfs": -22.0,
+      "locale": "zh-TW",
+      "speaker": "8066a9da",
+      "variants": {
+        "direct_ct2_manual_prompt": "中央會處理",
+        "rerun_headline": "總協會處理",
+        "no_timestamps": "中央會處理",
+        "greedy": "中央會處理",
+        "upstream_evaluate_asr": "中心會處理",
+        "upstream_api_file_asr": "中心會處理",
+        "auto_language": "總協會處理",
+        "ct2_float32": "總協會處理",
+        "other:whisper-large-v2": "重心會出力",
+        "other:taiwan-tongues-pretrained-v1.0": "總協會處理",
+        "hf_checkpoint": "中心會處理"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|my|>": 0.0,
+        "<|ko|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|ar|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9951,
+          "<|en|>": 0.0009,
+          "<|nn|>": 0.0005,
+          "<|ja|>": 0.0005,
+          "<|cy|>": 0.0005
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|my|>": 0.0,
+          "<|ko|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|ar|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_24846786",
+      "group": "control",
+      "ref": "幾乎一面倒",
+      "headline_hyp": "幾乎一面倒",
+      "duration": 2.844,
+      "leading_silence": 0.7,
+      "rms_dbfs": -25.7,
+      "locale": "zh-TW",
+      "speaker": "cdfd0885",
+      "variants": {
+        "direct_ct2_manual_prompt": "幾乎一面倒",
+        "rerun_headline": "幾乎一面倒",
+        "no_timestamps": "幾乎一面倒",
+        "greedy": "幾乎一面倒",
+        "upstream_evaluate_asr": "幾乎一面倒",
+        "upstream_api_file_asr": "幾乎一面倒",
+        "auto_language": "幾乎一面倒",
+        "ct2_float32": "幾乎一面倒",
+        "other:whisper-large-v2": "幾乎一面倒",
+        "other:taiwan-tongues-pretrained-v1.0": "幾乎一面倒",
+        "hf_checkpoint": "幾乎一面倒"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|eu|>": 0.0,
+        "<|sd|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9883,
+          "<|ko|>": 0.0019,
+          "<|en|>": 0.0016,
+          "<|ja|>": 0.0011,
+          "<|cy|>": 0.0009
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|eu|>": 0.0,
+          "<|sd|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_25410565",
+      "group": "control",
+      "ref": "被板凳打死後進棺材",
+      "headline_hyp": "被板凳打死後進棺材",
+      "duration": 2.7,
+      "leading_silence": 0.58,
+      "rms_dbfs": -26.4,
+      "locale": "zh-TW",
+      "speaker": "c4a13cda",
+      "variants": {
+        "direct_ct2_manual_prompt": "被板凳打死後進棺材",
+        "rerun_headline": "被板凳打死後進棺材",
+        "no_timestamps": "被板凳打死後進棺材",
+        "greedy": "被板凳打死後進棺材",
+        "upstream_evaluate_asr": "被板凳打死後進棺材",
+        "upstream_api_file_asr": "被板凳打死後進棺材",
+        "auto_language": "被板凳打死後進棺材",
+        "ct2_float32": "被板凳打死後進棺材",
+        "other:whisper-large-v2": "被板凳打死後進棺材。",
+        "other:taiwan-tongues-pretrained-v1.0": "被板凳打死後進棺材",
+        "hf_checkpoint": "被板凳打死後進棺材"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|is|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.998,
+          "<|en|>": 0.0005,
+          "<|cy|>": 0.0005,
+          "<|nn|>": 0.0004,
+          "<|ko|>": 0.0001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|is|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_26776265",
+      "group": "control",
+      "ref": "凡有違反人性不自然的習慣制度",
+      "headline_hyp": "凡有違反人性不自然的習慣熱度",
+      "duration": 4.32,
+      "leading_silence": 0.3,
+      "rms_dbfs": -39.6,
+      "locale": "zh-TW",
+      "speaker": "13f50014",
+      "variants": {
+        "direct_ct2_manual_prompt": "凡有違反人性不自然的習慣熱度",
+        "rerun_headline": "凡有違反人性不自然的習慣熱度",
+        "no_timestamps": "凡有違反人性不自然的習慣熱度",
+        "greedy": "反有違反人性不自然的習慣熱度",
+        "upstream_evaluate_asr": "反有違反人性不自然的習慣熱度",
+        "upstream_api_file_asr": "反有違反人性不自然的習慣熱度",
+        "auto_language": "凡有違反人性不自然的習慣熱度",
+        "ct2_float32": "凡有違反人性不自然的習慣熱度",
+        "other:whisper-large-v2": "凡有違反人性不自然的習慣制度",
+        "other:taiwan-tongues-pretrained-v1.0": "凡有違反人性不自然的習慣熱度",
+        "hf_checkpoint": "凡有違反人性不自然的習慣熱度"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ja|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|nn|>": 0.0,
+        "<|ms|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.981,
+          "<|en|>": 0.0059,
+          "<|nn|>": 0.0051,
+          "<|ja|>": 0.002,
+          "<|ko|>": 0.0009
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ja|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|nn|>": 0.0,
+          "<|ms|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_27502903",
+      "group": "control",
+      "ref": "查了兩篇文章",
+      "headline_hyp": "查了兩篇文章",
+      "duration": 2.844,
+      "leading_silence": 0.64,
+      "rms_dbfs": -20.5,
+      "locale": "zh-TW",
+      "speaker": "f5ec8074",
+      "variants": {
+        "direct_ct2_manual_prompt": "查了兩篇文章",
+        "rerun_headline": "查了兩篇文章",
+        "no_timestamps": "查了兩篇文章",
+        "greedy": "查了兩篇文章",
+        "upstream_evaluate_asr": "查了兩篇文章",
+        "upstream_api_file_asr": "查了兩篇文章",
+        "auto_language": "查了兩篇文章",
+        "ct2_float32": "查了兩篇文章",
+        "other:whisper-large-v2": "查了两篇文章",
+        "other:taiwan-tongues-pretrained-v1.0": "查了兩篇文章",
+        "hf_checkpoint": "查了兩篇文章"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|is|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.999,
+          "<|en|>": 0.0002,
+          "<|vi|>": 0.0001,
+          "<|cy|>": 0.0001,
+          "<|th|>": 0.0001
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|is|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_30583602",
+      "group": "control",
+      "ref": "像實況主斗內那樣",
+      "headline_hyp": "像實況主斗內那樣",
+      "duration": 3.42,
+      "leading_silence": 0.68,
+      "rms_dbfs": -21.9,
+      "locale": "zh-TW",
+      "speaker": "af4bf46b",
+      "variants": {
+        "direct_ct2_manual_prompt": "像實況主斗內那樣",
+        "rerun_headline": "像實況主斗內那樣",
+        "no_timestamps": "像實況主斗內那樣",
+        "greedy": "像實況主抖內那樣",
+        "upstream_evaluate_asr": "像實況主斗內那樣",
+        "upstream_api_file_asr": "像實況主斗內那樣",
+        "auto_language": "像實況主斗內那樣",
+        "ct2_float32": "像實況主斗內那樣",
+        "other:whisper-large-v2": "像實況主抖內那樣",
+        "other:taiwan-tongues-pretrained-v1.0": "像實況主斗內那樣",
+        "hf_checkpoint": "像實況主斗內那樣"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|is|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9912,
+          "<|en|>": 0.0031,
+          "<|ko|>": 0.0015,
+          "<|vi|>": 0.0007,
+          "<|nn|>": 0.0006
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|is|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_31380331",
+      "group": "control",
+      "ref": "三頭肌一定會放鬆",
+      "headline_hyp": "三頭機一定會放鬆",
+      "duration": 2.556,
+      "leading_silence": 0.5,
+      "rms_dbfs": -23.9,
+      "locale": "zh-TW",
+      "speaker": "5574b2e1",
+      "variants": {
+        "direct_ct2_manual_prompt": "三頭機一定會放鬆",
+        "rerun_headline": "三頭機一定會放鬆",
+        "no_timestamps": "三頭機一定會放鬆",
+        "greedy": "三頭機一定會放鬆",
+        "upstream_evaluate_asr": "三頭機一定會放鬆",
+        "upstream_api_file_asr": "三頭機一定會放鬆",
+        "auto_language": "三頭機一定會放鬆",
+        "ct2_float32": "三頭機一定會放鬆",
+        "other:whisper-large-v2": "三頭肌一定會放鬆",
+        "other:taiwan-tongues-pretrained-v1.0": "三頭機一定會放鬆",
+        "hf_checkpoint": "三頭機一定會放鬆"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|ja|>": 0.0,
+        "<|gu|>": 0.0,
+        "<|eu|>": 0.0,
+        "<|sd|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9971,
+          "<|en|>": 0.0008,
+          "<|nn|>": 0.0006,
+          "<|ja|>": 0.0003,
+          "<|cy|>": 0.0002
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|ja|>": 0.0,
+          "<|gu|>": 0.0,
+          "<|eu|>": 0.0,
+          "<|sd|>": 0.0
+        }
+      }
+    },
+    {
+      "id": "common_voice_zh-TW_31476400",
+      "group": "control",
+      "ref": "捷運文心中清站",
+      "headline_hyp": "解運文興中青戰",
+      "duration": 2.844,
+      "leading_silence": 0.84,
+      "rms_dbfs": -21.6,
+      "locale": "zh-TW",
+      "speaker": "6b33de92",
+      "variants": {
+        "direct_ct2_manual_prompt": "解運文興中青戰",
+        "rerun_headline": "解運文興中青戰",
+        "no_timestamps": "解運文興中青戰",
+        "greedy": "解運文興中心戰",
+        "upstream_evaluate_asr": "解運文興中青戰",
+        "upstream_api_file_asr": "解運文興中青戰",
+        "auto_language": "解運文興中青戰",
+        "ct2_float32": "解運文興中青戰",
+        "other:whisper-large-v2": "捷運文興中心站",
+        "other:taiwan-tongues-pretrained-v1.0": "解運文興中青戰",
+        "hf_checkpoint": "解運文興中青戰"
+      },
+      "language_id_top5": {
+        "<|zh|>": 1.0,
+        "<|th|>": 0.0,
+        "<|vi|>": 0.0,
+        "<|ja|>": 0.0,
+        "<|pl|>": 0.0
+      },
+      "auto_detected_language": "zh",
+      "language_id_top5_other": {
+        "whisper-large-v2": {
+          "<|zh|>": 0.9883,
+          "<|en|>": 0.0044,
+          "<|ja|>": 0.0009,
+          "<|cy|>": 0.0009,
+          "<|ko|>": 0.0009
+        },
+        "taiwan-tongues-pretrained-v1.0": {
+          "<|zh|>": 1.0,
+          "<|th|>": 0.0,
+          "<|vi|>": 0.0,
+          "<|ja|>": 0.0,
+          "<|pl|>": 0.0
+        }
+      }
+    }
+  ],
+  "hf_repo": "adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0",
+  "hf_revision": "44a55e62fef44a5508ad146ca6120e850a98ecaf",
+  "summary": {
+    "switch": {
+      "n": 24,
+      "n_switch_by_variant": {
+        "auto_language": 24,
+        "ct2_float32": 24,
+        "direct_ct2_manual_prompt": 24,
+        "greedy": 24,
+        "hf_checkpoint": 8,
+        "no_timestamps": 24,
+        "other:taiwan-tongues-pretrained-v1.0": 24,
+        "other:whisper-large-v2": 0,
+        "rerun_headline": 24,
+        "upstream_api_file_asr": 16,
+        "upstream_evaluate_asr": 16
+      },
+      "n_identical_to_headline": {
+        "auto_language": 24,
+        "ct2_float32": 24,
+        "direct_ct2_manual_prompt": 21,
+        "greedy": 4,
+        "hf_checkpoint": 1,
+        "no_timestamps": 19,
+        "other:taiwan-tongues-pretrained-v1.0": 24,
+        "other:whisper-large-v2": 0,
+        "rerun_headline": 24,
+        "upstream_api_file_asr": 6,
+        "upstream_evaluate_asr": 6
+      },
+      "mean_duration": 3.0834999999999995,
+      "mean_leading_silence": 0.6433333333333332,
+      "mean_rms_dbfs": -21.458333333333332,
+      "n_speakers": 14,
+      "locales": {
+        "zh-TW": 24
+      },
+      "mean_p_zh": 0.999625,
+      "mean_p_en": 9.166666666666667e-05
+    },
+    "control": {
+      "n": 24,
+      "n_switch_by_variant": {
+        "auto_language": 0,
+        "ct2_float32": 0,
+        "direct_ct2_manual_prompt": 0,
+        "greedy": 0,
+        "hf_checkpoint": 0,
+        "no_timestamps": 0,
+        "other:taiwan-tongues-pretrained-v1.0": 0,
+        "other:whisper-large-v2": 0,
+        "rerun_headline": 0,
+        "upstream_api_file_asr": 0,
+        "upstream_evaluate_asr": 0
+      },
+      "n_identical_to_headline": {
+        "auto_language": 24,
+        "ct2_float32": 24,
+        "direct_ct2_manual_prompt": 22,
+        "greedy": 18,
+        "hf_checkpoint": 20,
+        "no_timestamps": 23,
+        "other:taiwan-tongues-pretrained-v1.0": 24,
+        "other:whisper-large-v2": 9,
+        "rerun_headline": 24,
+        "upstream_api_file_asr": 21,
+        "upstream_evaluate_asr": 21
+      },
+      "mean_duration": 3.3250000000000006,
+      "mean_leading_silence": 0.6158333333333333,
+      "mean_rms_dbfs": -22.833333333333332,
+      "n_speakers": 22,
+      "locales": {
+        "zh-TW": 24
+      },
+      "mean_p_zh": 1.0,
+      "mean_p_en": 0.0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+url	status
+https://huggingface.co/api/models?search=whisper-large-v2	inaccessible
+https://huggingface.co/api/models?author=adi-gov-tw	inaccessible
+https://huggingface.co/api/models?filter=whisper	inaccessible
+https://huggingface.co/api/models?search=taigi	inaccessible
+https://huggingface.co/api/models?search=taiwanese	inaccessible
+https://huggingface.co/api/models?author=formospeech	inaccessible
+https://huggingface.co/api/models/openai/whisper-large-v2	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/commits/main	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/tree/main	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/commits/main	inaccessible
+https://huggingface.co/api/models/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/tree/main	inaccessible

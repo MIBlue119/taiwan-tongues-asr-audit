@@ -1,0 +1,168 @@
+{
+  "commit": "c4b2c275ab46b2ba85cac9c3a54c1d11849ca4b0",
+  "tokenRatio": 0.875,
+  "upstreamRetention": 0.989,
+  "files": [
+    {
+      "path": "api/app.py",
+      "group": "other",
+      "lines": 91,
+      "ratio": 0.05
+    },
+    {
+      "path": "api/auth_api.py",
+      "group": "other",
+      "lines": 275,
+      "ratio": 0.047
+    },
+    {
+      "path": "api/auth_shared.py",
+      "group": "other",
+      "lines": 45,
+      "ratio": 0.082
+    },
+    {
+      "path": "api/build.py",
+      "group": "other",
+      "lines": 801,
+      "ratio": 0.025
+    },
+    {
+      "path": "api/config.py",
+      "group": "other",
+      "lines": 11,
+      "ratio": null
+    },
+    {
+      "path": "api/file_asr.py",
+      "group": "other",
+      "lines": 738,
+      "ratio": 0.034
+    },
+    {
+      "path": "api/punctuation.py",
+      "group": "other",
+      "lines": 173,
+      "ratio": 0.067
+    },
+    {
+      "path": "api/repetition.py",
+      "group": "other",
+      "lines": 94,
+      "ratio": 0.06
+    },
+    {
+      "path": "api/streaming_asr.py",
+      "group": "other",
+      "lines": 473,
+      "ratio": 0.045
+    },
+    {
+      "path": "api/stt_streaming/src/asr/asr_factory.py",
+      "group": "voice",
+      "lines": 25,
+      "ratio": 0.333
+    },
+    {
+      "path": "api/stt_streaming/src/asr/asr_interface.py",
+      "group": "voice",
+      "lines": 13,
+      "ratio": 0.762
+    },
+    {
+      "path": "api/stt_streaming/src/asr/faster_whisper_asr.py",
+      "group": "voice",
+      "lines": 265,
+      "ratio": 0.102
+    },
+    {
+      "path": "api/stt_streaming/src/audio_utils.py",
+      "group": "voice",
+      "lines": 22,
+      "ratio": 0.889
+    },
+    {
+      "path": "api/stt_streaming/src/buffering_strategy/buffering_strategies.py",
+      "group": "voice",
+      "lines": 158,
+      "ratio": 0.533
+    },
+    {
+      "path": "api/stt_streaming/src/buffering_strategy/buffering_strategy_factory.py",
+      "group": "voice",
+      "lines": 32,
+      "ratio": 1.0
+    },
+    {
+      "path": "api/stt_streaming/src/buffering_strategy/buffering_strategy_interface.py",
+      "group": "voice",
+      "lines": 24,
+      "ratio": 1.0
+    },
+    {
+      "path": "api/stt_streaming/src/client.py",
+      "group": "voice",
+      "lines": 74,
+      "ratio": 0.639
+    },
+    {
+      "path": "api/stt_streaming/src/main.py",
+      "group": "voice",
+      "lines": 222,
+      "ratio": 0.322
+    },
+    {
+      "path": "api/stt_streaming/src/utils.py",
+      "group": "voice",
+      "lines": 265,
+      "ratio": 0.519
+    },
+    {
+      "path": "api/stt_streaming/src/vad/pyannote_vad.py",
+      "group": "voice",
+      "lines": 51,
+      "ratio": 0.885
+    },
+    {
+      "path": "api/stt_streaming/src/vad/simple_vad.py",
+      "group": "other",
+      "lines": 35,
+      "ratio": 0.292
+    },
+    {
+      "path": "api/stt_streaming/src/vad/vad_factory.py",
+      "group": "voice",
+      "lines": 36,
+      "ratio": 0.509
+    },
+    {
+      "path": "api/stt_streaming/src/vad/vad_interface.py",
+      "group": "voice",
+      "lines": 13,
+      "ratio": 1.0
+    },
+    {
+      "path": "cer.py",
+      "group": "other",
+      "lines": 283,
+      "ratio": 0.055
+    },
+    {
+      "path": "evaluate_asr.py",
+      "group": "other",
+      "lines": 333,
+      "ratio": 0.05
+    },
+    {
+      "path": "train_asr.py",
+      "group": "hf",
+      "lines": 770,
+      "ratio": 0.689
+    }
+  ],
+  "notices": {
+    "hf": "保留 Apache-2.0 標頭，未見修改聲明。",
+    "voice": "專案內未找到上游的 MIT 授權文字或著作權人姓名。",
+    "other": "未找到可歸屬的上游檔案，無從比對聲明。"
+  }
+}

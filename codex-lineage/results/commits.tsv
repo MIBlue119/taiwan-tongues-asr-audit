@@ -1,0 +1,25 @@
+repo	short_rev	displayed_date	subject
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	9a993eb	Oct 3, 2025	Upload LICENSE
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	75bad7d	Oct 1, 2025	upload
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	68b0b2f	Oct 1, 2025	initial commit
+MediaTek-Research/Breeze-ASR-25	6cb3227	Jun 22, 2025	Upload breeze-asr-25.pt
+MediaTek-Research/Breeze-ASR-25	09a19d2	Jun 22, 2025	Rename whisper-github/05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df
+MediaTek-Research/Breeze-ASR-25	6621bf8	Jun 22, 2025	Upload breeze-asr-25.pt
+MediaTek-Research/Breeze-ASR-25	9815725	Jun 20, 2025	Upload whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035
+MediaTek-Research/Breeze-ASR-25	0cba401	Jun 19, 2025	Upload BreezeASR25.png
+MediaTek-Research/Breeze-ASR-25	c807412	Jun 19, 2025	Upload BreezeASR25.png
+MediaTek-Research/Breeze-ASR-25	7eab13e	Jun 6, 2025	Initial commit of model files.
+MediaTek-Research/Breeze-ASR-25	a6bd876	Jun 6, 2025	initial commit
+MediaTek-Research/Breeze-ASR-26	949c87b	Nov 28, 2025	Upload Model
+MediaTek-Research/Breeze-ASR-26	77947ef	Nov 28, 2025	initial commit
+openai/whisper-large-v2	a3710f8	Jan 22, 2024	Correct long-form generation config parameters 'max_initial_timestamp_index' a
+openai/whisper-large-v2	94ee83d	Aug 23, 2023	Adding `safetensors` variant of this model (#57)
+openai/whisper-large-v2	5c6a0f3	Feb 23, 2023	Upload tokenizer (#26)
+openai/whisper-large-v2	94e50f4	Jan 24, 2023	Upload config
+openai/whisper-large-v2	468057c	Dec 7, 2022	Update readme, `whisper-large` -> `whisper-large-v2` (#4)
+openai/whisper-large-v2	77a20c1	Dec 6, 2022	remove whisper large results from large-v2
+openai/whisper-large-v2	767312c	Dec 5, 2022	Upload processor
+openai/whisper-large-v2	13bde75	Dec 5, 2022	Upload WhisperForConditionalGeneration
+openai/whisper-large-v2	4698681	Dec 5, 2022	initial commit
+kotoba-tech/kotoba-whisper-v1.0	cb73683	Apr 14, 2024	upload model
+kotoba-tech/kotoba-whisper-v1.0	bea3a98	Apr 14, 2024	initial commit

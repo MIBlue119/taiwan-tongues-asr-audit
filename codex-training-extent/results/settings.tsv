@@ -1,0 +1,45 @@
+tag	file	line	value
+V2	config.json	2	_name_or_path=openai/whisper-large-v2
+V2	config.json	14	d_model=1280
+V2	config.json	18	decoder_layers=32
+V2	config.json	20	dropout=0.0
+V2	config.json	24	encoder_layers=32
+V2	config.json	44	max_target_positions=448
+V2	config.json	140	torch_dtype=float32
+V2	config.json	141	transformers_version=4.27.0.dev0
+V2	config.json	143	vocab_size=51865
+HF	config.json	2	_name_or_path=openai/whisper-large-v2
+HF	config.json	5	apply_spec_augment=True
+HF	config.json	16	d_model=1280
+HF	config.json	20	decoder_layers=32
+HF	config.json	22	dropout=0.1
+HF	config.json	26	encoder_layers=32
+HF	config.json	36	mask_time_prob=0.3
+HF	config.json	39	max_target_positions=448
+HF	config.json	46	torch_dtype=float16
+HF	config.json	47	transformers_version=4.36.2
+HF	config.json	50	vocab_size=51865
+code	train.sh	32	"export CUDA_VISIBLE_DEVICES=""${CUDA_VISIBLE_DEVICES:-0}"""
+code	train.sh	41	"--model_name_or_path=""model_for_finetune"" \"
+code	train.sh	44	"--dataset_config_name=""${DATASET_CONFIG_NAME:-train_ds_01:zh+train_ds_02:en}"" \"
+code	train.sh	46	"--train_split_name=""train+validated"" \"
+code	train.sh	48	"--max_steps=""2000"" \"
+code	train.sh	50	"--per_device_train_batch_size=""4"" \"
+code	train.sh	51	"--gradient_accumulation_steps=""1"" \"
+code	train.sh	54	"--learning_rate=""1e-5"" \"
+code	train.sh	55	"--warmup_steps=""500"" \"
+code	train.sh	60	"--generation_max_length=""225"" \"
+code	train.sh	63	"--max_duration_in_seconds=""30"" \"
+code	train.sh	65	"--freeze_feature_encoder=""False"" \"
+code	train.sh	68	--fp16 \
+code	train_asr.py	127	default=False,
+code	train_asr.py	145	default=False,
+code	train_asr.py	224	default=0.0,
+code	train_asr.py	253	default=True,
+code	train_asr.py	554	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+code	train_asr.py	584	_load_dtype = torch.float32
+code	train_asr.py	685	batch[text_column_name].lower()
+code	train_asr.py	697	predict_timestamps=False,
+code	train_asr.py	715	return length > min_input_length and length < max_input_length
+code	requirements.txt	2	transformers>=5,<6
+code	README.md	104	40 GB+ / 200 h / 72 h

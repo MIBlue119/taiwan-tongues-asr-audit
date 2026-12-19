@@ -1,0 +1,46 @@
+# Positive/negative control for the probe screener: target = MediaTek-Research/Breeze-ASR-25
+phate334/Breeze-ASR-25-ct2  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+SoybeanMilk/faster-whisper-Breeze-ASR-25  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+eoleedi/Breeze-ASR-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+shaobai880824/breeze-asr-25-zh-t4  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+shaobai880824/breeze-asr-25-final-corrected  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+shaobai880824/breeze-asr-25-final-chinese  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+shaobai880824/breeze-asr-25-local-hokkien_v1  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+talkyon/breeze-asr-25-whisper-cpp  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+weiren119/Breeze-ASR-25-coreml-int8  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+weiren119/Breeze-ASR-25-coreml-4bit-palette  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+danielkao0421/Breeze-ASR-25-ggml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+fredchu/breeze-asr-25-whisperkit-coreml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Vonernue/WhisperLiveKit-Breeze-ASR-25  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Kenji8000/Breeze-ASR-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+aoiandroid/breeze-asr-25-whisperkit-coreml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+WizardForest/faster-whisper-Breeze-ASR-25-int8  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+schsu/breeze-asr-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+david20571015/Breeze-ASR-25-mlx-fp16  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+passpoo/breeze-asr-25-whisperkit-coreml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+thuniverse-ai/Breeze-ASR-25-ct2  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+rueispaw/Breeze-ASR-25-mlx-q8  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+imeipopo18/Breeze-ASR-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+rickylin20260522/Breeze-ASR-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+MomoSoft/Breeze-ASR-25-ggml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+c1ayvveng/Breeze-ASR-25-faster-whisper  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+c1ayvveng/Breeze-ASR-25-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+PMTC/Breeze-ASR-25-mlx-fp16  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+otter-app/breeze-asr-25-ggml  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+nikolas-doan/VoiceTecx-models  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Moofon/Breeze-ASR-25-mlx-4bit  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+tecxmate/VoiceTecx-models  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+schsu/breeze-asr-25-coreai-fp16  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Maxkuo/Breeze-ASR-25-ACFT-mlx-q8  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Maxkuo/Breeze-ASR-25-draft-mlx  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+Maxkuo/Breeze-ASR-25-draft  # declares base_model finetune of Breeze-ASR-25 (expected descendant)
+thomas0104/whisper_large_v2_nan_tw  # expected NOT a descendant of Breeze-ASR-25
+thomas0104/whisper-large-v2-nan-tw-only-char  # expected NOT a descendant of Breeze-ASR-25
+BELLE-2/Belle-whisper-large-v2-zh  # expected NOT a descendant of Breeze-ASR-25
+bofenghuang/whisper-large-v2-french  # expected NOT a descendant of Breeze-ASR-25
+jonatasgrosman/whisper-large-zh-cv11  # expected NOT a descendant of Breeze-ASR-25
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0  # expected NOT a descendant of Breeze-ASR-25
+MediaTek-Research/Breeze-ASR-26  # expected NOT a descendant of Breeze-ASR-25
+vasista22/whisper-hindi-large-v2  # expected NOT a descendant of Breeze-ASR-25
+Sandiago21/whisper-large-v2-german  # expected NOT a descendant of Breeze-ASR-25
+JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1  # expected NOT a descendant of Breeze-ASR-25

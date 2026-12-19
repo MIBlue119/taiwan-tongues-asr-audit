@@ -1,0 +1,13 @@
+{
+  "raw_rows": 1378,
+  "unique_listed_ids": 1022,
+  "whisper_named": 709,
+  "whisper_large_v2_named": 499,
+  "web_listing_pages": 67,
+  "manual_ids": 120,
+  "sha256_checked_files": 16,
+  "sum_file_bytes": 61867822360,
+  "distinct_other_repos_with_pointers": 37,
+  "other_pointer_sha_values": 38,
+  "matches_adi": 0
+}

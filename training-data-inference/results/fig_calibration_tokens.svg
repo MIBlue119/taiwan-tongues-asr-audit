@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" font-family="sans-serif" font-size="11">
+<rect width="560" height="340" fill="white"/>
+<text x="280.0" y="16" text-anchor="middle" font-size="13" fill="#222">Public large-v2 fine-tunes with documented steps (n=14)</text>
+<text x="280.0" y="334" text-anchor="middle" fill="#222">sum of learning rate over optimiser steps (documented)</text>
+<text x="12" y="170.0" text-anchor="middle" transform="rotate(-90 12 170.0)" fill="#222">median RMS displacement of unused-token rows</text>
+<rect x="54" y="26" width="492" height="276" fill="none" stroke="#222"/>
+<line x1="54.0" y1="26" x2="54.0" y2="302" stroke="#ddd"/>
+<text x="54.0" y="316" text-anchor="middle" fill="#222">0.0001</text>
+<line x1="177.0" y1="26" x2="177.0" y2="302" stroke="#ddd"/>
+<text x="177.0" y="316" text-anchor="middle" fill="#222">0.001</text>
+<line x1="300.0" y1="26" x2="300.0" y2="302" stroke="#ddd"/>
+<text x="300.0" y="316" text-anchor="middle" fill="#222">0.01</text>
+<line x1="423.0" y1="26" x2="423.0" y2="302" stroke="#ddd"/>
+<text x="423.0" y="316" text-anchor="middle" fill="#222">0.1</text>
+<line x1="546.0" y1="26" x2="546.0" y2="302" stroke="#ddd"/>
+<text x="546.0" y="316" text-anchor="middle" fill="#222">1</text>
+<line x1="54" y1="250.8954683255401" x2="546" y2="250.8954683255401" stroke="#ddd"/>
+<text x="50" y="254.8954683255401" text-anchor="end" fill="#222">0.0001</text>
+<line x1="54" y1="153.15859885868002" x2="546" y2="153.15859885868002" stroke="#ddd"/>
+<text x="50" y="157.15859885868002" text-anchor="end" fill="#222">0.001</text>
+<line x1="54" y1="55.42172939181998" x2="546" y2="55.42172939181998" stroke="#ddd"/>
+<text x="50" y="59.42172939181998" text-anchor="end" fill="#222">0.01</text>
+<circle cx="93.6" cy="272.9" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="98.6" y="268.9" fill="#222" font-size="9">40</text>
+<circle cx="263.1" cy="202.0" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="268.1" y="198.0" fill="#222" font-size="9">1000</text>
+<circle cx="263.1" cy="130.3" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="268.1" y="126.3" fill="#222" font-size="9">1000</text>
+<circle cx="284.7" cy="158.8" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="289.7" y="154.8" fill="#222" font-size="9">1500</text>
+<circle cx="305.1" cy="141.8" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="310.1" y="137.8" fill="#222" font-size="9">2200</text>
+<circle cx="306.3" cy="148.0" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="311.3" y="144.0" fill="#222" font-size="9">4500</text>
+<circle cx="337.1" cy="110.7" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="342.1" y="106.7" fill="#222" font-size="9">4000</text>
+<circle cx="349.0" cy="170.3" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="354.0" y="166.3" fill="#222" font-size="9">5000</text>
+<circle cx="349.0" cy="170.8" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="354.0" y="166.8" fill="#222" font-size="9">5000</text>
+<circle cx="349.0" cy="123.5" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="354.0" y="119.5" fill="#222" font-size="9">5000</text>
+<circle cx="349.0" cy="153.3" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="354.0" y="149.3" fill="#222" font-size="9">5000</text>
+<circle cx="358.7" cy="130.0" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="363.7" y="126.0" fill="#222" font-size="9">6000</text>
+<circle cx="386.0" cy="106.4" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="391.0" y="102.4" fill="#222" font-size="9">5000</text>
+<circle cx="481.7" cy="64.5" r="3.5" fill="#2b6cb0" fill-opacity="0.8"/>
+<text x="486.7" y="60.5" fill="#222" font-size="9">60000</text>
+<polyline points="54.0,281.5 546.0,35.8" fill="none" stroke="#2b6cb0" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="54.0,158.2 546.0,158.2" fill="none" stroke="#c05621" stroke-width="1.5" stroke-dasharray=""/>
+<text x="62" y="42" fill="#c05621">orange line: ministry checkpoint (0.0008877); labels: training steps</text>
+<text x="62" y="56" fill="#2b6cb0">dashed: log-log fit, residual sd 0.25 log10 units</text>
+</svg>

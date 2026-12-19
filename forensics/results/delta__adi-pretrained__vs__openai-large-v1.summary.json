@@ -1,0 +1,95 @@
+{
+ "a": "adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0",
+ "base": "openai/whisper-large",
+ "dtype_a": "float16",
+ "dtype_base": "float32",
+ "base_rounded_to_fp16": true,
+ "n_tensors_a": 1260,
+ "n_tensors_base": 1259,
+ "n_compared": 1259,
+ "not_in_base": [
+  "proj_out.weight"
+ ],
+ "not_in_a": [],
+ "shape_mismatch": [],
+ "summary": {
+  "dec_pos_embed": {
+   "n_tensors": 1,
+   "n_params": 573440,
+   "n_identical": 0,
+   "frac_tensors_identical": 0.0,
+   "pooled_rel_delta": 1.5594007959478313,
+   "mean_rel_delta": 1.5594007959478315,
+   "median_rel_delta": 1.5594007959478315,
+   "min_rel_delta": 1.5594007959478315,
+   "max_rel_delta": 1.5594007959478315,
+   "argmax_rel_delta": "decoder.embed_positions.weight",
+   "frac_elements_changed": 0.9998849051339286
+  },
+  "decoder": {
+   "n_tensors": 770,
+   "n_params": 839559680,
+   "n_identical": 0,
+   "frac_tensors_identical": 0.0,
+   "pooled_rel_delta": 1.2665069433670717,
+   "mean_rel_delta": 1.424765981933928,
+   "median_rel_delta": 1.0528219341902616,
+   "min_rel_delta": 0.5269489016804687,
+   "max_rel_delta": 4.589532284242518,
+   "argmax_rel_delta": "decoder.layers.3.self_attn.q_proj.weight",
+   "frac_elements_changed": 0.9999064140383683
+  },
+  "enc_frontend": {
+   "n_tensors": 5,
+   "n_params": 7144960,
+   "n_identical": 1,
+   "frac_tensors_identical": 0.2,
+   "pooled_rel_delta": 0.05640742985191929,
+   "mean_rel_delta": 1.015445701894661,
+   "median_rel_delta": 1.0070943642997947,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 1.6018832409688153,
+   "argmax_rel_delta": "encoder.conv2.weight",
+   "frac_elements_changed": 0.7312068926907919
+  },
+  "encoder": {
+   "n_tensors": 482,
+   "n_params": 629639680,
+   "n_identical": 0,
+   "frac_tensors_identical": 0.0,
+   "pooled_rel_delta": 1.352705065060577,
+   "mean_rel_delta": 1.3875962160101833,
+   "median_rel_delta": 1.0315225816831592,
+   "min_rel_delta": 0.4228754935107225,
+   "max_rel_delta": 3.5855026181068927,
+   "argmax_rel_delta": "encoder.layers.2.fc1.weight",
+   "frac_elements_changed": 0.9999125769837124
+  },
+  "tok_embed": {
+   "n_tensors": 1,
+   "n_params": 66387200,
+   "n_identical": 0,
+   "frac_tensors_identical": 0.0,
+   "pooled_rel_delta": 2.0292577291464298,
+   "mean_rel_delta": 2.0292577291464298,
+   "median_rel_delta": 2.0292577291464298,
+   "min_rel_delta": 2.0292577291464298,
+   "max_rel_delta": 2.0292577291464298,
+   "argmax_rel_delta": "decoder.embed_tokens.weight",
+   "frac_elements_changed": 0.9999055239564253
+  },
+  "ALL": {
+   "n_tensors": 1259,
+   "n_params": 1543304960,
+   "n_identical": 1,
+   "frac_tensors_identical": 0.0007942811755361397,
+   "pooled_rel_delta": 0.826015539305744,
+   "mean_rel_delta": 1.409497275012391,
+   "median_rel_delta": 1.0445939654728613,
+   "min_rel_delta": 0.0,
+   "max_rel_delta": 4.589532284242518,
+   "argmax_rel_delta": "decoder.layers.3.self_attn.q_proj.weight",
+   "frac_elements_changed": 0.9986648977010999
+  }
+ }
+}

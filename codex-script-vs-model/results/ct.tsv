@@ -1,0 +1,8 @@
+field	equal
+alignment_heads	True
+lang_ids	True
+suppress_ids	True
+suppress_ids_begin	True
+tokenizer.json	True
+preprocessor_config.json	True
+vocabulary.json (id to token)	True

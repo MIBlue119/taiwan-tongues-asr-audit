@@ -1,0 +1,7 @@
+version	source	keys	same	changed	identical_after_replacement
+4.35.2	config.json	44	36	_name_or_path,apply_spec_augment,dropout,mask_feature_length,mask_feature_prob,mask_time_prob,torch_dtype,transformers_version	True
+4.35.2	model_generation_config.json	17	16	transformers_version	True
+4.37.2	config.json	44	36	_name_or_path,apply_spec_augment,dropout,mask_feature_length,mask_feature_prob,mask_time_prob,torch_dtype,transformers_version	True
+4.37.2	model_generation_config.json	17	16	transformers_version	True
+4.44.0	config.json	44	36	_name_or_path,apply_spec_augment,dropout,mask_feature_length,mask_feature_prob,mask_time_prob,torch_dtype,transformers_version	True
+4.44.0	model_generation_config.json	17	16	transformers_version	True

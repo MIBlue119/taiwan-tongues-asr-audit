@@ -1,0 +1,5 @@
+3.11.16 2.4.6 relative 0.029821384391817227 RMS 0.0009752184583998415 not_bf16_fraction 0.8738859402097691
+layers moved 64
+unchanged ['model.encoder.embed_positions.weight']
+model.decoder.embed_positions.weight start 0 rows 448 moved 448 median 0.034942746 last 0.035070695
+model.decoder.embed_tokens.weight start 50364 rows 1501 moved 1501 median 0.042583592 last 0.04067238

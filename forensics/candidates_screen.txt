@@ -1,0 +1,513 @@
+# One HF repo id per line. Generated from results/hf_search_hits.json by name filter + manual additions.
+openai/whisper-large-v2  # base
+openai/whisper-large  # control: large-v1
+thomas0104/whisper_large_v2_nan_tw
+thomas0104/whisper-large-v2-nan-tw-only-char
+thomas0104/large_v2_nan_tw_so_short_30s
+formospeech/whisper-large-v2-taiwanese-hakka-v1
+MediaTek-Research/Breeze-ASR-25
+MediaTek-Research/Breeze-ASR-26
+Speech-AI-Research-Center/Breeze-ASR-26
+NUTN-KWS/Whisper-Taiwanese-model-v0.5
+NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6
+yfliao/whisper-large-v3-turbo  # Liao personal account (turbo geometry; expected mismatch)
+rhap-llm-audio/Taiwan-Tongues-ASR-CE-pretrained  # re-upload of adi (expected identical)
+yaocl/Taiwan-Tongues-ASR-CE-pretrained-v1.0  # re-upload of adi
+vasista22/whisper-hindi-large-v2  # unrelated-language control
+bofenghuang/whisper-large-v2-french  # unrelated-language control
+jonatasgrosman/whisper-large-zh-cv11  # zh fine-tune of large-v2
+168express/Breeze-ASR-25  # keyword search
+Allen1984/whisper-large-v2-zh-common-voice-finetuned  # keyword search
+Allen1984/whisper-large-v2-zh-common-voice-finetuned-20240917  # keyword search
+BELLE-2/Belle-whisper-large-v2-zh  # keyword search
+BELLE-2/Belle-whisper-large-v3-zh  # keyword search
+BELLE-2/Belle-whisper-large-v3-zh-punct  # keyword search
+CosTrakai/hokkien-asr  # keyword search
+DaddyJohn/breeze-asr-25-q5k  # keyword search
+Echo23333456/cantonese-whisper-submission-relay  # keyword search
+Evan-Lin/whisper-large-v1-tw  # keyword search
+FunPang/whisper-large-v3-Cantonese  # keyword search
+FunPang/whisper-large-v3-Cantonese-fine-tune-bible-100  # keyword search
+FunPang/whisper-large-v3-Cantonese-fine-tune-bible-1000  # keyword search
+FunPang/whisper-large-v3-Cantonese-fine-tune-bible-200  # keyword search
+GRssss/whisper-large-v2-translate-zh-v0.2-st  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-mix-tag-epoch1-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-mix-tag-epoch2-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-mix-tag-epoch3-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-mix-tag-epoch4-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-mix-tag-epoch5-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch5-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-epoch1-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-epoch2-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-epoch3-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-epoch4-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-epoch5-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-v1-epoch1-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-v1-epoch2-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-v1-epoch3-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-v1-epoch4-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v2-special-tag-v1-epoch5-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v3-special-tag-v1-epoch1-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v3-special-tag-v1-epoch2-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v3-special-tag-v1-epoch3-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v3-special-tag-v1-epoch4-total5epoch  # keyword search
+Gordon119/TAT-openai-whisper-large-v3-special-tag-v1-epoch5-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch1-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch2-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch3-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch4-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch5-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch1-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch2-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch3-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch4-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch5-total5epoch  # keyword search
+Gordon119/TAT_TD-openai-whisper-large-v2-reproduce-mix-epoch1-total5epoch  # keyword search
+HK0712/Whisper_Cantonese  # keyword search
+ILRDF/whisper-large-v2-formosan-all  # keyword search
+ILRDF/whisper-large-v2-formosan-lang-tokens  # keyword search
+JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1  # keyword search
+JacobLinCool/whisper-large-v3-common_voice_19_0-zh-TW-full-1  # keyword search
+KK0123823/whisper-taigi-v1  # keyword search
+Kennethdot/en-tw_whisper_asr  # keyword search
+MaximovDA/cstom_whisper_for_dissertation3  # keyword search
+Maxkuo/Breeze-ASR-25-draft  # keyword search
+Mcher1013/whisper-large-Cantonese  # keyword search
+Mcher1013/whisper-large-CantoneseV1  # keyword search
+Mcher1013/whisper-large-CantoneseV2  # keyword search
+Mcher1013/whisper-large-CantoneseV3  # keyword search
+MrEagle96/whisper_cantonese_ser  # keyword search
+Ryanjelly/gua-hang-taigi-asr  # keyword search
+Scrya/whisper-large-v2-cantonese  # keyword search
+VocaLink/vocalink-whisper-atypical-zh-tw-v1  # keyword search
+Vonernue/WhisperLiveKit-Breeze-ASR-25  # keyword search
+WANGTINGTING/whisper-large-v2-zh-TW  # keyword search
+WANGTINGTING/whisper-large-v2-zh-TW-vol2  # keyword search
+WayneLinn/Whisper-Cantonese  # keyword search
+Yvthyvq/Liujgoj-Cantonese-whisper  # keyword search
+ZhihCheng/whisper-large-v3_motor_zh_v2  # keyword search
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0  # keyword search
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0  # keyword search
+alexachang/whisper-hokkien-mandarin  # keyword search
+alexachang/whisper-mandarin-yt  # keyword search
+awong-dev/whisper-large-v3-cantonese  # keyword search
+awong-dev/whisper-large-v3-cantonese-tristage  # keyword search
+awong-dev/whisper-large-v3-cantonese-yue-conservative  # keyword search
+chi-gs12/Hakka_ASR  # keyword search
+chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt  # keyword search
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st  # keyword search
+dfsADDADA/whisper-large-v2-translate-zh-v0.2-st  # keyword search
+dmyaccnt101/whisper-large-v3-minnan  # keyword search
+edmundchan70/Cantonese_Whisper_finetune  # keyword search
+edtang0809/whisper-large-v2-zhTW-100steps  # keyword search
+elvismtw/whisper_large_v2_cantonese_pure_chi_pure_eng  # keyword search
+etchen/tw-hokkien-asr  # keyword search
+fadffaffdf/whisper-large-v2-translate-zh-v0.2-st  # keyword search
+formospeech/whisper-large-v3-formosan-iso-prompt  # keyword search
+hope589992026/whisper-large-v3-tw  # keyword search
+hoshiishi/Breeze-ASR-25  # keyword search
+hoshiishi/Breeze-ASR-26  # keyword search
+ippersky/whisper-large-v2-accented-zh  # keyword search
+kfcc841024/breeze-asr-25-local-hokkien_v2  # keyword search
+khleeloo/whisper-large-v3-cantonese  # keyword search
+killyttty/whisper-large-tw  # keyword search
+killyttty/whisper-large-tw1  # keyword search
+kiwakwok/whisper-cantonese-finetuned  # keyword search
+kk034kk034/whisper-TW-kids  # keyword search
+maoweiwei/whisper-hakka-large-1  # keyword search
+ouob/whisper-hakka-t1  # keyword search
+rodchang7/whisper-large-v2-nan-tw-CV16  # keyword search
+rodchang7/whisper-large-v2-zh-TW  # keyword search
+rodchang7/whisper-large-v2-zh-TW-CV16  # keyword search
+rodchang7/whisper-large-v2-zh-TW-CV16-4000  # keyword search
+shaobai880824/breeze-asr-25-a100-optimized  # keyword search
+shaobai880824/breeze-asr-25-chinese-full  # keyword search
+shaobai880824/breeze-asr-25-final-chinese  # keyword search
+shaobai880824/breeze-asr-25-final-corrected  # keyword search
+shaobai880824/breeze-asr-25-local-hokkien_v1  # keyword search
+shaobai880824/breeze-asr-25-zh-t4  # keyword search
+shooding/taiwan-breeze-asr-26  # keyword search
+shungyan2/whisper-large-v2-mandarin-100steps  # keyword search
+simonl0909/whisper-large-v2-cantonese  # keyword search
+speech-multitask/whisper_multitask_en_ru_zh_preview  # keyword search
+stickman0000/whisper-large-v2-nan-100steps  # keyword search
+stickman0000/whisper-large-v2-nan-6000steps  # keyword search
+stickman0000/whisper-large-v2-nan-6000steps-wandb  # keyword search
+swordofcivil/whisper-zh-10h-init_encoder  # keyword search
+tiantiaf/voxlect-mandarin-cantonese-dialect-whisper-large-v3  # keyword search
+tyty979812/nan-tw-whisper-large-v3  # keyword search
+tyty979812/nan-tw-whisper-optimized  # keyword search
+voidful/mimi-smol-asr-ctc-tw  # keyword search
+wanghp/Belle-whisper-large-v2-zh  # keyword search
+whisper-train/whisper-large-v3-cantonese-hk  # keyword search
+whisper-train/whisper-large-v3-cantonese-hk-v3  # keyword search
+yaocl/Taiwan-Tongues-ASR-CE-v1.0  # keyword search
+yicliu/whisper-large-zh-tw-mcat-dec14  # keyword search
+yyhenggg/EN_ZH_BM_BI_Whisper_CL  # keyword search
+zsww/whisper-large-v2-translate-zh-v0.2-st  # keyword search
+matildecs/whisper-large-stt4sg  # declares base_model finetune of whisper-large-v2
+AIHubSN/Kiriku-Wolof-ASR  # declares base_model finetune of whisper-large-v2
+vumichien/whisper-large-v2-jp  # declares base_model finetune of whisper-large-v2
+NbAiLab/whisper-large-sme  # declares base_model finetune of whisper-large-v2
+mikr/whisper-large2-czech-cv11  # declares base_model finetune of whisper-large-v2
+mikr/whisper-large2-czech-cv11-v2  # declares base_model finetune of whisper-large-v2
+kpriyanshu256/whisper-large-v2-cy-500-32-1e-05  # declares base_model finetune of whisper-large-v2
+mikr/whisper-large2-hu-cv11  # declares base_model finetune of whisper-large-v2
+vumichien/whisper-large-v2-mix-jp  # declares base_model finetune of whisper-large-v2
+mikr/whisper-audio-concat-test  # declares base_model finetune of whisper-large-v2
+EdoAbati/whisper-large-v2-it  # declares base_model finetune of whisper-large-v2
+byoussef/whisper-large-v2-Ko  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-greek  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-french  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-german  # declares base_model finetune of whisper-large-v2
+Apocalypse-19/whisper-large-odiya  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-italian  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-german-2  # declares base_model finetune of whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_partial  # declares base_model finetune of whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_partial_40epoch  # declares base_model finetune of whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_2000steps  # declares base_model finetune of whisper-large-v2
+Sandiago21/whisper-large-v2-spanish  # declares base_model finetune of whisper-large-v2
+thisiskeithkwan/whisper-medium-cantomed6  # declares base_model finetune of whisper-large-v2
+nikhilbh/whisper-large-v2-custom-hi  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu  # declares base_model finetune of whisper-large-v2
+Sagicc/whisper-large-v2-sr-combined  # declares base_model finetune of whisper-large-v2
+qmeeus/whisper-large-v2-lora-cgn  # declares base_model finetune of whisper-large-v2
+NbAiLab/salmon-whisper-large-smj-lr5e-5  # declares base_model finetune of whisper-large-v2
+NbAiLab/salmon-whisper-large-smj-lr5e-5-s30k  # declares base_model finetune of whisper-large-v2
+Jungwonchang/whisper_large-v2-Full-SPGIspeech-xs  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-gl  # declares base_model finetune of whisper-large-v2
+NbAiLab/salmon-whisper-large-smj-lr7e-5-test1  # declares base_model finetune of whisper-large-v2
+techSnipe/whisper-large-v2-hi-Atmin  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-es  # declares base_model finetune of whisper-large-v2
+lanmandragoran/urdu-whisper-large-v2  # declares base_model finetune of whisper-large-v2
+qmeeus/whisper-large-multilingual-spoken-ner-pipeline-step-1  # declares base_model finetune of whisper-large-v2
+beeezeee/whisper-large-v0  # declares base_model finetune of whisper-large-v2
+lanmandragoran/urdu-whisper-large-v2-zero-stage-2-bf16  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-ca  # declares base_model finetune of whisper-large-v2
+bearbearyu1223/whisper-large-peft-lora-zh_TW-v0.0  # declares base_model finetune of whisper-large-v2
+qmeeus/whisper-large-multilingual-spoken-ner-pipeline-ft  # declares base_model finetune of whisper-large-v2
+bearbearyu1223/whisper-large-peft-lora-zh_TW-v0.1  # declares base_model finetune of whisper-large-v2
+bearbearyu1223/whisper-large-peft-lora-zh_TW-v0.2  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-3-dutch  # declares base_model finetune of whisper-large-v2
+freshpearYoon/largev2_temp  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-4-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-5-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-6-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-7-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-8-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-children-9-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-0-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-1-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-2-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-3-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-4-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-5-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-6-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-7-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-8-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-children-9-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-9-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-8-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-7-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-6-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-5-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-4-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-3-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-2-dutch  # declares base_model finetune of whisper-large-v2
+freshpearYoon/largev2  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-1-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-non-native-adult-0-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-0-dutch  # declares base_model finetune of whisper-large-v2
+Prateekjain24/whisper-large-v2.vi2  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-1-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-2-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-3-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-4-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-5-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-6-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-7-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-8-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-native-elderly-9-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-0-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-1-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-2-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-4-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-3-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-5-dutch  # declares base_model finetune of whisper-large-v2
+nrshoudi/Whisper-large-Jibbali_lang  # declares base_model finetune of whisper-large-v2
+warmestman/whisper-large-v2-mn-cv-fleurs  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-7-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-6-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-8-dutch  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-9-dutch  # declares base_model finetune of whisper-large-v2
+Coletomyo/whisper-large-v2  # declares base_model finetune of whisper-large-v2
+unanam/whisper-large-ver1  # declares base_model finetune of whisper-large-v2
+rishabhjain16/whisper_l2_to_cv_sq  # declares base_model finetune of whisper-large-v2
+rishabhjain16/whisper_l2_to_kaggle_sq  # declares base_model finetune of whisper-large-v2
+valerdon/whisper-large-v2-050324  # declares base_model finetune of whisper-large-v2
+LennyBijan/BA_Model_V3  # declares base_model finetune of whisper-large-v2
+rishabhjain16/whisper-large-v2_to_cv_colab  # declares base_model finetune of whisper-large-v2
+unanam/whisper-large-ver2  # declares base_model finetune of whisper-large-v2
+unanam/finetuning_dog  # declares base_model finetune of whisper-large-v2
+unanam/finetune_base  # declares base_model finetune of whisper-large-v2
+unanam/whisper-large-dog  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu-cv16_1  # declares base_model finetune of whisper-large-v2
+MasatoShima1618/Whisper-fine-tuned-large-v2-company-earnings-call-v0  # declares base_model finetune of whisper-large-v2
+MasatoShima1618/Whisper-fine-tuned-large-v2-company-earnings-call-v0-aws  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-tr-cv17  # declares base_model finetune of whisper-large-v2
+Cafet/whisper-large-final  # declares base_model finetune of whisper-large-v2
+daisyyedda/whisper-large-v2-atcosim_corpus  # declares base_model finetune of whisper-large-v2
+cantillation/Teamim-large-v2_Random-True_date-06-06-2024_21-59-43  # declares base_model finetune of whisper-large-v2
+LeoKuo49/whisper-large-omi  # declares base_model finetune of whisper-large-v2
+LeoKuo49/whisper-finetune-all  # declares base_model finetune of whisper-large-v2
+LeoKuo49/whisper-finetune-all_0823  # declares base_model finetune of whisper-large-v2
+cantillation/Teamim-large-v2_Random-True_Augmented_date-26-06-2024_10-34-39  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-tr-cv17  # declares base_model finetune of whisper-large-v2
+cantillation/Teamim-large-v2_Random-True_DropOut-0.3_WeightDecay-1e-05_Augmented_date-26-06-2024_22-25-46  # declares base_model finetune of whisper-large-v2
+LeoKuo49/whisper-finetune_whithout-823  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-tr-cv17-2  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-tr-cv13-2  # declares base_model finetune of whisper-large-v2
+guilhermebastos96/whisper-large-v2-finetuning  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-tr-cv17-3  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-tr-cv13-5  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-pt  # declares base_model finetune of whisper-large-v2
+chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt-ct2  # declares base_model finetune of whisper-large-v2
+davidilag/whisper-large-v2-fo-100h-30k-steps  # declares base_model finetune of whisper-large-v2
+cantillation/Teamim-large-v2_WeightDecay-0.05_Augmented_Combined-Data_date-25-07-2024  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Limburgian  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Zeelandic  # declares base_model finetune of whisper-large-v2
+JedP/whisper-fine-tuned  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Hollandic_WestFrisian_WestUtrecht  # declares base_model finetune of whisper-large-v2
+ivrit-ai/faster-whisper-v2-d4  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-EastFlemish  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-EastUtrecht_Veluwe  # declares base_model finetune of whisper-large-v2
+ivrit-ai/whisper-v2-d4  # declares base_model finetune of whisper-large-v2
+sarpba/whisper-large-v2-CV18-hu-cleaned  # declares base_model finetune of whisper-large-v2
+Sunbird/asr-whisper-large-v2-salt  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-North-Brabantic_and_river_area_Guelders  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-WestFlemish  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Outside-Netherlands-Belgium  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Lower-Saxon  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-CGN-Frisian  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-Brabantic  # declares base_model finetune of whisper-large-v2
+TakuyaJimbo/whisper_lv2_v1  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-medical-6  # declares base_model finetune of whisper-large-v2
+wanasash/whisper-large-v2-ec  # declares base_model finetune of whisper-large-v2
+guilhermebastos96/ft-whisper-large-v2-audioscorrigidos_2  # declares base_model finetune of whisper-large-v2
+JSWOOK/whisper-large-v2-zeroth  # declares base_model finetune of whisper-large-v2
+kelvinbksoh/whisper-large-v2-vietnamese-lyrics-transcription  # declares base_model finetune of whisper-large-v2
+golesheed/whisper-v2-7fold-1  # declares base_model finetune of whisper-large-v2
+vizsatiz/fauna-v0.7  # declares base_model finetune of whisper-large-v2
+MERaLiON/MERaLiON-AudioLLM-Whisper-SEA-LION  # declares base_model finetune of whisper-large-v2
+MostafaKhidr/whisper-Large-ArabicEnglish  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-2  # declares base_model finetune of whisper-large-v2
+24Karkat/whisper-v2-EPcs  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-3  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-4  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-5  # declares base_model finetune of whisper-large-v2
+arnar7153/polka-whisper-model  # declares base_model finetune of whisper-large-v2
+notebotIE/whisper-large-v2-swiss-german  # declares base_model finetune of whisper-large-v2
+lamyer/Telugu-transcription  # declares base_model finetune of whisper-large-v2
+Marialab/finetuned-whisper-large-v2-1000-step  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-medical-1  # declares base_model finetune of whisper-large-v2
+tgrhn/whisper-large-v2-english-medical-2  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu-train  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-gl-train  # declares base_model finetune of whisper-large-v2
+santyzenith/UDA-LIDI-Whisper-large-v2-ECU-911  # declares base_model finetune of whisper-large-v2
+matildecs/whisper-large-v2-2swissdatasets  # declares base_model finetune of whisper-large-v2
+matildecs/whisper-large-v2-3swissdatasets  # declares base_model finetune of whisper-large-v2
+didiudom94/whisper-large-v2-kor2-en  # declares base_model finetune of whisper-large-v2
+hhoangphuoc/speechlaugh-whisper  # declares base_model finetune of whisper-large-v2
+o0dimplz0o/Fine-Tuned-Whisper-Large-v2-Zeroth-STT-KO  # declares base_model finetune of whisper-large-v2
+xiuwenz2/whisper-large-v2-ft-SAP-0430-pd-merged  # declares base_model finetune of whisper-large-v2
+flima/openai-whisper-large-v2-fullFT-es_ecu911_V2martin_win30s_samples  # declares base_model finetune of whisper-large-v2
+sagarchapara/whisper-small-tel  # declares base_model finetune of whisper-large-v2
+realtime-speech/shona-finetune  # declares base_model finetune of whisper-large-v2
+bagasshw/whisper-large-v2-javanese-openslr-v1  # declares base_model finetune of whisper-large-v2
+ChitBrahmbhatt/TTS  # declares base_model finetune of whisper-large-v2
+aictsharif/whisper-large-v2-fa  # declares base_model finetune of whisper-large-v2
+bagasshw/whisper-large-v2-jv-filtered  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Swahili-Decodis_Base  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Swahili-Decodis_FT  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Swahili-Decodis_Comb_FT  # declares base_model finetune of whisper-large-v2
+bagasshw/whisper-large-v2-jv-full  # declares base_model finetune of whisper-large-v2
+HiTZ/whisper-large-v2-eu  # declares base_model finetune of whisper-large-v2
+HiTZ/whisper-large-v2-gl  # declares base_model finetune of whisper-large-v2
+HiTZ/whisper-large-v2-ca  # declares base_model finetune of whisper-large-v2
+HiTZ/whisper-large-v2-es  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu-cv17_0  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Yoruba-Decodis_Comb_FT  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Yoruba-Decodis_Base  # declares base_model finetune of whisper-large-v2
+RafatK/Whisper_Largev2-Yoruba-Decodis_FT  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu-cv21.0  # declares base_model finetune of whisper-large-v2
+bagasshw/whisper-large-v2  # declares base_model finetune of whisper-large-v2
+matheuscs/whisper-large-v2-identification-1  # declares base_model finetune of whisper-large-v2
+Den4ikAI/whisper-large-v2-no-digits-norm-punct  # declares base_model finetune of whisper-large-v2
+Den4ikAI/faster-whisper-large-v2-no-digits-norm-punct  # declares base_model finetune of whisper-large-v2
+jfiekdjdk/Breeze-ASR-25-ct2-int8  # declares base_model finetune of whisper-large-v2
+Pomni/whisper-large-v2-ggml-allquants  # declares base_model finetune of whisper-large-v2
+levicu/whisat  # declares base_model finetune of whisper-large-v2
+AImpower/StutteredSpeechASR  # declares base_model finetune of whisper-large-v2
+openchs/asr-whisper-helpline-sw-v1  # declares base_model finetune of whisper-large-v2
+jshrdt/whipa-large-cv  # declares base_model finetune of whisper-large-v2
+NgQuocThai/whisper-large-v2-Split-Sentences  # declares base_model finetune of whisper-large-v2
+NgQuocThai/whisper-large-v2-30s-final  # declares base_model finetune of whisper-large-v2
+NgQuocThai/whisper-large-v2-redistribute  # declares base_model finetune of whisper-large-v2
+levicu/faster-whisat  # declares base_model finetune of whisper-large-v2
+levicu/whisat-openai  # declares base_model finetune of whisper-large-v2
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2  # declares base_model finetune of whisper-large-v2
+Osama9711/whisper-norwegian-tuned2  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap1  # declares base_model finetune of whisper-large-v2
+RafatK/second2  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap2  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap3  # declares base_model finetune of whisper-large-v2
+zuazo/whisper-large-v2-eu-cv22.0  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap4  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap5  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-ap6  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-aphasia1  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-aph_1  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-aph_2  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-aph_3  # declares base_model finetune of whisper-large-v2
+npallewela/whisper-large-v2-aph_4  # declares base_model finetune of whisper-large-v2
+Ajegetina/afrispeech_ayarma_large-v2  # declares base_model finetune of whisper-large-v2
+PhilippeFuhrioso/whisper-large-v2-swiss-german-spc  # declares base_model finetune of whisper-large-v2
+boy1981chow/whisper-chickenrice-large-v2-openvino  # declares base_model finetune of whisper-large-v2
+jeff7522553/tvgh-l-v2-ct2  # declares base_model finetune of whisper-large-v2
+stcoats/whisper-large-v2-NSC  # declares base_model finetune of whisper-large-v2
+CAST-ML/whisper-large-v2-artsakh-hy  # declares base_model finetune of whisper-large-v2
+davidmeikle/whisper-large-v2-eole  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-13-03-26-encoder-only  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-15-03-26-partial-encoder-only  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-16-03-26-full-ft  # declares base_model finetune of whisper-large-v2
+pavanmantha/whisper-medium-sa  # declares base_model finetune of whisper-large-v2
+techiaith/whisper-large-ft-cy-en  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-24-03-26-encoder-only-25ksamples-simulated  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-24-03-26-full-ft-25ksamples-original  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-25-03-26-encoder-only-25ksamples-original-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-26-03-26-encoder-only-25ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-27-03-26-encoder-and-2decoder-25ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-31-03-26-encoder-only-50ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-01-04-26-encoder-only-50ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-01-04-26-encoder-only-50ksamples-simulated-data-lr1e-3  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-03-04-26-full-ft-50ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-07-04-26-full-ft-50ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-large-v2-tr-ft-12-04-26-encoder-only-100ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+alpcansoydas/whisper-medium-tr-ft-17-04-26-encoder-only-100ksamples-simulated-data  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_thi_dataset  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_thi_dataset_phase2  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_thi_dataset-with-timestamps  # declares base_model finetune of whisper-large-v2
+ACYcc/whisper-large-v2-translate-zh-v0.2-st-ct2  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_fixed_timestamps  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_fixed_timestamps_phase2  # declares base_model finetune of whisper-large-v2
+PThi35/whisper_large_v2_newdata  # declares base_model finetune of whisper-large-v2
+Bijay13/whisper-v2-ne-en-finetuned-v3.1  # declares base_model finetune of whisper-large-v2
+OpenVINO/whisper-large-v2-int4-ov  # declares base_model finetune of whisper-large-v2
+OpenVINO/whisper-large-v2-int8-ov  # declares base_model finetune of whisper-large-v2
+OpenVINO/whisper-large-v2-fp16-ov  # declares base_model finetune of whisper-large-v2
+truongkp/asr-laughter-whisper  # declares base_model finetune of whisper-large-v2
+zeromodels/whisper_large_v2  # declares base_model finetune of whisper-large-v2
+basecompute/whisper-large-v2  # declares base_model finetune of whisper-large-v2
+mansoorSaleh/whisper-yemeni  # declares base_model finetune of whisper-large-v2
+HTXDSAI/whisper-large-v2-fp16  # declares base_model finetune of whisper-large-v2
+mjwoon/whisper-large-v2-rora025-ct2  # declares base_model finetune of whisper-large-v2
+MALer-Lab/refwhisper  # declares base_model finetune of whisper-large-v2
+alex4lin/whisper-large-v2-ggml-q4_0  # declares base_model finetune of whisper-large-v2
+ayingYan/whisper-large-v2-translate-zh-v0.2-st-ct2  # declares base_model finetune of whisper-large-v2
+Ansu/whisper-large-v2-basque  # declares base_model finetune of whisper-large-v2
+ksiminyu/whisper-large-v2-finetuned-mcv-sw  # declares base_model finetune of whisper-large-v2
+phate334/Breeze-ASR-25-ct2  # declared Breeze-ASR-25 fine-tune created before adi release
+SoybeanMilk/faster-whisper-Breeze-ASR-25  # declared Breeze-ASR-25 fine-tune created before adi release
+eoleedi/Breeze-ASR-25-mlx  # declared Breeze-ASR-25 fine-tune created before adi release
+mikr/whisper-large-czech-cv11  # declares base_model finetune of whisper-large (v1) created before adi release
+Cristhian2430/whisper-medium-sein  # declares base_model finetune of whisper-large (v1) created before adi release
+Cristhian2430/whisper-small-sein  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-eu  # declares base_model finetune of whisper-large (v1) created before adi release
+Cristhian2430/whisper-large-coes  # declares base_model finetune of whisper-large (v1) created before adi release
+aaditya/Whisper_e8eae673-8dea-4ce6-b9ac-7541bbcff1c8  # declares base_model finetune of whisper-large (v1) created before adi release
+Rafaelrosendo1/my_models  # declares base_model finetune of whisper-large (v1) created before adi release
+Rafaelrosendo1/whisper_saida  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-gl  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-es  # declares base_model finetune of whisper-large (v1) created before adi release
+younghoonKIM/exp1  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-ca  # declares base_model finetune of whisper-large (v1) created before adi release
+younghoonKIM/exp2  # declares base_model finetune of whisper-large (v1) created before adi release
+vladimirsierra/whisper_finetuned  # declares base_model finetune of whisper-large (v1) created before adi release
+shtapm/output_large  # declares base_model finetune of whisper-large (v1) created before adi release
+Cafet/whisper-mongolian-version-0.1  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-eu-cv16_1  # declares base_model finetune of whisper-large (v1) created before adi release
+dmusingu/WHISPER-MEDIUM-LUGANDA-ASR-CV-14  # declares base_model finetune of whisper-large (v1) created before adi release
+pranjali06/whisper-large-english-TG  # declares base_model finetune of whisper-large (v1) created before adi release
+ymoslem/whisper-large-ga2en-v1.1.1  # declares base_model finetune of whisper-large (v1) created before adi release
+dmusingu/WHISPER-SMALL-LUGANDA-ASR-CV-14  # declares base_model finetune of whisper-large (v1) created before adi release
+ymoslem/whisper-large-ga2en-v2.1  # declares base_model finetune of whisper-large (v1) created before adi release
+dmusingu/WHISPER-SMALL-SWAHILI-ASR-CV-14  # declares base_model finetune of whisper-large (v1) created before adi release
+youngsangroh/whisper-large-finetuned-atco2-asr-atcosim  # declares base_model finetune of whisper-large (v1) created before adi release
+Alexlinander/whisper-large-ch  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-pt  # declares base_model finetune of whisper-large (v1) created before adi release
+notlober/whisper-large-en-tr-multi  # declares base_model finetune of whisper-large (v1) created before adi release
+durgesh10/whisper-large-marathi  # declares base_model finetune of whisper-large (v1) created before adi release
+davidilag/whisper-large-fo-100h-30k-steps  # declares base_model finetune of whisper-large (v1) created before adi release
+HemantDevkota123/whisper-small-sm  # declares base_model finetune of whisper-large (v1) created before adi release
+KalamTech/whisper-large-arabic-cv-11  # declares base_model finetune of whisper-large (v1) created before adi release
+sage-bergerson/whisper-large-edacc  # declares base_model finetune of whisper-large (v1) created before adi release
+youngsangroh/whisper-large-finetuned-atcosim_corpus  # declares base_model finetune of whisper-large (v1) created before adi release
+sage-bergerson/whisper-large-edacc-v2  # declares base_model finetune of whisper-large (v1) created before adi release
+sage-bergerson/whisper-large-ume-erj-v2  # declares base_model finetune of whisper-large (v1) created before adi release
+sage-bergerson/whisper-large-edacc-v3  # declares base_model finetune of whisper-large (v1) created before adi release
+UDA-LIDI/openai-whisper-large-es_ecu911DM  # declares base_model finetune of whisper-large (v1) created before adi release
+marziye-A/whisper-large-v3-full-youtube_80hour_7  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/cheonanAddresses_torch_large_model_model  # declares base_model finetune of whisper-large (v1) created before adi release
+shreyasdesaisuperU/whisper-large-attempt1  # declares base_model finetune of whisper-large (v1) created before adi release
+shreyasdesaisuperU/whisper-large-large-attempt1  # declares base_model finetune of whisper-large (v1) created before adi release
+shreyasdesaisuperU/whisper-large-attempt1-with-silence-text  # declares base_model finetune of whisper-large (v1) created before adi release
+shreyasdesaisuperU/whisper-large-attempt1-with-silence-text-eleven-labs  # declares base_model finetune of whisper-large (v1) created before adi release
+AdaCodruta/whisper-small-obs-dataset  # declares base_model finetune of whisper-large (v1) created before adi release
+AdaCodruta/whisper-large-ro_common_voice  # declares base_model finetune of whisper-large (v1) created before adi release
+AdaCodruta/whisper-large-ro_private_dataset  # declares base_model finetune of whisper-large (v1) created before adi release
+JulieHinge/whisper-small-ftspeech  # declares base_model finetune of whisper-large (v1) created before adi release
+Marialab/finetuned-whisper-large-1000-step  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/gwanju_large_model  # declares base_model finetune of whisper-large (v1) created before adi release
+santyzenith/UDA-LIDI-Whisper-large-ECU-911  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/chungnam_large_model  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/chungnam_large2_model  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/gwanju_large2_model  # declares base_model finetune of whisper-large (v1) created before adi release
+Marcusxx/gwanju_largeWER_model  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-eu-train  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-gl-train  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/30_sentencesV1  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/30_sentencesV2  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/v5_Robust_Model  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/v5_03_7Epochs_Robust_Model  # declares base_model finetune of whisper-large (v1) created before adi release
+Mohsen21/WHISPERLARGEUAE  # declares base_model finetune of whisper-large (v1) created before adi release
+cportoca/whisper-large-qve  # declares base_model finetune of whisper-large (v1) created before adi release
+cportoca/whisper-small-qve-es  # declares base_model finetune of whisper-large (v1) created before adi release
+UDA-LIDI/openai-whisper-large-fullFT-es_ecu911_V2martin_win30s  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-mlTi1PrU6KN45Kz4l2cASa  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-8nSWIs3nxWdyPntIhfBatc  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-G4Pb8izJegMgvSRPVmMScJ  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-WfehVgdn9RGF1eUf5mlz11  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-cAK6xp2lZ5GJQKcABbhNph  # declares base_model finetune of whisper-large (v1) created before adi release
+mdsingh2024/ap-lADsGqVsd3BS29Ht8d07yf  # declares base_model finetune of whisper-large (v1) created before adi release
+cportoca/whisper-large-qve-es-bi  # declares base_model finetune of whisper-large (v1) created before adi release
+lucasjca/whisper-tiny-fala-texto  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/v01_Model  # declares base_model finetune of whisper-large (v1) created before adi release
+deepinfinityai/v02_30_NLEM_Aug_Tablets_Model  # declares base_model finetune of whisper-large (v1) created before adi release
+yurim111/whisper-large-ko  # declares base_model finetune of whisper-large (v1) created before adi release
+itskavya/whisper-large-informal-arabic-base  # declares base_model finetune of whisper-large (v1) created before adi release
+yurim111/whisper_large_ko  # declares base_model finetune of whisper-large (v1) created before adi release
+Vardis/Whisper-Large-v2-Greek  # declares base_model finetune of whisper-large (v1) created before adi release
+VMadalina/whisper-large-news-augmented2  # declares base_model finetune of whisper-large (v1) created before adi release
+HouraMor/whisper-large-children-ft  # declares base_model finetune of whisper-large (v1) created before adi release
+HiTZ/whisper-large-eu  # declares base_model finetune of whisper-large (v1) created before adi release
+HiTZ/whisper-large-gl  # declares base_model finetune of whisper-large (v1) created before adi release
+HiTZ/whisper-large-ca  # declares base_model finetune of whisper-large (v1) created before adi release
+HiTZ/whisper-large-es  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-eu-cv17_0  # declares base_model finetune of whisper-large (v1) created before adi release
+VMadalina/whisper-large-test-music  # declares base_model finetune of whisper-large (v1) created before adi release
+zuazo/whisper-large-eu-cv21.0  # declares base_model finetune of whisper-large (v1) created before adi release
+aldisa546/whisper-large-ratu-ft  # declares base_model finetune of whisper-large (v1) created before adi release
+Noumida/whisper-lang-id_large  # declares base_model finetune of whisper-large (v1) created before adi release
+berksahin202/whisper-large-tr  # declares base_model finetune of whisper-large (v1) created before adi release
+Pomni/whisper-large-ggml-allquants  # declares base_model finetune of whisper-large (v1) created before adi release

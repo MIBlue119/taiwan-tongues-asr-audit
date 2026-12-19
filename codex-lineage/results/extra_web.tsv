@@ -1,0 +1,122 @@
+query	url
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6?library=transformers
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/blob/main/README.md?code=true
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://kws.oaselab.org/taigitong/hakka
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=rx-6600
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=jetson-orin-nx-16gb
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=quadro-rtx-6000
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/blob/main/README_EN.md?code=true
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://kws.oaselab.org/taigitong/hakka
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/936afb1b5636c6ef2c8dddd409f971bc21c7a2e8/README.md
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=v100-32gb
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/e7f1dc135d59574a05fd544a65641da684b7b5fc/README.md
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?library=transformers
+site:huggingface.co/NUTN-KWS "whisper" 客語 Whisper-Taiwanese-Hakka base_model	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/f005213de9103f94a05c90b008f8c69978931599/README.md
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/README.md
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese?library=transformers
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/tree/main
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/models?other=base_model%3Afinetune%3AMediaTek-Research%2FBreeze-ASR-25
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected/commit/3fcc90b54d3fded4af6582dc3cdf96c242180be1
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=mi250
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=jetson-agx-orin-32gb
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=apple-m4-16gb
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected/tree/main
+site:huggingface.co/shaobai880824 "breeze-asr-25" hokkien ASR 模型 base_model	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/317604eb1e37ee5f87e0470bec0aafde395cd9ae/README.md
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr?library=peft
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/README.md
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/shooding/taiwan-breeze-asr-26/commit/4fa41c69d0df5ff82a9b38851908ce4123ddc8df
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/MediaTek-Research/Breeze-ASR-26
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/MediaTek-Research/Breeze-ASR-26
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/models?language=hak
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/papers?q=whisper-large-v2
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/tc3oliver/TingMix-Large
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/models?p=47&search=whisper-large-v2&sort=trending
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/papers?q=Whisper-large-v2
+site:huggingface.co "whisper-large-v2" "taiwanese" "LoRA" Taiwan -Breeze Hakka TAT Taiwanese	https://huggingface.co/models?p=46&search=whisper-large-v2&sort=trending
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/collections/sanlihsu/voice
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/blog/chienhsinlin/helioslm
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/ciderstt/whisper-small-nan-tw
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka?hardware=a30
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka?hardware=apple-macbook-neo
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/chienhsinlin/helioslm-asr-tw-v5
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=quadro-rtx-6000
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=rx-6600
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/shooding/taiwan-breeze-asr-26
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/EricChang/Taiwanese-Whisper
+site:huggingface.co/Jobaula whisper "taiwanese" nan-tw	https://huggingface.co/xmzhu/whisper-tiny-zh-TW
+site:huggingface.co "Gordon119" "TAT" whisper-large-v2 Taiwan TAT-TD	https://huggingface.co/Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch
+site:huggingface.co "Gordon119" "TAT" whisper-large-v2 Taiwan TAT-TD	https://huggingface.co/models?p=22&search=whisper-large-v2&sort=trending
+site:huggingface.co "Gordon119" "TAT" whisper-large-v2 Taiwan TAT-TD	https://huggingface.co/models?p=15&search=OpenAI&sort=trending
+site:huggingface.co "Gordon119" "TAT" whisper-large-v2 Taiwan TAT-TD	https://huggingface.co/models?p=6&search=whisper-large-v3&sort=trending
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/commit/5462e40eaa1a2c793b4ead3fd00ef0ab1d04fc8e
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/maya-research/maya1/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/Weke/gr00t-piper/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/pevers/parkiet/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/BreezeBlue/Breeze-TTS-2/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/InflexionLab/sybyrla/blob/c1a8f2225c23573fb77c3f1ae677771a3826e43f/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/cslys1999/Eureka-Audio-Instruct/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/RUIH/VAPO-3B/blob/main/model-00001-of-00002.safetensors
+site:huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1 "model-00001-of-00002.safetensors" "SHA256"	https://huggingface.co/MediaTek-Research/Breeze-ASR-26/blob/26f44dc0e75a5044d81c27f8e9679a95619686b6/model-00001-of-00002.safetensors
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6?library=transformers
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=jetson-orin-nano-8gb
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=jetson-orin-nx-16gb
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=apple-m2-ultra-128gb
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?hardware=jetson-t5000
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/blob/main/README.md?code=true
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://kws.oaselab.org/taigitong/hakka
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/blob/main/README_EN.md?code=true
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://kws.oaselab.org/taigitong/hakka
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5?library=transformers
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/936afb1b5636c6ef2c8dddd409f971bc21c7a2e8/README.md
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/f005213de9103f94a05c90b008f8c69978931599/README.md
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blame/main/README_EN.md
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://kws.oaselab.org/taigitong/
+site:huggingface.co NUTN-KWS Whisper-Taiwanese-Hakka Openai whisper-small medium taiwanese-hakka-v1 ASR	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/e7f1dc135d59574a05fd544a65641da684b7b5fc/README.md
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/discussions/2
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/1e9418fc6253a7308be830d4fb0a3968d59bc5ef/model.bin
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained/blob/083f59d068bac4569e4204222d7e42a05615c16c/model.safetensors
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/d2b85705083c2ebccc9113e1ba407f3e2a1ecbb7/LICENSE
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/datasets/adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-en-sample/tree/main
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/blob/main/model.safetensors
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/discussions/2
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/blob/083f59d068bac4569e4204222d7e42a05615c16c/model.safetensors
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/datasets/adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-zhtw-sample/tree/main
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/datasets/adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-hakka-sample/tree/main
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/tree/317e9543e2bcb8fd4f033c269cefa66e410dd7e6
+site:huggingface.co/TaiwanMobile Whisper ASR Taiwan Mobile suanan 語音辨識 台灣大哥大 開源 "suanan"	https://huggingface.co/datasets/adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-hokkien-sample/commits/main
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/f67ed128d6c4d0031645a76172f04d8ee97279b6/README.md
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/simonl0909/whisper-large-v2-cantonese
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/4ae75562bebaee99813e2a9ca7b1cb8da165008f/README.md?code=true
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/blob/main/README.md
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/main/README.md?code=true
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://arxiv.org/pdf/2506.11130
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://github.com/openai/whisper
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/xix3r/voxix-Breeze-ASR-25-gguf
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/README.md
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blame/317604eb1e37ee5f87e0470bec0aafde395cd9ae/README.md
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://github.com/openai/whisper
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/5542f59dc4f8780f31509fff816ede5cfcc53565/README.md
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/jed351/whisper_medium_cantonese_cm_voice
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/jfiekdjdk/Breeze-ASR-25-ct2-int8
+site:huggingface.co/ "Whisper-large-v2" cantonese ASR "fine-tuned" Taiwanese "zh" faster-whisper Cantonese	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=apple-m4-16gb
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/168express/Breeze-ASR-25
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/GhaythMahadin/Breeze-ASR-25-gguf
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=a100-80gb
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/MediaTek-Research/Breeze-ASR-25
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/Moofon/Breeze-ASR-25-mlx-4bit
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/jfiekdjdk/Breeze-ASR-25-ct2-int8
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/Kenji8000/Breeze-ASR-25-mlx?library=mlx
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/schsu/breeze-asr-25-mlx
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/MomoSoft/Breeze-ASR-25-ggml
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/MarkChen1214/Breeze-ASR-25-MLX-5bit
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/PMTC/Breeze-ASR-25-mlx-fp16
+site:huggingface.co "Breeze-ASR-25" "finetuned" -MediaTek-Research "whisper" Taiwan Mandarin Hokkien 25 2025	https://huggingface.co/Vonernue/WhisperLiveKit-Breeze-ASR-25

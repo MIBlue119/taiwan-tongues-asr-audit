@@ -1,0 +1,6 @@
+repo	file	sha256	source
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	model.safetensors	4296fd2ed08fcaa4f72f5fd156b653d3b48bcacc2228169f5f9c7d414da300c0	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0/blob/main/model.safetensors
+MediaTek-Research/Breeze-ASR-25	model.safetensors	c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/main/model.safetensors
+openai/whisper-large-v2	model.safetensors	57a1ba2a82c093cabff2541409ae778c97145378b9ddfa722763cb1cb8f9020b	https://huggingface.co/openai/whisper-large-v2/blob/main/model.safetensors
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st	model.safetensors	0abdde18518f3902913e4e2124145fb7d4635ebba88fd5c035b71819ec328ad0	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.2-st/blob/main/model.safetensors
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0	model.bin	69dd94eda9f4bbfe56f1d11d5074e7798ad9ba30c8fa336b539dbc94dba6ef00	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/1e9418fc6253a7308be830d4fb0a3968d59bc5ef/model.bin

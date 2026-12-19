@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>權重來源｜Taiwan Tongues ASR CE 獨立查核</title>
+<style>html{color-scheme:light dark}body{margin:0;background:#fafaf7;color:#1d1d1b;font:16px/1.7 "Noto Sans TC","PingFang TC","Noto Sans CJK TC",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{background:#141412;color:#ecebe6}}
+main{max-width:880px;margin:auto;padding:0 clamp(16px,4vw,32px)}
+@media print{body{background:white}main{padding:0}}
+/* The host can supply --bg, --fg, --muted, --acc, --code and --line. */
+.ta-figure,.ta-badge,.ta-limit {
+  --ta-paper:var(--bg,#fafaf7);--ta-ink:var(--fg,#1d1d1b);--ta-muted:var(--muted,#555853);
+  --ta-red:var(--acc,#9a3412);--ta-blue:#145667;--ta-faint:#d9e8e8;--ta-rust:#f6e5d6;
+  --ta-line:var(--line,#d8d9d3);--ta-wash:var(--code,#f0f0e9);
+}
+@media(prefers-color-scheme:dark){
+  .ta-figure,.ta-badge,.ta-limit {
+    --ta-paper:var(--bg,#141412);--ta-ink:var(--fg,#ecebe6);--ta-muted:var(--muted,#b6b8b2);
+    --ta-red:var(--acc,#fb923c);--ta-blue:#8fd6e1;--ta-faint:#223e44;--ta-rust:#46291c;
+    --ta-line:var(--line,#42433d);--ta-wash:var(--code,#252520);
+  }
+}
+.ta-figure,.ta-figure *,.ta-limit,.ta-badge {box-sizing:border-box}
+.ta-figure {container:ta / inline-size; margin:2em 0; padding:1.1em 0 .9em;
+  border-top:2px solid var(--ta-ink);border-bottom:1px solid var(--ta-ink);
+  color:var(--ta-ink);background:var(--ta-paper);line-height:1.65;font-size:1rem;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-break:strict}
+.ta-figure figcaption{margin-bottom:1.25em}
+.ta-figure strong,.ta-figure b {font-weight:700}
+.ta-figure .ta-title{display:block;font-size:clamp(1.28rem,3cqi,1.65rem);line-height:1.4;
+  font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;text-wrap:balance}
+.ta-figure .ta-kicker{display:flex;align-items:center;gap:.75em;font-size:.85rem;color:var(--ta-red);
+  font-weight:700;letter-spacing:.07em;margin-bottom:.6em}
+.ta-kicker:before{content:"";width:1.6em;border-top:3px solid}
+.ta-figure p{margin:.45em 0;max-width:45em}
+.ta-figure .ta-note,.ta-figure small,.ta-figure .ta-source,.ta-figure .ta-scale{
+  color:var(--ta-muted);font-size:.89rem;line-height:1.6}
+.ta-figure .ta-source{margin-top:1.1em}
+.ta-figure .ta-sub{margin:1.45em 0 .55em;line-height:1.45;font-size:1.08em;font-weight:700}
+.ta-figure .ta-red{color:var(--ta-red)}
+.ta-figure .ta-blue{color:var(--ta-blue)}
+.ta-figure .ta-num{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;white-space:nowrap;letter-spacing:-.035em}
+.ta-figure a{color:var(--ta-red);text-underline-offset:.21em}
+.ta-figure details{font-size:.93rem;color:var(--ta-ink);border-top:1px solid var(--ta-line);margin:1.2em 0 0}
+.ta-figure summary{padding:.65em .3em;cursor:pointer;color:var(--ta-blue);font-weight:700;min-height:44px}
+.ta-figure :focus-visible{outline:3px solid var(--ta-red);outline-offset:2px}
+.ta-figure table{display:table;width:100%;table-layout:fixed;border-collapse:collapse;font-size:.91rem;margin:.6em 0 1em}
+.ta-figure caption{text-align:left;padding-bottom:.6em;font-weight:700}
+.ta-figure th,.ta-figure td{border:0;border-bottom:1px solid var(--ta-line);padding:.58em .45em;
+  text-align:left;vertical-align:top;background:none;line-height:1.5}
+.ta-figure thead th{background:var(--ta-wash)}
+.ta-figure tbody th{font-weight:500}
+.ta-figure .ta-table-num{text-align:right}
+.ta-figure .ta-block{margin-top:1em;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-figure .ta-between{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15em .8em}
+.ta-line,.ta-interval,.ta-file{display:grid;align-items:center;column-gap:1em;min-height:2.6em;
+  grid-template-columns:12em minmax(0,1fr) 4.3em}
+.ta-line>:last-child,.ta-file>:last-child,.ta-interval>:last-child{text-align:right}
+.ta-figure .ta-scale{display:flex;justify-content:space-between;margin:.15em 0 .6em}
+.ta-track,.ta-strip{display:block;position:relative;color:var(--ta-blue);height:1.85em}
+.ta-track:before{content:"";position:absolute;inset:50% 0 auto;border-top:1px solid var(--ta-line)}
+.ta-track i,.ta-strip i,.ta-stack i {display:block;position:absolute}
+.ta-track .ta-band{inset-block:0;border-inline:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-track .ta-child{border-color:var(--ta-red);border-inline-style:dashed;background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-dot{width:.72em;height:.72em;left:var(--x);top:50%;transform:translate(-50%,-50%);border-radius:50%;background:currentColor;border:2px solid currentColor}
+.ta-interval .ta-track{background:linear-gradient(to right,var(--ta-line) 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--ta-line)}
+.ta-track .ta-ci{top:50%;height:.65em;transform:translateY(-50%);border-inline:2px solid}
+.ta-ci:before{content:"";position:absolute;top:50%;left:-2px;right:-2px;border-top:2px solid;transform:translateY(-50%)}
+.ta-subject .ta-track,.ta-subject{color:var(--ta-red);font-weight:700}
+.ta-subject .ta-dot,.ta-control .ta-dot{border-radius:0;transform:translate(-50%,-50%) rotate(45deg)}
+.ta-control .ta-dot{color:var(--ta-red)}
+.ta-figure .ta-key{display:flex;gap:.4em 1.4em;flex-wrap:wrap;margin-bottom:1.2em;font-size:.91rem}
+.ta-key span{display:inline-flex;align-items:center;gap:.55em}
+.ta-key span:before{content:"";display:inline-block;width:1.4em;height:.85em;
+  border:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-key .ta-hatch:before{border:1px dashed var(--ta-red);background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-figure .ta-flow{display:flex;gap:1.4em;align-items:start;margin:.8em 0}
+.ta-flow div{flex:1;position:relative}
+.ta-flow div+div:before{content:"›";position:absolute;left:-.85em;top:0;font-size:1.15em;color:var(--ta-muted)}
+.ta-flow b{display:block;font-size:1.38rem;color:var(--ta-blue);line-height:1.25}
+.ta-flow small{display:block;margin-top:.25em}
+.ta-stack,.ta-strip{height:.68em;background:var(--ta-wash)}
+.ta-stack{display:flex;position:relative;height:1.65em;margin:.9em 0}
+.ta-stack i{position:static;border-right:2px solid var(--ta-paper)}
+.ta-stack .ta-hf,.ta-strip i,.ta-figure .ta-hf .ta-strip i{background:var(--ta-blue)}
+.ta-stack .ta-voice,.ta-voice .ta-strip i{background:var(--ta-red)}
+.ta-stack .ta-other{background:repeating-linear-gradient(120deg,var(--ta-muted) 0 1px,transparent 1px 5px)}
+.ta-strip i{height:100%;left:0;top:0}
+.ta-file{grid-template-columns:minmax(13em,1fr) minmax(4em,.9fr) 4em;font-size:.92rem;padding:.4em 0;border-bottom:1px solid var(--ta-line);line-height:1.45}
+.ta-file .ta-strip{height:.47em}
+.ta-other .ta-strip i{background:var(--ta-muted)}
+.ta-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
+.ta-groups b{display:block;margin:.15em 0;font-size:1.28rem}
+.ta-groups small{display:block}
+.ta-figure .ta-warning,.ta-limit{padding:.78em 1em;background:var(--ta-wash);border-left:4px solid var(--ta-red);color:var(--ta-ink);margin:.85em 0}
+.ta-limit strong,.ta-warning strong{color:var(--ta-red)}
+.ta-figure .ta-interval{grid-template-columns:11.3em minmax(0,1fr) 11.5em;margin-top:.32em}
+.ta-interval small{display:block;font-weight:400}
+.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{grid-column:2;text-align:left}
+.ta-figure .ta-missing{color:var(--ta-muted);font-size:.91rem;font-weight:400}
+.ta-figure .ta-cost{margin:1em 0}
+.ta-cost .ta-strip{height:.95em;margin-top:.4em}
+.ta-figure .ta-ref{margin-top:1.6em;border-top:2px dashed var(--ta-red);padding-top:.85em}
+.ta-ref .ta-strip i{border:2px solid var(--ta-red);background:repeating-linear-gradient(120deg,var(--ta-red) 0 2px,transparent 2px 6px)}
+.ta-figure .ta-big{font-size:clamp(1.55rem,4.5cqi,2.1rem);font-weight:700;line-height:1.3;color:var(--ta-blue)}
+.ta-figure .ta-events{padding:0;list-style:none;margin:0}
+.ta-events li{display:grid;grid-template-columns:9em 1fr;gap:1.55em;position:relative}
+.ta-events .ta-date{font-weight:600;font-size:.96rem;padding-top:.05em}
+.ta-when{padding:0 0 1.3em 1.5em;border-left:1px solid var(--ta-blue);position:relative}
+.ta-when:before{content:"";position:absolute;top:.48em;left:-.35em;width:.62em;height:.62em;background:var(--ta-blue);border-radius:50%}
+.ta-events .ta-reply .ta-when:before{background:var(--ta-paper);border:2px solid var(--ta-red);border-radius:0;transform:rotate(45deg);box-sizing:border-box}
+.ta-events .ta-reply .ta-date{color:var(--ta-red)}
+.ta-when small{display:block}
+.ta-when b{font-size:1.06em}
+.ta-figure .ta-grade{display:grid;grid-template-columns:9em 1fr;gap:1.1em;align-items:baseline;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-badge{display:inline-flex;gap:.45em;align-items:center;width:fit-content;padding:.13em .64em;
+  font:700 .9rem/1.65 "Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;white-space:nowrap;
+  border:1px solid currentColor;border-radius:3px;color:var(--ta-blue);vertical-align:baseline}
+.ta-badge:before{content:"";height:.6em;width:.6em;background:currentColor;border-radius:50%}
+.ta-badge[data-grade=strong]:before{border-radius:0;transform:rotate(45deg)}
+.ta-badge[data-grade=suggestive]{color:var(--ta-red)}
+.ta-badge[data-grade=suggestive]:before{clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}
+.ta-badge[data-grade=absent],.ta-badge[data-grade=unknown]{color:var(--ta-muted)}
+.ta-badge[data-grade=absent]:before{background:none;border:1.5px solid currentColor}
+.ta-badge[data-grade=unknown]{border-style:dashed}
+.ta-badge[data-grade=unknown]:before{border-radius:0;height:2px}
+@container ta (max-width:43rem){
+  .ta-interval,.ta-figure .ta-interval,.ta-line,.ta-file{grid-template-columns:minmax(0,1fr) auto;gap:.1em .6em;padding:.38em 0}
+  .ta-line .ta-track,.ta-file .ta-strip,.ta-interval .ta-track,.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{
+    grid-column:1/-1;grid-row:2}
+  .ta-figure .ta-line .ta-scale,.ta-figure .ta-interval .ta-scale{margin:0}
+  .ta-line,.ta-figure .ta-interval{min-height:0}
+  .ta-figure .ta-interval{grid-template-columns:1fr auto}
+  .ta-interval .ta-missing:empty{display:none}
+  .ta-file{gap:.45em}
+  .ta-groups{grid-template-columns:1fr;gap:.7em}
+  .ta-groups b{display:inline;margin-left:.4em;font-size:1.05em}
+  .ta-events li,.ta-figure .ta-grade{grid-template-columns:1fr;gap:.3em}
+  .ta-events .ta-date{padding-left:1.3em}
+  .ta-events .ta-when{margin-left:.4em;padding-left:.85em}
+  .ta-figure th,.ta-figure td{padding:.45em .26em}
+  .ta-figure .ta-flow{gap:1em}
+  .ta-flow div+div:before{left:-.66em}
+}
+@media(forced-colors:active){
+  .ta-figure .ta-dot,.ta-figure .ta-strip i,.ta-figure .ta-stack i,.ta-figure .ta-when:before{background:CanvasText}
+  .ta-figure .ta-band{border:1px solid CanvasText}
+  .ta-figure .ta-child{border-style:dashed}
+}
+@media print{
+  .ta-figure,.ta-badge,.ta-limit{--ta-ink:#111;--ta-paper:white;--ta-muted:#333;--ta-blue:#164554;--ta-red:#762908;
+    --ta-line:#bbb;--ta-wash:#f6f6f6;--ta-rust:#eee;--ta-faint:#ddd;print-color-adjust:exact}
+  .ta-figure{font-size:10pt;container-type:normal}
+  .ta-figure figcaption,.ta-figure .ta-sub{break-after:avoid}
+  .ta-figure tr,.ta-figure .ta-line,.ta-figure .ta-file,.ta-cost,.ta-interval,.ta-events li,.ta-grade,.ta-limit,.ta-panel{break-inside:avoid}
+  .ta-figure summary{display:none}
+  .ta-figure details:not([open])::details-content{display:block;content-visibility:visible}
+  .ta-figure details,.ta-figure details>*:not(summary){display:block}
+  .ta-figure details table{display:table}
+  .ta-figure .ta-repeat{display:none}
+}
+.ta-interval .ta-scale{position:relative;height:1.5em}
+.ta-interval .ta-scale span{position:absolute;transform:translateX(-50%)}
+.ta-interval .ta-scale span:first-child{left:0;transform:none}
+.ta-interval .ta-scale span:nth-child(2){left:25%}
+.ta-interval .ta-scale span:nth-child(3){left:50%}
+.ta-interval .ta-scale span:nth-child(4){left:75%}
+.ta-interval .ta-scale span:last-child{right:0;transform:none}
+.ta-figure .ta-line .ta-scale{font-size:.86rem}
+.ta-figure .ta-panel>.ta-between strong{font-size:1.12em}
+.ta-figure .ta-interval .ta-track{min-width:0}
+.ta-figure .ta-interval small{white-space:nowrap}
+@container ta (max-width:23rem){
+ .ta-figure .ta-interval{font-size:.92rem}
+ .ta-figure .ta-interval small{font-size:.83rem}
+}
+</style></head>
+<body><main><figure class="ta-figure ta-lineage" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">權重來源　／　逐層比對</span>
+<strong class="ta-title">7 組候選的中位數都落在獨立微調對照範圍</strong><p>先扣掉共同基底 Whisper large-v2，再看各模型改動的方向。這次比對沒找到數產署模型直接沿用某一組候選權重的證據。</p></figcaption>
+<div class="ta-key"><span>獨立微調　−0.010 至 0.073</span><span class="ta-hatch">已知接續微調　0.092 至 0.835</span></div><p class="ta-note">底紋是對照組各層的最小值到最大值。每一點是同一對模型 64 層的中位數，越靠右表示調整方向越相近。</p><div class="ta-line"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:8.42525%"></i></span>
+<b class="ta-num">0.030</b></div><div class="ta-line"><span>ouob・客語轉檔</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:7.87871%"></i></span>
+<b class="ta-num">0.025</b></div><div class="ta-line"><span>shaobai・台語版</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:7.62195%"></i></span>
+<b class="ta-num">0.022</b></div><div class="ta-line"><span>thomas0104・台語</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:6.88754%"></i></span>
+<b class="ta-num">0.015</b></div><div class="ta-line"><span>thomas0104・純漢字</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:6.61355%"></i></span>
+<b class="ta-num">0.013</b></div><div class="ta-line"><span>XA9・台灣華語</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:5.80090%"></i></span>
+<b class="ta-num">0.005</b></div><div class="ta-line"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:5.39882%"></i></span>
+<b class="ta-num">0.001</b></div><div class="ta-line ta-control"><span>已知接續微調對照</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:46.69845%"></i></span>
+<b class="ta-num">0.394</b></div><div class="ta-line"><div class="ta-scale" aria-hidden="true"><span>−0.05</span><span>差分餘弦</span><span>0.90</span></div></div><p class="ta-note">兩組獨立微調與一組接續微調只供比較。部分候選的個別層超出獨立微調範圍，這些區間不能用來判定所有模型的血緣。</p><details><summary>查看各層範圍、對照配對與解碼器複核</summary><table><caption>各候選與數產署模型的逐層比較，末三列為對照</caption><colgroup><col style="width:46%"><col style="width:24%"><col style="width:30%"></colgroup><thead><tr><th scope="col">模型庫或對照組</th><th scope="col">中位數</th><th scope="col">各層範圍</th></tr></thead><tbody><tr><th scope="row">MediaTek-Research/Breeze-ASR-26</th><td>0.03004</td><td>0.015 至 0.085</td></tr>
+<tr><th scope="row">ouob/whisper-large-v2-taiwanese-hakka-v1-ct2</th><td>0.02485</td><td>0.011 至 0.091</td></tr>
+<tr><th scope="row">shaobai880824/breeze-asr-25-local-hokkien_v1</th><td>0.02241</td><td>0.007 至 0.084</td></tr>
+<tr><th scope="row">thomas0104/whisper_large_v2_nan_tw</th><td>0.01543</td><td>0.005 至 0.049</td></tr>
+<tr><th scope="row">thomas0104/whisper-large-v2-nan-tw-only-char</th><td>0.01283</td><td>−0.006 至 0.041</td></tr>
+<tr><th scope="row">XA9/faster-whisper-large-v2-zh-TW</th><td>0.00511</td><td>−0.000 至 0.014</td></tr>
+<tr><th scope="row">MediaTek-Research/Breeze-ASR-25</th><td>0.00129</td><td>−0.001 至 0.019</td></tr>
+<tr><th scope="row">獨立微調<br>Breeze-ASR-25 與 thomas0104・純漢字</th><td>0.00041</td><td>−0.007 至 0.009</td></tr>
+<tr><th scope="row">獨立微調<br>Breeze-ASR-26 與 thomas0104・台語</th><td>0.02010</td><td>−0.010 至 0.073</td></tr>
+<tr><th scope="row">接續微調<br>Breeze-ASR-25 與 shaobai・台語版</th><td>0.39364</td><td>0.092 至 0.835</td></tr>
+</tbody></table><p class="ta-note">另有 Speech-AI-Research-Center/Breeze-ASR-26 與聯發科的 Breeze-ASR-26 權重相同，只列一次。ouob 是第三方轉檔，原版須申請存取。</p><table><caption>另一種算法，僅合併解碼器權重後比對</caption><thead><tr><th scope="col">候選</th><th scope="col">合併差分餘弦</th></tr></thead><tbody><tr><th scope="row">Breeze-ASR-26</th><td>0.026</td></tr>
+<tr><th scope="row">ouob・客語轉檔</th><td>0.021</td></tr>
+<tr><th scope="row">thomas0104・台語</th><td>0.012</td></tr>
+<tr><th scope="row">thomas0104・純漢字</th><td>0.015</td></tr>
+<tr><th scope="row">XA9・台灣華語</th><td>0.005</td></tr>
+<tr><th scope="row">Breeze-ASR-25</th><td>0.007</td></tr>
+</tbody></table><p class="ta-note">此表只列原始鑑識有完整配對的六組。數產署相對 openai/whisper-large-v2 的全模型位移為 2.982%，位移大小與調整方向是不同指標。</p></details><div class="ta-sub">擴大搜尋，另用少數權重初篩</div><p class="ta-note">從 Hugging Face 搜尋到的候選庫逐步篩選。數字為模型庫數量。</p><div class="ta-flow"><div><b>512</b><small>候選庫</small></div><div><b>374</b><small>可比較</small></div><div><b>260</b><small>v2 微調</small></div><div><b>251</b><small>有效值</small></div></div><div class="ta-between"><b>數產署對受測微調版</b><span>−0.014 至 0.036</span></div>
+<div class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:3.46147%;width:4.71641%"></i><i class="ta-dot" style="--x:5.355794636950143%"></i></div>
+<div class="ta-between"><b>Breeze-ASR-25 對 4 個已知衍生版</b><span>0.773 至 1.000</span></div>
+<div class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:78.38597%;width:21.61403%"></i></div><div class="ta-scale" aria-hidden="true"><span>−0.05</span><span>1.00</span></div><p class="ta-note">初篩以 28 個張量比對。這裡只看其中一個解碼器注意力矩陣。圓點為中位數 0.006，9 個無有效值。這項初篩未涵蓋所有模型，也不能與前圖的逐層中位數混用。</p><details class="ta-repeat"><summary>查看初篩資料表</summary><table><caption>Hugging Face 初篩與探針對照</caption><colgroup><col style="width:40%"><col style="width:17%"><col style="width:43%"></colgroup><thead><tr><th scope="col">比對範圍</th><th scope="col">數量</th><th scope="col">解碼器探針</th></tr></thead><tbody><tr><th scope="row">候選庫</th><td>512</td><td>—</td></tr>
+<tr><th scope="row">探針比較成功</th><td>374</td><td>—</td></tr>
+<tr><th scope="row">large-v2 微調版</th><td>260</td><td>—</td></tr>
+<tr><th scope="row">可計算的微調版</th><td>251</td><td>−0.014 至 0.036，中位數 0.006</td></tr>
+<tr><th scope="row">已知衍生版</th><td>4</td><td>0.773 至 1.000</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　權重鑑識第 5 至 7 節、獨立查核增補版第 3 節。</p>
+</figure></main></body></html>

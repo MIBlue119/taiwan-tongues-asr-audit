@@ -1,0 +1,13 @@
+# Direct dependencies. requirements.txt is the exact resolved set (uv pip freeze, Python 3.11).
+faster-whisper
+ctranslate2
+transformers<5
+torch
+huggingface_hub
+jiwer
+rapidfuzz
+opencc-python-reimplemented
+cn2an
+numpy
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9,<10

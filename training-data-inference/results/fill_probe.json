@@ -1,0 +1,162 @@
+{
+ "ministry": {
+  "<|endoftext|>": {
+   "mean_p_fill_after_fill_pos100_447": 0.01299773994833231,
+   "mean_p_fill_pos300_447": 5.2841189757124596e-11,
+   "argmax_top4": {
+    "<|zh|>": 3495,
+    "Ġ": 535,
+    "<|notimestamps|>": 99,
+    "ä¸Ĭ": 27
+   }
+  },
+  "last-bpe-50256": {
+   "mean_p_fill_after_fill_pos100_447": 4.907508355245227e-08,
+   "mean_p_fill_pos300_447": 1.58984414522223e-09,
+   "argmax_top4": {
+    "<|notimestamps|>": 1760,
+    "Ġ": 1183,
+    "èªª": 484,
+    "ä¸Ĭ": 276
+   }
+  },
+  "id-0": {
+   "mean_p_fill_after_fill_pos100_447": 0.014201789163053036,
+   "mean_p_fill_pos300_447": 2.8173153623356484e-06,
+   "argmax_top4": {
+    "<|notimestamps|>": 2087,
+    "Ġ": 1391,
+    "å¥½": 330,
+    "<|zh|>": 164
+   }
+  },
+  "space-220": {
+   "mean_p_fill_after_fill_pos100_447": 0.642626166343689,
+   "mean_p_fill_pos300_447": 0.20874729752540588,
+   "argmax_top4": {
+    "Ġ": 3085,
+    "<|notimestamps|>": 463,
+    "èªª": 181,
+    "ä¸Ĭ": 153
+   }
+  },
+  "<|startoftranscript|>": {
+   "mean_p_fill_after_fill_pos100_447": 1.5545615497103427e-06,
+   "mean_p_fill_pos300_447": 8.187060513038802e-13,
+   "argmax_top4": {
+    "<|zh|>": 2141,
+    "<|endoftext|>": 1888,
+    "èªª": 41,
+    "Ġ": 31
+   }
+  },
+  "<|zh|>": {
+   "mean_p_fill_after_fill_pos100_447": 5.1906801672885194e-05,
+   "mean_p_fill_pos300_447": 7.638265378773212e-05,
+   "argmax_top4": {
+    "å¥½": 1551,
+    "<|endoftext|>": 1240,
+    "Ġ": 1126,
+    "èªª": 148
+   }
+  },
+  "<|notimestamps|>": {
+   "mean_p_fill_after_fill_pos100_447": 0.0563601553440094,
+   "mean_p_fill_pos300_447": 0.13248464465141296,
+   "argmax_top4": {
+    "Ġ": 1940,
+    "å¥½": 740,
+    "<|notimestamps|>": 570,
+    "ä¾Ĩ": 428
+   }
+  },
+  "<|nocaptions|>": {
+   "mean_p_fill_after_fill_pos100_447": 5.216969839239027e-06,
+   "mean_p_fill_pos300_447": 5.878137926629279e-06,
+   "argmax_top4": {
+    "<|endoftext|>": 1716,
+    "Ġ": 1239,
+    "èªª": 575,
+    "<|notimestamps|>": 422
+   }
+  }
+ },
+ "large-v2": {
+  "<|endoftext|>": {
+   "mean_p_fill_after_fill_pos100_447": 0.07400897145271301,
+   "mean_p_fill_pos300_447": 0.0025111071299761534,
+   "argmax_top4": {
+    "Ġ": 1530,
+    "<|endoftext|>": 1112,
+    "èŃ°": 358,
+    "æľī": 269
+   }
+  },
+  "last-bpe-50256": {
+   "mean_p_fill_after_fill_pos100_447": 0.00019970673019997776,
+   "mean_p_fill_pos300_447": 3.676866526802769e-06,
+   "argmax_top4": {
+    "Ġ": 1196,
+    "ļ": 952,
+    "ĳ": 896,
+    "åĦ¿": 258
+   }
+  },
+  "id-0": {
+   "mean_p_fill_after_fill_pos100_447": 0.6438919305801392,
+   "mean_p_fill_pos300_447": 0.27969440817832947,
+   "argmax_top4": {
+    "!": 3467,
+    "Ġ": 629,
+    "å½ĵ": 65,
+    "ä¸į": 8
+   }
+  },
+  "space-220": {
+   "mean_p_fill_after_fill_pos100_447": 0.34044626355171204,
+   "mean_p_fill_pos300_447": 0.11372534185647964,
+   "argmax_top4": {
+    "<|endoftext|>": 2326,
+    "Ġ": 1850
+   }
+  },
+  "<|startoftranscript|>": {
+   "mean_p_fill_after_fill_pos100_447": 7.289213954209117e-06,
+   "mean_p_fill_pos300_447": 1.0649408977769781e-05,
+   "argmax_top4": {
+    "<|endoftext|>": 3288,
+    "Ġ": 604,
+    "è´": 100,
+    "çļĦ": 65
+   }
+  },
+  "<|zh|>": {
+   "mean_p_fill_after_fill_pos100_447": 1.307228649238823e-05,
+   "mean_p_fill_pos300_447": 5.943194082647096e-06,
+   "argmax_top4": {
+    "<|endoftext|>": 898,
+    "å¥½": 629,
+    "ä¸": 536,
+    "ä¸Ń": 297
+   }
+  },
+  "<|notimestamps|>": {
+   "mean_p_fill_after_fill_pos100_447": 3.183387889293954e-05,
+   "mean_p_fill_pos300_447": 5.275084913591854e-05,
+   "argmax_top4": {
+    "<|endoftext|>": 1995,
+    "Ġ": 1472,
+    "æĺ¯": 172,
+    "äºĭ": 145
+   }
+  },
+  "<|nocaptions|>": {
+   "mean_p_fill_after_fill_pos100_447": 2.510900458219112e-06,
+   "mean_p_fill_pos300_447": 3.533955123202759e-06,
+   "argmax_top4": {
+    "<|endoftext|>": 3027,
+    "<|startoftranscript|>": 1149
+   }
+  }
+ }
+}

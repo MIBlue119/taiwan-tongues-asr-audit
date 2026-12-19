@@ -1,0 +1,54 @@
+Written 2026-12-19 21:44 (+0800), before any loss or transcript was computed.
+Known at this point: dataset TSVs (current and October 2025 revisions), model config.json,
+upstream train script, the forensics result that the CT2 model and the HF checkpoint are
+tensor-identical (results/pair__adi-ct2__adi-pretrained__base-systran-v2.summary.json: 1260/1260).
+Not known: any loss, any AUC, any decoded output.
+
+Facts already established from the TSVs (no model involved)
+- The current train/test split is the October 2025 split restricted to surviving clips
+  (zh-CN clips and a few others were removed; no clip changed side).
+- zhtw and hokkien: test speakers also appear in train (random-by-clip split). en: no test
+  speaker appears in train (one clip per test speaker). hakka: one TTS voice.
+
+(a) Membership test. Score per clip: d = NLL_ministry - NLL_large-v2 (mean token NLL of the
+    reference transcript, prompt <|zh|><|transcribe|><|notimestamps|>). Members are expected
+    to have lower d. AUC = P(d_train < d_test).
+    Decision rule, per language:
+      "train split was seen"      if the 95% bootstrap CI of the AUC (resampling speakers) lies
+                                   above 0.5, AND the paired signed-rank test has p < 0.01, AND the
+                                   same statistic computed with a model that cannot have treated
+                                   train and test differently (large-v3 minus large-v2) has a CI
+                                   that includes 0.5.
+      "no evidence"               if the CI includes 0.5.
+      "evidence against >= 1 full pass over the train split"
+                                   only if the positive control (a model I fine-tune on known
+                                   members for exactly 1 epoch) gives an AUC whose CI lies entirely
+                                   above the ministry model's CI. The positive control is
+                                   whisper-small, not large-v2, so this can be at most "suggestive".
+    Things the AUC could be measuring instead, and the check for each:
+      - train and test differ in difficulty        -> AUC of NLL_large-v2 alone; speaker and length matching
+      - the model learned the sentences, not clips -> stratify by text exposure (sentence also in train)
+      - prompt mismatch                             -> en scored with both <|zh|> and <|en|>
+      - unreadable audio / skipped clips            -> error rows are written and counted
+    What AUC = 0.5 cannot exclude: training on a superset that also contains the test split
+    (for example all of Common Voice "validated"), training on a small random part of the
+    train split, or training with strong regularisation for less than one pass. The upstream
+    default (2000 steps x batch 4 = 8000 clips) would touch < 10% of the 118,695-clip zh train split.
+    Expected power: zhtw ~1267 pairs (SE of AUC ~0.011), hokkien 302 test (SE ~0.02),
+    en 267 (SE ~0.025, not speaker matched), hakka 50 test (SE ~0.04).
+
+(b) Training extent. I expect no defensible point estimate. The weights give one number
+    (relative delta norm vs large-v2, 0.0303 from the forensics agent) which tracks learning
+    rate x steps, not hours of audio. I will report it next to my own controlled fine-tunes
+    only as an order-of-magnitude indication, and will not convert it to hours.
+
+(c) Data type. Each observable and what it would indicate:
+      - output for Taiwanese audio contains "漢字（lomaji）" pairs          -> trained on Common Voice nan-tw style text
+      - the same with "?" in place of tone diacritics                      -> trained on the ministry's own October TSV (damaged text)
+      - Hakka TTS audio gives fluent Mandarin sentences with ，。？！       -> trained on that TTS-style paired data
+      - natural Hakka words give Mandarin-looking guesses, not Hakka Han    -> no sign of HAT / dictionary style training text
+      - Mandarin output without punctuation, Chinese numerals               -> matches Common Voice zh-TW style text; the API adds punctuation with a separate model
+      - P(<|notimestamps|>) ~ 1 and no timestamp tokens when asked          -> fine-tuned without timestamps (the HF recipe)
+      - ja/ko/fr much worse than large-v2, language-id collapsing to zh     -> heavy fine-tuning with one language token
+      - multi-sentence 20-30 s clips truncated after the first sentence     -> trained on short single-sentence clips
+    None of these alone identifies a corpus; conventions shared by several corpora only narrow the candidates.

@@ -1,0 +1,17 @@
+field	key_byte	value_byte	opcode	value
+do_train	135	150	NEWFALSE	False
+do_eval	151	165	NEWTRUE	True
+per_device_train_batch_size	297	331	BININT1	6
+gradient_accumulation_steps	431	465	BININT1	4
+learning_rate	548	568	BINFLOAT	1e-05
+weight_decay	577	596	BINFLOAT	0.0
+adam_beta1	605	622	BINFLOAT	0.9
+adam_beta2	631	648	BINFLOAT	0.999
+adam_epsilon	657	676	BINFLOAT	1e-08
+num_train_epochs	714	737	BININT1	3
+max_steps	739	755	BININT	-1
+lr_scheduler_type	760	828	BINUNICODE	linear
+warmup_steps	904	923	BININT2	500
+bf16	1530	1541	NEWTRUE	True
+fp16	1542	1553	NEWFALSE	False
+optim	2583	2640	BINUNICODE	adamw_torch_fused

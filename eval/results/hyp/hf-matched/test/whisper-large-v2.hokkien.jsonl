@@ -1,0 +1,50 @@
+{"id": "common_voice_nan-tw_30898795", "ref": "無一下著（bô tsi̍t-ē tio̍h）", "hyp": "冇一袋中", "duration": 2.448, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30899300", "ref": "粉粒奶茶（hún-lia̍p-ni-tê | hún-lia̍p-ling-tê）", "hyp": "欢迎订阅点赞,收藏,转发,打赏支持明镜与点点栏目", "duration": 2.34, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30900266", "ref": "害扭扭（hāi-liú-liú）", "hyp": "還溜溜", "duration": 1.836, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30903187", "ref": "無意無意（bô-ì bô-ì）", "hyp": "ㄅㄨㄞ ㄅㄨㄞ", "duration": 1.836, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30905116", "ref": "踮空龜（tiàm-khang-ku）", "hyp": "點坎孤", "duration": 2.88, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30909977", "ref": "徛琴（Khiā-khîm）", "hyp": "夾琴", "duration": 2.376, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30911229", "ref": "頭殼貯屎（thâu-khak té sái）", "hyp": "讨客大赛", "duration": 2.736, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30911328", "ref": "第四指（tē-sì-tsáinn）", "hyp": "的 细 在。", "duration": 2.196, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30911329", "ref": "密婆（bi̍t-pô）", "hyp": "6 分", "duration": 1.908, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30917216", "ref": "遠東百貨（Uán-tong Pah-huè）", "hyp": "關東大會", "duration": 2.988, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30990162", "ref": "生甲袂䆀（senn kah bē bái）", "hyp": "謝謝觀看,再見!", "duration": 3.312, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_30990275", "ref": "長鬚狐（Tn̂g-tshiu-hôo）", "hyp": "燈修好", "duration": 4.356, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31007559", "ref": "喝一下是（huah-tsi̍t-ē-sī）", "hyp": "畫一下C", "duration": 2.808, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31007665", "ref": "下早仔 （e-tsái-á）", "hyp": "欸 宅啊", "duration": 2.196, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31086071", "ref": "烏白試（oo-pe̍h tshì）", "hyp": "奥北契", "duration": 2.7, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31086126", "ref": "拍獵者（phah-la̍h-tsiá）", "hyp": "趴到架", "duration": 3.168, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31086251", "ref": "扛棺柴兼貿哭（kng kuann-tshâ kiam bāu khàu）", "hyp": "羹瓜茶羹煲烤", "duration": 3.24, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31087511", "ref": "擢（tioh）", "hyp": "第二", "duration": 1.98, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31103831", "ref": "秋田犬（tshiu-tiân-khián）", "hyp": "去 謝謝", "duration": 2.34, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31115320", "ref": "塑膠車（sok-ka-tshia）", "hyp": "塑膠車", "duration": 3.168, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31116100", "ref": "蕹菜癀（ìng-tshài hông）", "hyp": "映彩虹", "duration": 2.7, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31116287", "ref": "殺價（sat-kè）", "hyp": "Sat ke!", "duration": 2.088, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31116288", "ref": "防曝膏（hông-pha̍k-ko）", "hyp": "红白鸽", "duration": 2.34, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31128824", "ref": "小聽候一下 （sió-thìng-hāu tsi̍t-ē）", "hyp": "稍微添好一點", "duration": 3.6, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31194124", "ref": "拍叉仔（phah tshe-á）", "hyp": "8. 扒茄", "duration": 2.628, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31215854", "ref": "雲湧（hûn-íng）", "hyp": "很硬", "duration": 2.52, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31218016", "ref": "大墩 （Tāi-tun | Tuā-tun）", "hyp": "大一蹲", "duration": 2.196, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31218034", "ref": "有應公（iú-ìng-kong | Ū-ìng-kong）", "hyp": "幽影宮", "duration": 2.16, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31218180", "ref": "這帖藥仔會用得去傷解鬱（Tsit thiap io̍h-á ē-īng-tit khì-siong-kái-ut）", "hyp": "這台電腦的硬碟非常乾旱", "duration": 4.896, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31297650", "ref": "拚白虎湯（piànn pe̍h-hóo-thng）", "hyp": "煸肥蚝湯", "duration": 3.168, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31433514", "ref": "共工（Kiōng-kong）", "hyp": "強弓", "duration": 5.04, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31433581", "ref": "湖底（Hôo-té）", "hyp": "猴 雀", "duration": 3.996, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31433779", "ref": "拍拄起（phah-tú-khí）", "hyp": "帕都基", "duration": 2.772, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31438290", "ref": "虎仔帽（hóo-á-bō）", "hyp": "好啊不", "duration": 2.988, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31445901", "ref": "破柴（phuà-tshâ）", "hyp": "破茶", "duration": 2.7, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31446760", "ref": "小金面 （Sió-kim-bīn）", "hyp": "謝金寧", "duration": 2.916, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31451042", "ref": "田尾鄉（Chhân-boé-hiong）", "hyp": "参谋会议结束", "duration": 2.448, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31495408", "ref": "台票（Tâi-phiò）", "hyp": "代表", "duration": 1.98, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31495491", "ref": "臺北地院（Tâi-pak Tuē-īnn | Tâi-pak Tōe-īⁿ）", "hyp": "大伯爵宜", "duration": 2.736, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31502600", "ref": "外竹圍（Guā-tik-uî）", "hyp": "果斷屋宜", "duration": 2.088, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31502608", "ref": "花仔菜（hue-á-tshài）", "hyp": "回家猜", "duration": 1.98, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31613795", "ref": "佳偶（ka-ngóo）", "hyp": "感恩", "duration": 2.052, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31734388", "ref": "後驛（Āu-ia̍h）", "hyp": "熬鴨", "duration": 1.836, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31758642", "ref": "堅固質（kian-kòo-tsit）", "hyp": "謹告此", "duration": 3.456, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31760445", "ref": "人聲喊喝 （lâng siann hiàm huah）", "hyp": "朗詩獻佛", "duration": 3.168, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31776936", "ref": "中麶麵粉（tiong-thi mī-hún）", "hyp": "姜鸡米粪", "duration": 2.916, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31777370", "ref": "羅東鎮（Lô-tong-tìn）", "hyp": "勒洞頂", "duration": 1.98, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_31885391", "ref": "記持俗麭（kì-tî sio̍k-pháng）", "hyp": "GiDi 熟憨", "duration": 3.672, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_32104382", "ref": "急性病（kip-sìng-pēnn | kip-sìng-pīnn）", "hyp": "吉祥碑", "duration": 2.628, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}
+{"id": "common_voice_nan-tw_32104387", "ref": "紅目石獅（âng-ba̍k-tsio̍h-sai）", "hyp": "銀白朝聖", "duration": 2.556, "model": "whisper-large-v2", "lang": "hokkien", "split": "test", "config": "hf-matched"}

@@ -1,0 +1,529 @@
+commit	file	line	source
+506bc68	train_asr.py	45	from transformers.utils import check_min_version, send_example_telemetry
+506bc68	train_asr.py	51	"check_min_version(""4.31.0.dev0"")"
+506bc68	train_asr.py	55	"""To fix: pip install -r examples/pytorch/speech-recognition/requirements.txt"","
+506bc68	train_asr.py	121	freeze_encoder: bool = field(
+506bc68	train_asr.py	125	forced_decoder_ids: List[List[int]] = field(
+506bc68	train_asr.py	135	suppress_tokens: List[int] = field(
+506bc68	train_asr.py	139	apply_spec_augment: bool = field(
+506bc68	train_asr.py	450	"raw_datasets[""train""] = load_maybe_streaming_dataset("
+506bc68	train_asr.py	455	use_auth_token=model_args.use_auth_token,
+506bc68	train_asr.py	461	"raw_datasets[""eval""] = load_maybe_streaming_dataset("
+506bc68	train_asr.py	466	use_auth_token=model_args.use_auth_token,
+506bc68	train_asr.py	504	use_auth_token=True if model_args.use_auth_token else None,
+506bc68	train_asr.py	507	config.update(
+506bc68	train_asr.py	509	"""forced_decoder_ids"": model_args.forced_decoder_ids,"
+506bc68	train_asr.py	510	"""suppress_tokens"": model_args.suppress_tokens,"
+506bc68	train_asr.py	516	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+506bc68	train_asr.py	526	use_auth_token=True if model_args.use_auth_token else None,
+506bc68	train_asr.py	537	use_auth_token=True if model_args.use_auth_token else None,
+506bc68	train_asr.py	544	use_auth_token=True if model_args.use_auth_token else None,
+506bc68	train_asr.py	555	if model_args.freeze_encoder:
+506bc68	train_asr.py	556	model.freeze_encoder()
+506bc68	train_asr.py	561	tokenizer.set_prefix_tokens(
+506bc68	train_asr.py	593	"and getattr(config, ""apply_spec_augment"", False)"
+506bc68	train_asr.py	598	"raw_datasets[""train""] = raw_datasets[""train""].select("
+506bc68	train_asr.py	603	"raw_datasets[""eval""] = raw_datasets[""eval""].select("
+506bc68	train_asr.py	623	batch[text_column_name].lower()
+506bc68	train_asr.py	662	"metric = evaluate.load(""cer"")"
+506bc68	train_asr.py	683	feature_extractor.save_pretrained(training_args.output_dir)
+506bc68	train_asr.py	684	tokenizer.save_pretrained(training_args.output_dir)
+506bc68	train_asr.py	685	config.save_pretrained(training_args.output_dir)
+506bc68	train_asr.py	716	train_result = trainer.train(resume_from_checkpoint=checkpoint)
+506bc68	train_asr.py	717	trainer.save_model()  # Saves the feature extractor too for easy upload
+506bc68	train_asr.py	728	"trainer.log_metrics(""train"", metrics)"
+506bc68	train_asr.py	729	"trainer.save_metrics(""train"", metrics)"
+506bc68	train_asr.py	730	trainer.save_state()
+506bc68	train_asr.py	736	metrics = trainer.evaluate(
+506bc68	train_asr.py	750	"trainer.log_metrics(""eval"", metrics)"
+506bc68	train_asr.py	751	"trainer.save_metrics(""eval"", metrics)"
+506bc68	train_asr.py	769	trainer.push_to_hub(**kwargs)
+506bc68	train_asr.py	771	trainer.create_model_card(**kwargs)
+506bc68	run.sh	7	"--model_name_or_path=""$path/model_multilang"" \"
+506bc68	run.sh	8	"--dataset_name=""csv"" \"
+506bc68	run.sh	9	"--corpus_data_dir=""sample_corpus"" \"
+506bc68	run.sh	10	"--dataset_config_name=""train_ds_01+train_ds_02"" \"
+506bc68	run.sh	11	"--language=""zh"" \"
+506bc68	run.sh	12	"--train_split_name=""train+validated"" \"
+506bc68	run.sh	13	"--eval_split_name=""test"" \"
+506bc68	run.sh	14	"--max_steps=""2000"" \"
+506bc68	run.sh	15	"--output_dir=""${OUTPUT_DIR}"" \"
+506bc68	run.sh	16	"--per_device_train_batch_size=""4"" \"
+506bc68	run.sh	17	"--gradient_accumulation_steps=""1"" \"
+506bc68	run.sh	18	"--per_device_eval_batch_size=""16"" \"
+506bc68	run.sh	19	"--logging_steps=""25"" \"
+506bc68	run.sh	20	"--learning_rate=""1e-5"" \"
+506bc68	run.sh	21	"--warmup_steps=""500"" \"
+506bc68	run.sh	22	"--evaluation_strategy=""steps"" \"
+506bc68	run.sh	23	"--eval_steps=""1000"" \"
+506bc68	run.sh	24	"--save_strategy=""steps"" \"
+506bc68	run.sh	25	"--save_steps=""1000"" \"
+506bc68	run.sh	26	"--generation_max_length=""225"" \"
+506bc68	run.sh	27	"--preprocessing_num_workers=""16"" \"
+506bc68	run.sh	28	"--length_column_name=""input_length"" \"
+506bc68	run.sh	29	"--max_duration_in_seconds=""30"" \"
+506bc68	run.sh	30	"--text_column_name=""sentence"" \"
+506bc68	run.sh	31	"--freeze_feature_encoder=""False"" \"
+506bc68	run.sh	32	--gradient_checkpointing \
+506bc68	run.sh	33	--group_by_length \
+506bc68	run.sh	34	--fp16 \
+506bc68	run.sh	35	--overwrite_output_dir \
+506bc68	run.sh	36	--streaming=False \
+506bc68	run.sh	37	--do_train \
+506bc68	run.sh	38	--do_eval \
+506bc68	run.sh	39	--predict_with_generate \
+506bc68	run.sh	40	--use_auth_token=False
+506bc68	requirements.txt	2	transformers>=4.31.0
+506bc68	setup_venv.bat	49	pip install transformers>=4.31.0
+0c28344	train_asr.py	45	from transformers.utils import check_min_version
+0c28344	train_asr.py	56	"check_min_version(""4.31.0.dev0"")"
+0c28344	train_asr.py	60	"""To fix: pip install -r examples/pytorch/speech-recognition/requirements.txt"","
+0c28344	train_asr.py	126	freeze_encoder: bool = field(
+0c28344	train_asr.py	130	forced_decoder_ids: List[List[int]] = field(
+0c28344	train_asr.py	140	suppress_tokens: List[int] = field(
+0c28344	train_asr.py	144	apply_spec_augment: bool = field(
+0c28344	train_asr.py	459	"raw_datasets[""train""] = load_maybe_streaming_dataset("
+0c28344	train_asr.py	470	"raw_datasets[""eval""] = load_maybe_streaming_dataset("
+0c28344	train_asr.py	513	use_auth_token=True if model_args.use_auth_token else None,
+0c28344	train_asr.py	516	config.update(
+0c28344	train_asr.py	518	"""forced_decoder_ids"": model_args.forced_decoder_ids,"
+0c28344	train_asr.py	519	"""suppress_tokens"": model_args.suppress_tokens,"
+0c28344	train_asr.py	525	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+0c28344	train_asr.py	535	use_auth_token=True if model_args.use_auth_token else None,
+0c28344	train_asr.py	546	use_auth_token=True if model_args.use_auth_token else None,
+0c28344	train_asr.py	553	use_auth_token=True if model_args.use_auth_token else None,
+0c28344	train_asr.py	562	model.config.use_cache = False
+0c28344	train_asr.py	569	if model_args.freeze_encoder:
+0c28344	train_asr.py	570	model.freeze_encoder()
+0c28344	train_asr.py	575	tokenizer.set_prefix_tokens(
+0c28344	train_asr.py	607	"and getattr(config, ""apply_spec_augment"", False)"
+0c28344	train_asr.py	612	"raw_datasets[""train""] = raw_datasets[""train""].select("
+0c28344	train_asr.py	617	"raw_datasets[""eval""] = raw_datasets[""eval""].select("
+0c28344	train_asr.py	637	batch[text_column_name].lower()
+0c28344	train_asr.py	676	"metric = evaluate.load(""cer"")"
+0c28344	train_asr.py	697	feature_extractor.save_pretrained(training_args.output_dir)
+0c28344	train_asr.py	698	tokenizer.save_pretrained(training_args.output_dir)
+0c28344	train_asr.py	699	config.save_pretrained(training_args.output_dir)
+0c28344	train_asr.py	730	train_result = trainer.train(resume_from_checkpoint=checkpoint)
+0c28344	train_asr.py	731	trainer.save_model()  # Saves the feature extractor too for easy upload
+0c28344	train_asr.py	742	"trainer.log_metrics(""train"", metrics)"
+0c28344	train_asr.py	743	"trainer.save_metrics(""train"", metrics)"
+0c28344	train_asr.py	744	trainer.save_state()
+0c28344	train_asr.py	750	metrics = trainer.evaluate(
+0c28344	train_asr.py	764	"trainer.log_metrics(""eval"", metrics)"
+0c28344	train_asr.py	765	"trainer.save_metrics(""eval"", metrics)"
+0c28344	train_asr.py	783	trainer.push_to_hub(**kwargs)
+0c28344	train_asr.py	785	trainer.create_model_card(**kwargs)
+0c28344	train.sh	38	"--model_name_or_path=""model_for_finetune"" \"
+0c28344	train.sh	39	"--dataset_name=""csv"" \"
+0c28344	train.sh	40	"--corpus_data_dir=""sample_corpus"" \"
+0c28344	train.sh	41	"--dataset_config_name=""train_ds_01+train_ds_02"" \"
+0c28344	train.sh	42	"--language=""zh"" \"
+0c28344	train.sh	43	"--train_split_name=""train+validated"" \"
+0c28344	train.sh	44	"--eval_split_name=""test"" \"
+0c28344	train.sh	45	"--max_steps=""2000"" \"
+0c28344	train.sh	46	"--output_dir=""${OUTPUT_DIR}"" \"
+0c28344	train.sh	47	"--per_device_train_batch_size=""4"" \"
+0c28344	train.sh	48	"--gradient_accumulation_steps=""1"" \"
+0c28344	train.sh	49	"--per_device_eval_batch_size=""16"" \"
+0c28344	train.sh	50	"--logging_steps=""25"" \"
+0c28344	train.sh	51	"--learning_rate=""1e-5"" \"
+0c28344	train.sh	52	"--warmup_steps=""500"" \"
+0c28344	train.sh	53	"--eval_strategy=""steps"" \"
+0c28344	train.sh	54	"--eval_steps=""1000"" \"
+0c28344	train.sh	55	"--save_strategy=""steps"" \"
+0c28344	train.sh	56	"--save_steps=""1000"" \"
+0c28344	train.sh	57	"--generation_max_length=""225"" \"
+0c28344	train.sh	58	"--preprocessing_num_workers=""16"" \"
+0c28344	train.sh	59	"--length_column_name=""input_length"" \"
+0c28344	train.sh	60	"--max_duration_in_seconds=""30"" \"
+0c28344	train.sh	61	"--text_column_name=""sentence"" \"
+0c28344	train.sh	62	"--freeze_feature_encoder=""False"" \"
+0c28344	train.sh	63	--gradient_checkpointing \
+0c28344	train.sh	64	--group_by_length \
+0c28344	train.sh	65	--fp16 \
+0c28344	train.sh	66	--overwrite_output_dir \
+0c28344	train.sh	67	--streaming=False \
+0c28344	train.sh	68	--do_train \
+0c28344	train.sh	69	--do_eval \
+0c28344	train.sh	70	--predict_with_generate \
+0c28344	train.sh	71	--use_auth_token=False
+0c28344	train.bat	42	--model_name_or_path=model_for_finetune ^
+0c28344	train.bat	43	--dataset_name=csv ^
+0c28344	train.bat	44	--corpus_data_dir=sample_corpus ^
+0c28344	train.bat	45	--dataset_config_name=train_ds_01+train_ds_02 ^
+0c28344	train.bat	46	--language=zh ^
+0c28344	train.bat	47	--train_split_name=train+validated ^
+0c28344	train.bat	48	--eval_split_name=test ^
+0c28344	train.bat	49	--max_steps=2000 ^
+0c28344	train.bat	50	--output_dir=%OUTPUT_DIR% ^
+0c28344	train.bat	51	--per_device_train_batch_size=4 ^
+0c28344	train.bat	52	--gradient_accumulation_steps=1 ^
+0c28344	train.bat	53	--per_device_eval_batch_size=16 ^
+0c28344	train.bat	54	--logging_steps=25 ^
+0c28344	train.bat	55	--learning_rate=1e-5 ^
+0c28344	train.bat	56	--warmup_steps=500 ^
+0c28344	train.bat	57	--eval_strategy=steps ^
+0c28344	train.bat	58	--eval_steps=1000 ^
+0c28344	train.bat	59	--save_strategy=steps ^
+0c28344	train.bat	60	--save_steps=1000 ^
+0c28344	train.bat	61	--generation_max_length=225 ^
+0c28344	train.bat	62	--preprocessing_num_workers=16 ^
+0c28344	train.bat	63	--length_column_name=input_length ^
+0c28344	train.bat	64	--max_duration_in_seconds=30 ^
+0c28344	train.bat	65	--text_column_name=sentence ^
+0c28344	train.bat	66	--freeze_feature_encoder=False ^
+0c28344	train.bat	67	--gradient_checkpointing ^
+0c28344	train.bat	68	--group_by_length ^
+0c28344	train.bat	69	--fp16 ^
+0c28344	train.bat	70	--overwrite_output_dir ^
+0c28344	train.bat	71	--streaming=False ^
+0c28344	train.bat	72	--do_train ^
+0c28344	train.bat	73	--do_eval ^
+0c28344	train.bat	74	--predict_with_generate ^
+0c28344	train.bat	75	--use_auth_token=False
+0c28344	requirements.txt	2	transformers>=4.31.0
+0c28344	setup_train_env.sh	73	pip install -r requirements.txt
+0c28344	setup_train_env.bat	62	pip install -r requirements.txt
+294334c	train_asr.py	45	from transformers.utils import check_min_version
+294334c	train_asr.py	56	"check_min_version(""4.31.0.dev0"")"
+294334c	train_asr.py	60	"""To fix: pip install -r examples/pytorch/speech-recognition/requirements.txt"","
+294334c	train_asr.py	126	freeze_encoder: bool = field(
+294334c	train_asr.py	130	forced_decoder_ids: List[List[int]] = field(
+294334c	train_asr.py	140	suppress_tokens: List[int] = field(
+294334c	train_asr.py	144	apply_spec_augment: bool = field(
+294334c	train_asr.py	462	"raw_datasets[""train""] = load_maybe_streaming_dataset("
+294334c	train_asr.py	473	"raw_datasets[""eval""] = load_maybe_streaming_dataset("
+294334c	train_asr.py	516	token=True if model_args.use_auth_token else None,
+294334c	train_asr.py	519	config.update(
+294334c	train_asr.py	521	"""forced_decoder_ids"": model_args.forced_decoder_ids,"
+294334c	train_asr.py	522	"""suppress_tokens"": model_args.suppress_tokens,"
+294334c	train_asr.py	528	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+294334c	train_asr.py	538	token=True if model_args.use_auth_token else None,
+294334c	train_asr.py	549	token=True if model_args.use_auth_token else None,
+294334c	train_asr.py	564	token=True if model_args.use_auth_token else None,
+294334c	train_asr.py	565	dtype=_load_dtype,
+294334c	train_asr.py	574	model.config.use_cache = False
+294334c	train_asr.py	586	if model_args.freeze_encoder:
+294334c	train_asr.py	587	"if hasattr(model, ""freeze_encoder""):"
+294334c	train_asr.py	588	model.freeze_encoder()
+294334c	train_asr.py	590	# 手動凍結 encoder：適用於 transformers 5.x 中沒有 freeze_encoder helper 的情況
+294334c	train_asr.py	597	tokenizer.set_prefix_tokens(
+294334c	train_asr.py	629	"and getattr(config, ""apply_spec_augment"", False)"
+294334c	train_asr.py	634	"raw_datasets[""train""] = raw_datasets[""train""].select("
+294334c	train_asr.py	639	"raw_datasets[""eval""] = raw_datasets[""eval""].select("
+294334c	train_asr.py	659	batch[text_column_name].lower()
+294334c	train_asr.py	698	"metric = evaluate.load(""cer"")"
+294334c	train_asr.py	719	feature_extractor.save_pretrained(training_args.output_dir)
+294334c	train_asr.py	720	tokenizer.save_pretrained(training_args.output_dir)
+294334c	train_asr.py	721	config.save_pretrained(training_args.output_dir)
+294334c	train_asr.py	733	# transformers 5.x 將 Trainer 的 tokenizer= 改名為 processing_class=
+294334c	train_asr.py	746	"if ""processing_class"" in _trainer_params:"
+294334c	train_asr.py	747	"_trainer_kwargs[""processing_class""] = feature_extractor"
+294334c	train_asr.py	759	train_result = trainer.train(resume_from_checkpoint=checkpoint)
+294334c	train_asr.py	760	trainer.save_model()  # Saves the feature extractor too for easy upload
+294334c	train_asr.py	771	"trainer.log_metrics(""train"", metrics)"
+294334c	train_asr.py	772	"trainer.save_metrics(""train"", metrics)"
+294334c	train_asr.py	773	trainer.save_state()
+294334c	train_asr.py	779	metrics = trainer.evaluate(
+294334c	train_asr.py	793	"trainer.log_metrics(""eval"", metrics)"
+294334c	train_asr.py	794	"trainer.save_metrics(""eval"", metrics)"
+294334c	train_asr.py	812	trainer.push_to_hub(**kwargs)
+294334c	train_asr.py	814	trainer.create_model_card(**kwargs)
+294334c	train.sh	38	"--model_name_or_path=""model_for_finetune"" \"
+294334c	train.sh	39	"--dataset_name=""csv"" \"
+294334c	train.sh	40	"--corpus_data_dir=""sample_corpus"" \"
+294334c	train.sh	41	"--dataset_config_name=""train_ds_01+train_ds_02"" \"
+294334c	train.sh	42	"--language=""zh"" \"
+294334c	train.sh	43	"--train_split_name=""train+validated"" \"
+294334c	train.sh	44	"--eval_split_name=""test"" \"
+294334c	train.sh	45	"--max_steps=""2000"" \"
+294334c	train.sh	46	"--output_dir=""${OUTPUT_DIR}"" \"
+294334c	train.sh	47	"--per_device_train_batch_size=""4"" \"
+294334c	train.sh	48	"--gradient_accumulation_steps=""1"" \"
+294334c	train.sh	49	"--per_device_eval_batch_size=""16"" \"
+294334c	train.sh	50	"--logging_steps=""25"" \"
+294334c	train.sh	51	"--learning_rate=""1e-5"" \"
+294334c	train.sh	52	"--warmup_steps=""500"" \"
+294334c	train.sh	53	"--eval_strategy=""steps"" \"
+294334c	train.sh	54	"--eval_steps=""1000"" \"
+294334c	train.sh	55	"--save_strategy=""steps"" \"
+294334c	train.sh	56	"--save_steps=""1000"" \"
+294334c	train.sh	57	"--generation_max_length=""225"" \"
+294334c	train.sh	58	"--preprocessing_num_workers=""16"" \"
+294334c	train.sh	59	"--length_column_name=""input_length"" \"
+294334c	train.sh	60	"--max_duration_in_seconds=""30"" \"
+294334c	train.sh	61	"--text_column_name=""sentence"" \"
+294334c	train.sh	62	"--freeze_feature_encoder=""False"" \"
+294334c	train.sh	63	--gradient_checkpointing \
+294334c	train.sh	64	--sortish_sampler=True \
+294334c	train.sh	65	--fp16 \
+294334c	train.sh	66	--streaming=False \
+294334c	train.sh	67	--do_train \
+294334c	train.sh	68	--do_eval \
+294334c	train.sh	69	--predict_with_generate
+294334c	train.bat	42	--model_name_or_path=model_for_finetune ^
+294334c	train.bat	43	--dataset_name=csv ^
+294334c	train.bat	44	--corpus_data_dir=sample_corpus ^
+294334c	train.bat	45	--dataset_config_name=train_ds_01+train_ds_02 ^
+294334c	train.bat	46	--language=zh ^
+294334c	train.bat	47	--train_split_name=train+validated ^
+294334c	train.bat	48	--eval_split_name=test ^
+294334c	train.bat	49	--max_steps=2000 ^
+294334c	train.bat	50	--output_dir=%OUTPUT_DIR% ^
+294334c	train.bat	51	--per_device_train_batch_size=4 ^
+294334c	train.bat	52	--gradient_accumulation_steps=1 ^
+294334c	train.bat	53	--per_device_eval_batch_size=16 ^
+294334c	train.bat	54	--logging_steps=25 ^
+294334c	train.bat	55	--learning_rate=1e-5 ^
+294334c	train.bat	56	--warmup_steps=500 ^
+294334c	train.bat	57	--eval_strategy=steps ^
+294334c	train.bat	58	--eval_steps=1000 ^
+294334c	train.bat	59	--save_strategy=steps ^
+294334c	train.bat	60	--save_steps=1000 ^
+294334c	train.bat	61	--generation_max_length=225 ^
+294334c	train.bat	62	--preprocessing_num_workers=16 ^
+294334c	train.bat	63	--length_column_name=input_length ^
+294334c	train.bat	64	--max_duration_in_seconds=30 ^
+294334c	train.bat	65	--text_column_name=sentence ^
+294334c	train.bat	66	--freeze_feature_encoder=False ^
+294334c	train.bat	67	--gradient_checkpointing ^
+294334c	train.bat	68	--sortish_sampler=True ^
+294334c	train.bat	69	--fp16 ^
+294334c	train.bat	70	--streaming=False ^
+294334c	train.bat	71	--do_train ^
+294334c	train.bat	72	--do_eval ^
+294334c	train.bat	73	--predict_with_generate
+294334c	requirements.txt	2	transformers>=5,<6
+294334c	setup_train_env.sh	87	pip install -r requirements.txt
+294334c	setup_train_env.bat	94	pip install -r requirements.txt
+0429c1e	train_asr.py	45	from transformers.utils import check_min_version
+0429c1e	train_asr.py	56	"check_min_version(""4.31.0.dev0"")"
+0429c1e	train_asr.py	60	"""To fix: pip install -r examples/pytorch/speech-recognition/requirements.txt"","
+0429c1e	train_asr.py	126	freeze_encoder: bool = field(
+0429c1e	train_asr.py	130	forced_decoder_ids: List[List[int]] = field(
+0429c1e	train_asr.py	140	suppress_tokens: List[int] = field(
+0429c1e	train_asr.py	144	apply_spec_augment: bool = field(
+0429c1e	train_asr.py	489	"# 修正：原本在迴圈內 `raw_datasets[""train""] = ...` 會覆寫，等同只用最後一個資料集。"
+0429c1e	train_asr.py	491	"raw_datasets[""train""] = concatenate_datasets(list(train_parts.values()))"
+0429c1e	train_asr.py	506	"raw_datasets[""eval""] = concatenate_datasets(list(eval_parts.values()))"
+0429c1e	train_asr.py	542	token=True if model_args.use_auth_token else None,
+0429c1e	train_asr.py	545	config.update(
+0429c1e	train_asr.py	547	"""forced_decoder_ids"": model_args.forced_decoder_ids,"
+0429c1e	train_asr.py	548	"""suppress_tokens"": model_args.suppress_tokens,"
+0429c1e	train_asr.py	554	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+0429c1e	train_asr.py	564	token=True if model_args.use_auth_token else None,
+0429c1e	train_asr.py	575	token=True if model_args.use_auth_token else None,
+0429c1e	train_asr.py	590	token=True if model_args.use_auth_token else None,
+0429c1e	train_asr.py	591	dtype=_load_dtype,
+0429c1e	train_asr.py	600	model.config.use_cache = False
+0429c1e	train_asr.py	612	if model_args.freeze_encoder:
+0429c1e	train_asr.py	613	"if hasattr(model, ""freeze_encoder""):"
+0429c1e	train_asr.py	614	model.freeze_encoder()
+0429c1e	train_asr.py	616	# 手動凍結 encoder：適用於 transformers 5.x 中沒有 freeze_encoder helper 的情況
+0429c1e	train_asr.py	623	tokenizer.set_prefix_tokens(
+0429c1e	train_asr.py	655	"and getattr(config, ""apply_spec_augment"", False)"
+0429c1e	train_asr.py	660	"raw_datasets[""train""] = raw_datasets[""train""].select("
+0429c1e	train_asr.py	665	"raw_datasets[""eval""] = raw_datasets[""eval""].select("
+0429c1e	train_asr.py	685	batch[text_column_name].lower()
+0429c1e	train_asr.py	692	"sample_lang = batch.get(""lang"") if isinstance(batch, dict) else None"
+0429c1e	train_asr.py	694	tokenizer.set_prefix_tokens(
+0429c1e	train_asr.py	734	"metric = evaluate.load(""cer"")"
+0429c1e	train_asr.py	755	feature_extractor.save_pretrained(training_args.output_dir)
+0429c1e	train_asr.py	756	tokenizer.save_pretrained(training_args.output_dir)
+0429c1e	train_asr.py	757	config.save_pretrained(training_args.output_dir)
+0429c1e	train_asr.py	769	# transformers 5.x 將 Trainer 的 tokenizer= 改名為 processing_class=
+0429c1e	train_asr.py	782	"if ""processing_class"" in _trainer_params:"
+0429c1e	train_asr.py	783	"_trainer_kwargs[""processing_class""] = feature_extractor"
+0429c1e	train_asr.py	795	train_result = trainer.train(resume_from_checkpoint=checkpoint)
+0429c1e	train_asr.py	796	trainer.save_model()  # Saves the feature extractor too for easy upload
+0429c1e	train_asr.py	807	"trainer.log_metrics(""train"", metrics)"
+0429c1e	train_asr.py	808	"trainer.save_metrics(""train"", metrics)"
+0429c1e	train_asr.py	809	trainer.save_state()
+0429c1e	train_asr.py	815	metrics = trainer.evaluate(
+0429c1e	train_asr.py	829	"trainer.log_metrics(""eval"", metrics)"
+0429c1e	train_asr.py	830	"trainer.save_metrics(""eval"", metrics)"
+0429c1e	train_asr.py	848	trainer.push_to_hub(**kwargs)
+0429c1e	train_asr.py	850	trainer.create_model_card(**kwargs)
+0429c1e	train.sh	41	"--model_name_or_path=""model_for_finetune"" \"
+0429c1e	train.sh	42	"--dataset_name=""csv"" \"
+0429c1e	train.sh	43	"--corpus_data_dir=""sample_corpus"" \"
+0429c1e	train.sh	44	"--dataset_config_name=""${DATASET_CONFIG_NAME:-train_ds_01:zh+train_ds_02:en}"" \"
+0429c1e	train.sh	45	"--language=""zh"" \"
+0429c1e	train.sh	46	"--train_split_name=""train+validated"" \"
+0429c1e	train.sh	47	"--eval_split_name=""test"" \"
+0429c1e	train.sh	48	"--max_steps=""2000"" \"
+0429c1e	train.sh	49	"--output_dir=""${OUTPUT_DIR}"" \"
+0429c1e	train.sh	50	"--per_device_train_batch_size=""4"" \"
+0429c1e	train.sh	51	"--gradient_accumulation_steps=""1"" \"
+0429c1e	train.sh	52	"--per_device_eval_batch_size=""16"" \"
+0429c1e	train.sh	53	"--logging_steps=""25"" \"
+0429c1e	train.sh	54	"--learning_rate=""1e-5"" \"
+0429c1e	train.sh	55	"--warmup_steps=""500"" \"
+0429c1e	train.sh	56	"--eval_strategy=""steps"" \"
+0429c1e	train.sh	57	"--eval_steps=""1000"" \"
+0429c1e	train.sh	58	"--save_strategy=""steps"" \"
+0429c1e	train.sh	59	"--save_steps=""1000"" \"
+0429c1e	train.sh	60	"--generation_max_length=""225"" \"
+0429c1e	train.sh	61	"--preprocessing_num_workers=""16"" \"
+0429c1e	train.sh	62	"--length_column_name=""input_length"" \"
+0429c1e	train.sh	63	"--max_duration_in_seconds=""30"" \"
+0429c1e	train.sh	64	"--text_column_name=""sentence"" \"
+0429c1e	train.sh	65	"--freeze_feature_encoder=""False"" \"
+0429c1e	train.sh	66	--gradient_checkpointing \
+0429c1e	train.sh	67	--sortish_sampler=True \
+0429c1e	train.sh	68	--fp16 \
+0429c1e	train.sh	69	--streaming=False \
+0429c1e	train.sh	70	--do_train \
+0429c1e	train.sh	71	--do_eval \
+0429c1e	train.sh	72	--predict_with_generate
+0429c1e	train.bat	47	--model_name_or_path=model_for_finetune ^
+0429c1e	train.bat	48	--dataset_name=csv ^
+0429c1e	train.bat	49	--corpus_data_dir=sample_corpus ^
+0429c1e	train.bat	50	--dataset_config_name=%DATASET_CONFIG_NAME% ^
+0429c1e	train.bat	51	--language=zh ^
+0429c1e	train.bat	52	--train_split_name=train+validated ^
+0429c1e	train.bat	53	--eval_split_name=test ^
+0429c1e	train.bat	54	--max_steps=2000 ^
+0429c1e	train.bat	55	--output_dir=%OUTPUT_DIR% ^
+0429c1e	train.bat	56	--per_device_train_batch_size=4 ^
+0429c1e	train.bat	57	--gradient_accumulation_steps=1 ^
+0429c1e	train.bat	58	--per_device_eval_batch_size=16 ^
+0429c1e	train.bat	59	--logging_steps=25 ^
+0429c1e	train.bat	60	--learning_rate=1e-5 ^
+0429c1e	train.bat	61	--warmup_steps=500 ^
+0429c1e	train.bat	62	--eval_strategy=steps ^
+0429c1e	train.bat	63	--eval_steps=1000 ^
+0429c1e	train.bat	64	--save_strategy=steps ^
+0429c1e	train.bat	65	--save_steps=1000 ^
+0429c1e	train.bat	66	--generation_max_length=225 ^
+0429c1e	train.bat	67	--preprocessing_num_workers=16 ^
+0429c1e	train.bat	68	--length_column_name=input_length ^
+0429c1e	train.bat	69	--max_duration_in_seconds=30 ^
+0429c1e	train.bat	70	--text_column_name=sentence ^
+0429c1e	train.bat	71	--freeze_feature_encoder=False ^
+0429c1e	train.bat	72	--gradient_checkpointing ^
+0429c1e	train.bat	73	--sortish_sampler=True ^
+0429c1e	train.bat	74	--fp16 ^
+0429c1e	train.bat	75	--streaming=False ^
+0429c1e	train.bat	76	--do_train ^
+0429c1e	train.bat	77	--do_eval ^
+0429c1e	train.bat	78	--predict_with_generate
+0429c1e	requirements.txt	2	transformers>=5,<6
+0429c1e	setup_train_env.sh	87	pip install -r requirements.txt
+0429c1e	setup_train_env.bat	94	pip install -r requirements.txt
+c4b2c27	train_asr.py	45	from transformers.utils import check_min_version
+c4b2c27	train_asr.py	56	"check_min_version(""4.31.0.dev0"")"
+c4b2c27	train_asr.py	60	"""To fix: pip install -r examples/pytorch/speech-recognition/requirements.txt"","
+c4b2c27	train_asr.py	126	freeze_encoder: bool = field(
+c4b2c27	train_asr.py	130	forced_decoder_ids: List[List[int]] = field(
+c4b2c27	train_asr.py	140	suppress_tokens: List[int] = field(
+c4b2c27	train_asr.py	144	apply_spec_augment: bool = field(
+c4b2c27	train_asr.py	489	"# 修正：原本在迴圈內 `raw_datasets[""train""] = ...` 會覆寫，等同只用最後一個資料集。"
+c4b2c27	train_asr.py	491	"raw_datasets[""train""] = concatenate_datasets(list(train_parts.values()))"
+c4b2c27	train_asr.py	506	"raw_datasets[""eval""] = concatenate_datasets(list(eval_parts.values()))"
+c4b2c27	train_asr.py	542	token=True if model_args.use_auth_token else None,
+c4b2c27	train_asr.py	545	config.update(
+c4b2c27	train_asr.py	547	"""forced_decoder_ids"": model_args.forced_decoder_ids,"
+c4b2c27	train_asr.py	548	"""suppress_tokens"": model_args.suppress_tokens,"
+c4b2c27	train_asr.py	554	"config.update({""apply_spec_augment"": model_args.apply_spec_augment})"
+c4b2c27	train_asr.py	564	token=True if model_args.use_auth_token else None,
+c4b2c27	train_asr.py	575	token=True if model_args.use_auth_token else None,
+c4b2c27	train_asr.py	590	token=True if model_args.use_auth_token else None,
+c4b2c27	train_asr.py	591	dtype=_load_dtype,
+c4b2c27	train_asr.py	600	model.config.use_cache = False
+c4b2c27	train_asr.py	612	if model_args.freeze_encoder:
+c4b2c27	train_asr.py	613	"if hasattr(model, ""freeze_encoder""):"
+c4b2c27	train_asr.py	614	model.freeze_encoder()
+c4b2c27	train_asr.py	616	# 手動凍結 encoder：適用於 transformers 5.x 中沒有 freeze_encoder helper 的情況
+c4b2c27	train_asr.py	623	tokenizer.set_prefix_tokens(
+c4b2c27	train_asr.py	655	"and getattr(config, ""apply_spec_augment"", False)"
+c4b2c27	train_asr.py	660	"raw_datasets[""train""] = raw_datasets[""train""].select("
+c4b2c27	train_asr.py	665	"raw_datasets[""eval""] = raw_datasets[""eval""].select("
+c4b2c27	train_asr.py	685	batch[text_column_name].lower()
+c4b2c27	train_asr.py	692	"sample_lang = batch.get(""lang"") if isinstance(batch, dict) else None"
+c4b2c27	train_asr.py	694	tokenizer.set_prefix_tokens(
+c4b2c27	train_asr.py	734	"metric = evaluate.load(""cer"")"
+c4b2c27	train_asr.py	755	feature_extractor.save_pretrained(training_args.output_dir)
+c4b2c27	train_asr.py	756	tokenizer.save_pretrained(training_args.output_dir)
+c4b2c27	train_asr.py	757	config.save_pretrained(training_args.output_dir)
+c4b2c27	train_asr.py	769	# transformers 5.x 將 Trainer 的 tokenizer= 改名為 processing_class=
+c4b2c27	train_asr.py	782	"if ""processing_class"" in _trainer_params:"
+c4b2c27	train_asr.py	783	"_trainer_kwargs[""processing_class""] = feature_extractor"
+c4b2c27	train_asr.py	795	train_result = trainer.train(resume_from_checkpoint=checkpoint)
+c4b2c27	train_asr.py	796	trainer.save_model()  # Saves the feature extractor too for easy upload
+c4b2c27	train_asr.py	807	"trainer.log_metrics(""train"", metrics)"
+c4b2c27	train_asr.py	808	"trainer.save_metrics(""train"", metrics)"
+c4b2c27	train_asr.py	809	trainer.save_state()
+c4b2c27	train_asr.py	815	metrics = trainer.evaluate(
+c4b2c27	train_asr.py	829	"trainer.log_metrics(""eval"", metrics)"
+c4b2c27	train_asr.py	830	"trainer.save_metrics(""eval"", metrics)"
+c4b2c27	train_asr.py	848	trainer.push_to_hub(**kwargs)
+c4b2c27	train_asr.py	850	trainer.create_model_card(**kwargs)
+c4b2c27	train.sh	41	"--model_name_or_path=""model_for_finetune"" \"
+c4b2c27	train.sh	42	"--dataset_name=""csv"" \"
+c4b2c27	train.sh	43	"--corpus_data_dir=""sample_corpus"" \"
+c4b2c27	train.sh	44	"--dataset_config_name=""${DATASET_CONFIG_NAME:-train_ds_01:zh+train_ds_02:en}"" \"
+c4b2c27	train.sh	45	"--language=""zh"" \"
+c4b2c27	train.sh	46	"--train_split_name=""train+validated"" \"
+c4b2c27	train.sh	47	"--eval_split_name=""test"" \"
+c4b2c27	train.sh	48	"--max_steps=""2000"" \"
+c4b2c27	train.sh	49	"--output_dir=""${OUTPUT_DIR}"" \"
+c4b2c27	train.sh	50	"--per_device_train_batch_size=""4"" \"
+c4b2c27	train.sh	51	"--gradient_accumulation_steps=""1"" \"
+c4b2c27	train.sh	52	"--per_device_eval_batch_size=""16"" \"
+c4b2c27	train.sh	53	"--logging_steps=""25"" \"
+c4b2c27	train.sh	54	"--learning_rate=""1e-5"" \"
+c4b2c27	train.sh	55	"--warmup_steps=""500"" \"
+c4b2c27	train.sh	56	"--eval_strategy=""steps"" \"
+c4b2c27	train.sh	57	"--eval_steps=""1000"" \"
+c4b2c27	train.sh	58	"--save_strategy=""steps"" \"
+c4b2c27	train.sh	59	"--save_steps=""1000"" \"
+c4b2c27	train.sh	60	"--generation_max_length=""225"" \"
+c4b2c27	train.sh	61	"--preprocessing_num_workers=""16"" \"
+c4b2c27	train.sh	62	"--length_column_name=""input_length"" \"
+c4b2c27	train.sh	63	"--max_duration_in_seconds=""30"" \"
+c4b2c27	train.sh	64	"--text_column_name=""sentence"" \"
+c4b2c27	train.sh	65	"--freeze_feature_encoder=""False"" \"
+c4b2c27	train.sh	66	--gradient_checkpointing \
+c4b2c27	train.sh	67	--sortish_sampler=True \
+c4b2c27	train.sh	68	--fp16 \
+c4b2c27	train.sh	69	--streaming=False \
+c4b2c27	train.sh	70	--do_train \
+c4b2c27	train.sh	71	--do_eval \
+c4b2c27	train.sh	72	--predict_with_generate
+c4b2c27	train.bat	47	--model_name_or_path=model_for_finetune ^
+c4b2c27	train.bat	48	--dataset_name=csv ^
+c4b2c27	train.bat	49	--corpus_data_dir=sample_corpus ^
+c4b2c27	train.bat	50	--dataset_config_name=%DATASET_CONFIG_NAME% ^
+c4b2c27	train.bat	51	--language=zh ^
+c4b2c27	train.bat	52	--train_split_name=train+validated ^
+c4b2c27	train.bat	53	--eval_split_name=test ^
+c4b2c27	train.bat	54	--max_steps=2000 ^
+c4b2c27	train.bat	55	--output_dir=%OUTPUT_DIR% ^
+c4b2c27	train.bat	56	--per_device_train_batch_size=4 ^
+c4b2c27	train.bat	57	--gradient_accumulation_steps=1 ^
+c4b2c27	train.bat	58	--per_device_eval_batch_size=16 ^
+c4b2c27	train.bat	59	--logging_steps=25 ^
+c4b2c27	train.bat	60	--learning_rate=1e-5 ^
+c4b2c27	train.bat	61	--warmup_steps=500 ^
+c4b2c27	train.bat	62	--eval_strategy=steps ^
+c4b2c27	train.bat	63	--eval_steps=1000 ^
+c4b2c27	train.bat	64	--save_strategy=steps ^
+c4b2c27	train.bat	65	--save_steps=1000 ^
+c4b2c27	train.bat	66	--generation_max_length=225 ^
+c4b2c27	train.bat	67	--preprocessing_num_workers=16 ^
+c4b2c27	train.bat	68	--length_column_name=input_length ^
+c4b2c27	train.bat	69	--max_duration_in_seconds=30 ^
+c4b2c27	train.bat	70	--text_column_name=sentence ^
+c4b2c27	train.bat	71	--freeze_feature_encoder=False ^
+c4b2c27	train.bat	72	--gradient_checkpointing ^
+c4b2c27	train.bat	73	--sortish_sampler=True ^
+c4b2c27	train.bat	74	--fp16 ^
+c4b2c27	train.bat	75	--streaming=False ^
+c4b2c27	train.bat	76	--do_train ^
+c4b2c27	train.bat	77	--do_eval ^
+c4b2c27	train.bat	78	--predict_with_generate
+c4b2c27	requirements.txt	2	transformers>=5,<6
+c4b2c27	setup_train_env.sh	87	pip install -r requirements.txt
+c4b2c27	setup_train_env.bat	94	pip install -r requirements.txt

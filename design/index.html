@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taiwan Tongues ASR CE｜獨立查核圖表預覽</title>
+<style>html{color-scheme:light dark}body{margin:0;background:#fafaf7;color:#1d1d1b;font:16px/1.7 "Noto Sans TC","PingFang TC","Noto Sans CJK TC",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{background:#141412;color:#ecebe6}}
+main{max-width:880px;margin:auto;padding:0 clamp(16px,4vw,32px)}
+@media print{body{background:white}main{padding:0}}
+h1,h2{line-height:1.35;text-wrap:balance}h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:.35em 0}
+a{color:#9a3412;text-underline-offset:.25em}nav,.tools{display:flex;gap:.4em 1.2em;flex-wrap:wrap}
+nav a,.tools a{display:inline-flex;align-items:center;min-height:44px}
+picture img{width:100%;height:auto;display:block;margin:.75em 0}section{margin:3.5em 0}
+section picture img{max-height:18rem;object-fit:contain;background:#fafaf7}
+section#timeline picture img,section#lineage picture img{object-fit:cover;aspect-ratio:3.5}
+main>p:first-child{margin:2rem 0 0;font-weight:700}.tools{justify-content:flex-end;font-size:.9em}
+@media(prefers-color-scheme:dark){a{color:#fb923c}}
+@media print{nav,.tools,picture{display:none}}
+</style><link rel="stylesheet" href="audit.css"></head>
+<body><main id="top"><p>獨立查核　／　圖表預覽</p><h1>Taiwan Tongues ASR CE</h1>
+<nav aria-label="跳到圖表"><a href="#lineage">權重來源</a><a href="#provenance">程式來源</a><a href="#benchmark">辨識實測</a><a href="#spending">經費背景</a><a href="#timeline">公開紀錄</a><a href="#evidence">證據分級</a></nav><picture><source srcset="images/hero.webp" type="image/webp"><img src="images/hero.png" alt="" width="1536" height="768"></picture>
+<small>插圖由 AI 生成，僅供裝飾。各圖下方可展開資料表。</small>
+<section id="lineage"><h2>權重來源</h2><picture><source srcset="images/lineage.webp" type="image/webp"><img src="images/lineage.png" alt="" width="1280" height="640"></picture><figure class="ta-figure ta-lineage" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">權重來源　／　逐層比對</span>
+<strong class="ta-title">7 組候選的中位數都落在獨立微調對照範圍</strong><p>先扣掉共同基底 Whisper large-v2，再看各模型改動的方向。這次比對沒找到數產署模型直接沿用某一組候選權重的證據。</p></figcaption>
+<div class="ta-key"><span>獨立微調　−0.010 至 0.073</span><span class="ta-hatch">已知接續微調　0.092 至 0.835</span></div><p class="ta-note">底紋是對照組各層的最小值到最大值。每一點是同一對模型 64 層的中位數，越靠右表示調整方向越相近。</p><div class="ta-line"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:8.42525%"></i></span>
+<b class="ta-num">0.030</b></div><div class="ta-line"><span>ouob・客語轉檔</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:7.87871%"></i></span>
+<b class="ta-num">0.025</b></div><div class="ta-line"><span>shaobai・台語版</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:7.62195%"></i></span>
+<b class="ta-num">0.022</b></div><div class="ta-line"><span>thomas0104・台語</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:6.88754%"></i></span>
+<b class="ta-num">0.015</b></div><div class="ta-line"><span>thomas0104・純漢字</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:6.61355%"></i></span>
+<b class="ta-num">0.013</b></div><div class="ta-line"><span>XA9・台灣華語</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:5.80090%"></i></span>
+<b class="ta-num">0.005</b></div><div class="ta-line"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:5.39882%"></i></span>
+<b class="ta-num">0.001</b></div><div class="ta-line ta-control"><span>已知接續微調對照</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-band" style="left:4.24350%;width:8.67921%"></i><i class="ta-band ta-child" style="left:14.98572%;width:78.21366%"></i><i class="ta-dot" style="--x:46.69845%"></i></span>
+<b class="ta-num">0.394</b></div><div class="ta-line"><div class="ta-scale" aria-hidden="true"><span>−0.05</span><span>差分餘弦</span><span>0.90</span></div></div><p class="ta-note">兩組獨立微調與一組接續微調只供比較。部分候選的個別層超出獨立微調範圍，這些區間不能用來判定所有模型的血緣。</p><details><summary>查看各層範圍、對照配對與解碼器複核</summary><table><caption>各候選與數產署模型的逐層比較，末三列為對照</caption><colgroup><col style="width:46%"><col style="width:24%"><col style="width:30%"></colgroup><thead><tr><th scope="col">模型庫或對照組</th><th scope="col">中位數</th><th scope="col">各層範圍</th></tr></thead><tbody><tr><th scope="row">MediaTek-Research/Breeze-ASR-26</th><td>0.03004</td><td>0.015 至 0.085</td></tr>
+<tr><th scope="row">ouob/whisper-large-v2-taiwanese-hakka-v1-ct2</th><td>0.02485</td><td>0.011 至 0.091</td></tr>
+<tr><th scope="row">shaobai880824/breeze-asr-25-local-hokkien_v1</th><td>0.02241</td><td>0.007 至 0.084</td></tr>
+<tr><th scope="row">thomas0104/whisper_large_v2_nan_tw</th><td>0.01543</td><td>0.005 至 0.049</td></tr>
+<tr><th scope="row">thomas0104/whisper-large-v2-nan-tw-only-char</th><td>0.01283</td><td>−0.006 至 0.041</td></tr>
+<tr><th scope="row">XA9/faster-whisper-large-v2-zh-TW</th><td>0.00511</td><td>−0.000 至 0.014</td></tr>
+<tr><th scope="row">MediaTek-Research/Breeze-ASR-25</th><td>0.00129</td><td>−0.001 至 0.019</td></tr>
+<tr><th scope="row">獨立微調<br>Breeze-ASR-25 與 thomas0104・純漢字</th><td>0.00041</td><td>−0.007 至 0.009</td></tr>
+<tr><th scope="row">獨立微調<br>Breeze-ASR-26 與 thomas0104・台語</th><td>0.02010</td><td>−0.010 至 0.073</td></tr>
+<tr><th scope="row">接續微調<br>Breeze-ASR-25 與 shaobai・台語版</th><td>0.39364</td><td>0.092 至 0.835</td></tr>
+</tbody></table><p class="ta-note">另有 Speech-AI-Research-Center/Breeze-ASR-26 與聯發科的 Breeze-ASR-26 權重相同，只列一次。ouob 是第三方轉檔，原版須申請存取。</p><table><caption>另一種算法，僅合併解碼器權重後比對</caption><thead><tr><th scope="col">候選</th><th scope="col">合併差分餘弦</th></tr></thead><tbody><tr><th scope="row">Breeze-ASR-26</th><td>0.026</td></tr>
+<tr><th scope="row">ouob・客語轉檔</th><td>0.021</td></tr>
+<tr><th scope="row">thomas0104・台語</th><td>0.012</td></tr>
+<tr><th scope="row">thomas0104・純漢字</th><td>0.015</td></tr>
+<tr><th scope="row">XA9・台灣華語</th><td>0.005</td></tr>
+<tr><th scope="row">Breeze-ASR-25</th><td>0.007</td></tr>
+</tbody></table><p class="ta-note">此表只列原始鑑識有完整配對的六組。數產署相對 openai/whisper-large-v2 的全模型位移為 2.982%，位移大小與調整方向是不同指標。</p></details><div class="ta-sub">擴大搜尋，另用少數權重初篩</div><p class="ta-note">從 Hugging Face 搜尋到的候選庫逐步篩選。數字為模型庫數量。</p><div class="ta-flow"><div><b>512</b><small>候選庫</small></div><div><b>374</b><small>可比較</small></div><div><b>260</b><small>v2 微調</small></div><div><b>251</b><small>有效值</small></div></div><div class="ta-between"><b>數產署對受測微調版</b><span>−0.014 至 0.036</span></div>
+<div class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:3.46147%;width:4.71641%"></i><i class="ta-dot" style="--x:5.355794636950143%"></i></div>
+<div class="ta-between"><b>Breeze-ASR-25 對 4 個已知衍生版</b><span>0.773 至 1.000</span></div>
+<div class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:78.38597%;width:21.61403%"></i></div><div class="ta-scale" aria-hidden="true"><span>−0.05</span><span>1.00</span></div><p class="ta-note">初篩以 28 個張量比對。這裡只看其中一個解碼器注意力矩陣。圓點為中位數 0.006，9 個無有效值。這項初篩未涵蓋所有模型，也不能與前圖的逐層中位數混用。</p><details class="ta-repeat"><summary>查看初篩資料表</summary><table><caption>Hugging Face 初篩與探針對照</caption><colgroup><col style="width:40%"><col style="width:17%"><col style="width:43%"></colgroup><thead><tr><th scope="col">比對範圍</th><th scope="col">數量</th><th scope="col">解碼器探針</th></tr></thead><tbody><tr><th scope="row">候選庫</th><td>512</td><td>—</td></tr>
+<tr><th scope="row">探針比較成功</th><td>374</td><td>—</td></tr>
+<tr><th scope="row">large-v2 微調版</th><td>260</td><td>—</td></tr>
+<tr><th scope="row">可計算的微調版</th><td>251</td><td>−0.014 至 0.036，中位數 0.006</td></tr>
+<tr><th scope="row">已知衍生版</th><td>4</td><td>0.773 至 1.000</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　權重鑑識第 5 至 7 節、獨立查核增補版第 3 節。</p>
+</figure><div class="tools"><a href="components/lineage/index.html">單獨查看</a>　<a href="components/lineage/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section><section id="provenance"><h2>程式來源</h2><figure class="ta-figure ta-provenance" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">程式來源　／　Python</span>
+<strong class="ta-title">哪些檔案看得出開源專案的痕跡？</strong><p>這個版本有 26 個非空 Python 檔，共 5,322 個非空行。依檔案可辨認的來源分組，再加總各組行數（含註解）。</p></figcaption>
+<div aria-hidden="true" class="ta-stack"><i class="ta-hf" style="width:14.468245%"></i><i class="ta-voice" style="width:22.547914%"></i><i class="ta-other" style="width:62.983841%"></i></div><div class="ta-groups"><div>Hugging Face 範例衍生 <b>14.5%</b><small>1 檔 · 770 行</small></div><div>VoiceStreamAI 衍生 <b>22.5%</b><small>13 檔 · 1,200 行</small></div><div>未找到上游 <b>63.0%</b><small>12 檔 · 3,352 行</small></div></div><p class="ta-note">同名比對的 12 檔加上沿用語言代碼表的 utils.py，共 13 檔歸入 VoiceStreamAI。混合改寫的檔案整份歸類。這些比例不能換算為複製行數、原創程度或開發工時。</p><div class="ta-sub">逐檔比對與授權標示</div><p class="ta-note">線條越長，非空行的排列越相似。1 代表比對後完全相同。串流檔名省略 api/stt_streaming/src/。</p><div class="ta-sub">Hugging Face 範例衍生</div><p class="ta-note">保留 Apache-2.0 標頭，未見修改聲明。</p><div class="ta-file ta-hf"><span>train_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:68.90000%"></i></span><span class="ta-num">0.689</span></div><div class="ta-sub">VoiceStreamAI 衍生</div><p class="ta-note">專案內未找到上游的 MIT 授權文字或著作權人姓名。</p><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategy_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategy_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>vad/vad_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>audio_utils.py</span><span class="ta-strip" aria-hidden="true"><i style="width:88.90000%"></i></span><span class="ta-num">0.889</span></div><div class="ta-file ta-voice"><span>vad/pyannote_vad.py</span><span class="ta-strip" aria-hidden="true"><i style="width:88.50000%"></i></span><span class="ta-num">0.885</span></div><div class="ta-file ta-voice"><span>asr/asr_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:76.20000%"></i></span><span class="ta-num">0.762</span></div><div class="ta-file ta-voice"><span>client.py</span><span class="ta-strip" aria-hidden="true"><i style="width:63.90000%"></i></span><span class="ta-num">0.639</span></div><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategies.py</span><span class="ta-strip" aria-hidden="true"><i style="width:53.30000%"></i></span><span class="ta-num">0.533</span></div><div class="ta-file ta-voice"><span>utils.py</span><span class="ta-strip" aria-hidden="true"><i style="width:51.90000%"></i></span><span class="ta-num">0.519</span></div><div class="ta-file ta-voice"><span>vad/vad_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:50.90000%"></i></span><span class="ta-num">0.509</span></div><div class="ta-file ta-voice"><span>asr/asr_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:33.30000%"></i></span><span class="ta-num">0.333</span></div><div class="ta-file ta-voice"><span>main.py</span><span class="ta-strip" aria-hidden="true"><i style="width:32.20000%"></i></span><span class="ta-num">0.322</span></div><div class="ta-file ta-voice"><span>asr/faster_whisper_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:10.20000%"></i></span><span class="ta-num">0.102</span></div><div class="ta-sub">未找到上游</div><p class="ta-note">未找到可歸屬的上游檔案，無從比對聲明。</p><div class="ta-file ta-other"><span>vad/simple_vad.py</span><span class="ta-strip" aria-hidden="true"><i style="width:29.20000%"></i></span><span class="ta-num">0.292</span></div><div class="ta-file ta-other"><span>api/auth_shared.py</span><span class="ta-strip" aria-hidden="true"><i style="width:8.20000%"></i></span><span class="ta-num">0.082</span></div><div class="ta-file ta-other"><span>api/punctuation.py</span><span class="ta-strip" aria-hidden="true"><i style="width:6.70000%"></i></span><span class="ta-num">0.067</span></div><div class="ta-file ta-other"><span>api/repetition.py</span><span class="ta-strip" aria-hidden="true"><i style="width:6.00000%"></i></span><span class="ta-num">0.060</span></div><div class="ta-file ta-other"><span>cer.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.50000%"></i></span><span class="ta-num">0.055</span></div><div class="ta-file ta-other"><span>api/app.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.00000%"></i></span><span class="ta-num">0.050</span></div><div class="ta-file ta-other"><span>evaluate_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.00000%"></i></span><span class="ta-num">0.050</span></div><div class="ta-file ta-other"><span>api/auth_api.py</span><span class="ta-strip" aria-hidden="true"><i style="width:4.70000%"></i></span><span class="ta-num">0.047</span></div><div class="ta-file ta-other"><span>api/streaming_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:4.50000%"></i></span><span class="ta-num">0.045</span></div><div class="ta-file ta-other"><span>api/file_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:3.40000%"></i></span><span class="ta-num">0.034</span></div><div class="ta-file ta-other"><span>api/build.py</span><span class="ta-strip" aria-hidden="true"><i style="width:2.50000%"></i></span><span class="ta-num">0.025</span></div><div class="ta-file ta-other"><span>api/config.py</span><span></span><span class="ta-num">未量測</span></div><p class="ta-note">訓練腳本另按詞元比對，相似度為 0.875，上游範例有 98.9% 的詞元依序保留。兩者分母不同。</p><p class="ta-note">串流模組取上游歷史版本的最佳匹配。faster_whisper_asr.py 只沿用類別名與介面，內容已重寫。未找到上游的檔案也列出與 VoiceStreamAI 的比對值。授權標示僅列查核所見。</p><details class="ta-repeat"><summary>查看完整路徑、行數和相似度</summary><table><caption>依整份檔案歸類</caption><thead><tr><th scope="col">推定來源</th><th scope="col">規模</th><th scope="col">授權標示</th></tr></thead><tbody><tr><th scope="row">Hugging Face 範例衍生</th><td>1 檔，770 行<br>14.5%</td><td>保留 Apache-2.0 標頭，未見修改聲明。</td></tr>
+<tr><th scope="row">VoiceStreamAI 衍生</th><td>13 檔，1,200 行<br>22.5%</td><td>專案內未找到上游的 MIT 授權文字或著作權人姓名。</td></tr>
+<tr><th scope="row">未找到上游</th><td>12 檔，3,352 行<br>63.0%</td><td>未找到可歸屬的上游檔案，無從比對聲明。</td></tr>
+</tbody></table><table><caption>Python 非空檔案</caption><colgroup><col style="width:42%"><col style="width:24%"><col style="width:14%"><col style="width:20%"></colgroup><thead><tr><th scope="col">檔案</th><th scope="col">歸類</th><th scope="col">行數</th><th scope="col">行相似度</th></tr></thead><tbody><tr><th scope="row">train_asr.py</th><td>Hugging Face 範例衍生</td><td>770</td><td>0.689</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategy_factory.py</th><td>VoiceStreamAI 衍生</td><td>32</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategy_interface.py</th><td>VoiceStreamAI 衍生</td><td>24</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/vad_interface.py</th><td>VoiceStreamAI 衍生</td><td>13</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/audio_utils.py</th><td>VoiceStreamAI 衍生</td><td>22</td><td>0.889</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/pyannote_vad.py</th><td>VoiceStreamAI 衍生</td><td>51</td><td>0.885</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/asr_interface.py</th><td>VoiceStreamAI 衍生</td><td>13</td><td>0.762</td></tr>
+<tr><th scope="row">api/stt_streaming/src/client.py</th><td>VoiceStreamAI 衍生</td><td>74</td><td>0.639</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategies.py</th><td>VoiceStreamAI 衍生</td><td>158</td><td>0.533</td></tr>
+<tr><th scope="row">api/stt_streaming/src/utils.py</th><td>VoiceStreamAI 衍生</td><td>265</td><td>0.519</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/vad_factory.py</th><td>VoiceStreamAI 衍生</td><td>36</td><td>0.509</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/asr_factory.py</th><td>VoiceStreamAI 衍生</td><td>25</td><td>0.333</td></tr>
+<tr><th scope="row">api/stt_streaming/src/main.py</th><td>VoiceStreamAI 衍生</td><td>222</td><td>0.322</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/faster_whisper_asr.py</th><td>VoiceStreamAI 衍生</td><td>265</td><td>0.102</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/simple_vad.py</th><td>未找到上游</td><td>35</td><td>0.292</td></tr>
+<tr><th scope="row">api/auth_shared.py</th><td>未找到上游</td><td>45</td><td>0.082</td></tr>
+<tr><th scope="row">api/punctuation.py</th><td>未找到上游</td><td>173</td><td>0.067</td></tr>
+<tr><th scope="row">api/repetition.py</th><td>未找到上游</td><td>94</td><td>0.060</td></tr>
+<tr><th scope="row">cer.py</th><td>未找到上游</td><td>283</td><td>0.055</td></tr>
+<tr><th scope="row">api/app.py</th><td>未找到上游</td><td>91</td><td>0.050</td></tr>
+<tr><th scope="row">evaluate_asr.py</th><td>未找到上游</td><td>333</td><td>0.050</td></tr>
+<tr><th scope="row">api/auth_api.py</th><td>未找到上游</td><td>275</td><td>0.047</td></tr>
+<tr><th scope="row">api/streaming_asr.py</th><td>未找到上游</td><td>473</td><td>0.045</td></tr>
+<tr><th scope="row">api/file_asr.py</th><td>未找到上游</td><td>738</td><td>0.034</td></tr>
+<tr><th scope="row">api/build.py</th><td>未找到上游</td><td>801</td><td>0.025</td></tr>
+<tr><th scope="row">api/config.py</th><td>未找到上游</td><td>11</td><td>未量測</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　程式來源查核、相似度量測及原始專案 c4b2c27。</p>
+</figure><div class="tools"><a href="components/provenance/index.html">單獨查看</a>　<a href="components/provenance/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section><section id="benchmark"><h2>辨識實測</h2><picture><source srcset="images/listening.webp" type="image/webp"><img src="images/listening.png" alt="" width="1280" height="640"></picture><figure class="ta-figure ta-benchmark" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">辨識實測　／　示範測試集　·　期中結果</span>
+<strong class="ta-title">同一批錄音，四個模型各錯多少？</strong><p>國語、台語、客語按字計算錯誤率（CER），英語按詞計算（WER）。數值越低，辨識結果越接近參考文字。</p></figcaption>
+<p class="ta-note">點是整批錯誤率，橫線是 95% 信賴區間。◆ 代表數產署模型，● 代表其他模型。各圖刻度不同，請在同一語言內比較。</p><div class="ta-block ta-panel"><div class="ta-between"><strong>國語　CER</strong><span>測試集 N = 1,267 句</span></div><p class="ta-note">示範測試集與訓練集有重複的句子，分數未必能代表模型碰到新句子時的表現。</p><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:17.17563%;width:4.32405%"></i><i class="ta-dot" style="--x:19.27143%"></i></span>
+<span><b>7.71%</b><small>6.87%–8.60%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:39.58171%;width:14.07662%"></i><i class="ta-dot" style="--x:46.30431%"></i></span>
+<span><b>18.52%</b><small>15.83%–21.46%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:25.41688%;width:8.40341%"></i><i class="ta-dot" style="--x:29.33968%"></i></span>
+<span><b>11.74%</b><small>10.17%–13.53%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:17.77586%;width:5.90238%"></i><i class="ta-dot" style="--x:20.56901%"></i></span>
+<span><b>8.23%</b><small>7.11%–9.47%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>台語　CER</strong><span>測試集 N = 302 句</span></div><p class="ta-note">參考文字採台語漢字。即使意思相近，寫成華語也可能算錯。</p><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:48.35333%;width:36.77222%"></i><i class="ta-dot" style="--x:63.38251%"></i></span>
+<span><b>126.77%</b><small>96.71%–170.25%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:42.77355%;width:6.19945%"></i><i class="ta-dot" style="--x:45.78504%"></i></span>
+<span><b>91.57%</b><small>85.55%–97.95%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:30.33047%;width:6.52787%"></i><i class="ta-dot" style="--x:33.45627%"></i></span>
+<span><b>66.91%</b><small>60.66%–73.72%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:60.39753%;width:10.58224%"></i><i class="ta-dot" style="--x:65.48999%"></i></span>
+<span><b>130.98%</b><small>120.80%–141.96%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span><span>150%</span><span>200%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>客語　CER</strong><span>測試集 N = 50 句</span></div><div class="ta-warning"><strong>小樣本・全為合成語音</strong><br>只有 50 句，參考文字為華語，無法推估真人客語的辨識表現。</div><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:60.01511%;width:9.53496%"></i><i class="ta-dot" style="--x:64.86280%"></i></span>
+<span><b>64.86%</b><small>60.02%–69.55%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:32.10849%;width:6.47982%"></i><i class="ta-dot" style="--x:35.36585%"></i></span>
+<span><b>35.37%</b><small>32.11%–38.59%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:69.99259%;width:15.64581%"></i><i class="ta-dot" style="--x:77.05793%"></i></span>
+<span><b>77.06%</b><small>69.99%–85.64%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:62.01983%;width:9.19939%"></i><i class="ta-dot" style="--x:66.61585%"></i></span>
+<span><b>66.62%</b><small>62.02%–71.22%</small></span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div></div><div class="ta-block ta-panel"><div class="ta-between"><strong>英語　WER</strong><span>測試集 N = 267 句</span></div><div class="ta-interval"><span>whisper-large-v2</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:25.05722%;width:15.82407%"></i><i class="ta-dot" style="--x:32.46884%"></i></span>
+<span><b>12.99%</b><small>10.02%–16.35%</small></span></div><div class="ta-interval ta-subject"><span>數產署 v1.0</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:30.27554%;width:15.02172%"></i><i class="ta-dot" style="--x:37.49497%"></i></span>
+<span><b>15.00%</b><small>12.11%–18.12%</small></span></div><div class="ta-interval"><span>Breeze-ASR-26</span>
+<span class="ta-track" aria-hidden="true"><i class="ta-ci" style="left:75.97819%;width:23.70290%"></i><i class="ta-dot" style="--x:87.55529%"></i></span>
+<span><b>35.02%</b><small>30.39%–39.87%</small></span></div><div class="ta-interval"><span>Breeze-ASR-25</span><span class="ta-missing"></span><span class="ta-missing">待完成</span></div><div class="ta-interval"><div class="ta-scale" aria-hidden="true"><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div></div></div><p class="ta-note">各模型都使用相同解碼設定。依句子重抽 10,000 次估計區間。多辨識出的字詞也算錯，因此錯誤率可能超過 100%。</p><p class="ta-note">「待完成」表示缺少完整測試結果，不計分。</p><details class="ta-repeat"><summary>查看四語數值表</summary><table><caption>相同解碼設定下的錯誤率，客語為合成語音</caption><colgroup><col style="width:18%"><col style="width:30%"><col style="width:35%"><col style="width:17%"></colgroup><thead><tr><th scope="col">語言</th><th scope="col">模型</th><th scope="col">錯誤率與 95% 信賴區間</th><th scope="col">句數</th></tr></thead><tbody><tr><th scope="row">國語　CER</th><td>whisper-large-v2</td><td>7.71%<br>6.87%–8.60%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>18.52%<br>15.83%–21.46%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Breeze-ASR-26</td><td>11.74%<br>10.17%–13.53%</td><td>1,267</td></tr>
+<tr><th scope="row">國語　CER</th><td>Breeze-ASR-25</td><td>8.23%<br>7.11%–9.47%</td><td>1,267</td></tr>
+<tr><th scope="row">台語　CER</th><td>whisper-large-v2</td><td>126.77%<br>96.71%–170.25%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>91.57%<br>85.55%–97.95%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Breeze-ASR-26</td><td>66.91%<br>60.66%–73.72%</td><td>302</td></tr>
+<tr><th scope="row">台語　CER</th><td>Breeze-ASR-25</td><td>130.98%<br>120.80%–141.96%</td><td>302</td></tr>
+<tr><th scope="row">客語　CER</th><td>whisper-large-v2</td><td>64.86%<br>60.02%–69.55%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>35.37%<br>32.11%–38.59%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Breeze-ASR-26</td><td>77.06%<br>69.99%–85.64%</td><td>50</td></tr>
+<tr><th scope="row">客語　CER</th><td>Breeze-ASR-25</td><td>66.62%<br>62.02%–71.22%</td><td>50</td></tr>
+<tr><th scope="row">英語　WER</th><td>whisper-large-v2</td><td>12.99%<br>10.02%–16.35%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Taiwan-Tongues-ASR-CE-v1.0</td><td>15.00%<br>12.11%–18.12%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Breeze-ASR-26</td><td>35.02%<br>30.39%–39.87%</td><td>267</td></tr>
+<tr><th scope="row">英語　WER</th><td>Breeze-ASR-25</td><td>待完成</td><td>—</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　示範語料測試集，test/common。國語、台語與英語取自 Common Voice 22.0，客語由語音合成模型產生。</p>
+</figure><div class="tools"><a href="components/benchmark/index.html">單獨查看</a>　<a href="components/benchmark/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section><section id="spending"><h2>經費背景</h2><figure class="ta-figure ta-spending" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">經費背景　／　新臺幣</span>
+<strong class="ta-title">24 件語料相關主案，金額合計約 2.88 億元</strong><p>調查涵蓋 2021 至 2026 年簽約或決標的案件。數產署語音轉文字服務分包另列。</p></figcaption>
+<div class="ta-big">287,695,504 元</div><p class="ta-note">含 22 件語料、典藏與資料庫案，以及 2 件族語 AI 案。後者共 43,120,000 元。</p><div class="ta-cost"><div class="ta-between"><span>客委會　<small>4 案</small></span>
+<b>124,650,000 元</b></div><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span></div><div class="ta-cost"><div class="ta-between"><span>教育部及國教院　<small>11 案</small></span>
+<b>76,163,704 元</b></div><span class="ta-strip" aria-hidden="true"><i style="width:61.10205%"></i></span></div><div class="ta-cost"><div class="ta-between"><span>原民會／原語會　<small>6 案</small></span>
+<b>61,097,000 元</b></div><span class="ta-strip" aria-hidden="true"><i style="width:49.01484%"></i></span></div><div class="ta-cost"><div class="ta-between"><span>文化部　<small>3 案</small></span>
+<b>25,784,800 元</b></div><span class="ta-strip" aria-hidden="true"><i style="width:20.68576%"></i></span></div><div class="ta-ref"><strong class="ta-red">另列比較，不計入上方合計</strong>
+<div class="ta-cost"><div class="ta-between"><span>數產署 ASR 服務分包</span><b>30,000,000 元</b></div>
+<span class="ta-strip" aria-hidden="true"><i style="width:24.06739%"></i></span></div>
+<p>依數產署回函，這筆分包涵蓋四語辨識模型及場域實證，交付項目不含語音資料集。</p></div><p class="ta-note">橫條均從零起算，依新臺幣金額等比例繪製。部分合約跨至 2028 年，尚無法確認政府實付總額或語音標註費用。</p><details class="ta-repeat"><summary>查看金額與件數</summary><table><caption>主案合約與決標金額</caption><colgroup><col style="width:40%"><col style="width:16%"><col style="width:44%"></colgroup><thead><tr><th scope="col">機關或體系</th><th scope="col">件數</th><th scope="col">新臺幣</th></tr></thead><tbody><tr><th scope="row">客委會</th><td>4</td><td>124,650,000 元</td></tr>
+<tr><th scope="row">教育部及國教院</th><td>11</td><td>76,163,704 元</td></tr>
+<tr><th scope="row">原民會／原語會</th><td>6</td><td>61,097,000 元</td></tr>
+<tr><th scope="row">文化部</th><td>3</td><td>25,784,800 元</td></tr>
+<tr><th scope="row">主案合計</th><td>24</td><td>287,695,504 元</td></tr>
+</tbody></table><table><caption>未列入主案合計</caption><thead><tr><th scope="col">對照項目</th><th scope="col">分包金額</th></tr></thead><tbody><tr><th scope="row">數產署 ASR 服務分包</th><td>30,000,000 元</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　<a href="https://taiwan-speech-data.weiren.chatgpt.site/">台灣語音語料調查</a>主表及數產署回函（產服字第 1150020664 號）。</p>
+</figure><div class="tools"><a href="components/spending/index.html">單獨查看</a>　<a href="components/spending/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section><section id="timeline"><h2>公開紀錄</h2><picture><source srcset="images/archive.webp" type="image/webp"><img src="images/archive.png" alt="" width="1280" height="640"></picture><figure class="ta-figure ta-timeline" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">公開紀錄　／　依時間排序</span>
+<strong class="ta-title">從「預訓練資料」到「示範語料」</strong><p>數產署回函說 12 月 3 日下架，國語資料庫則在 4 日留下撤檔紀錄。下列日期分別採用兩種來源，無法據此判定網站何時停止對外提供下載。</p></figcaption>
+<ol class="ta-events" role="list"><li class="ta-record"><div class="ta-date"><time datetime="2025-10-01">2025-10-01</time><br><small>版本紀錄 · 模型</small></div>
+<div class="ta-when"><b>數產署上傳兩份 v1.0 權重</b><p>可微調版與推論版都有提交紀錄。上傳日無法確定訓練何時完成。</p><small>Hugging Face · 75bad7d、d7f1af1</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2025-10-02">2025-10-02</time><br><small>版本紀錄 · 程式</small></div>
+<div class="ta-when"><b>GitHub 首次上傳程式</b><p>這次提交一次放入 60 個檔案。公開歷史無法還原此前的開發過程。</p><small>GitHub · 506bc68</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2025-10-03">2025-10-03</time><br><small>版本紀錄 · 語料</small></div>
+<div class="ta-when"><b>舊資料卡稱為「預訓練資料」</b><p>國語資料卡將這批語料描述為專案所用的預訓練資料。當天程式專案的授權也改為 TRAIL v0.1。</p><small>國語資料卡 · d1af4532 ／ GitHub · 8c08892</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2025-11-28">2025-11-28</time><br><small>版本紀錄 · 模型</small></div>
+<div class="ta-when"><b>Breeze-ASR-26 公開</b><p>MediaTek Research 的公開模型庫晚了 58 天建立。時間先後無法排除更早的非公開版本。</p><small>Hugging Face · MediaTek-Research/Breeze-ASR-26</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2026-07-11">2026-07-11</time><br><small>版本紀錄 · 模型</small></div>
+<div class="ta-when"><b>模型卡補列 Whisper large-v2</b><p>這次改版首次寫明基底，並刪去配合對應語料庫進行預訓練與微調的說法。</p><small>數產署模型卡版本紀錄</small></div></li><li class="ta-reply"><div class="ta-date"><time datetime="2026-12-03">2026-12-03</time><br><small>回函說法 · 語料</small></div>
+<div class="ta-when"><b>數產署稱接獲反映後下架</b><p>回函將下架列在 12 月 3 日。國語資料庫同日有移除 zh-CN 樣本及更新來源說明的紀錄。</p><small>數產署回函 ／ 國語資料卡 · 48583f38</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2026-12-04">2026-12-04</time><br><small>版本紀錄 · 語料</small></div>
+<div class="ta-when"><b>國語資料庫撤下檔案，只留說明</b><p>當天先改採 CC0-1.0 並補列來源，稍後的版本只剩說明檔。GitHub 也將「開源語料」改稱「示範語料」。</p><small>國語資料庫 · e61243d5、768210de ／ GitHub · db8ab04</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2026-12-05">2026-12-05</time> 至 <time datetime="2026-12-06">06 日</time><br><small>版本紀錄 · 語料</small></div>
+<div class="ta-when"><b>示範語料重新上架</b><p>數產署稱 5 日重新上架，版本紀錄延續到 6 日。新版資料卡稱模型另用其他資料集訓練。</p><small>數產署回函 ／ 國語資料庫 · 4f156087 起</small></div></li><li class="ta-record"><div class="ta-date"><time datetime="2026-12-16">2026-12-16</time><br><small>版本紀錄 · 授權</small></div>
+<div class="ta-when"><b>程式與模型改採 Apache-2.0</b><p>GitHub 的 LICENSE 取代原有的 TRAIL v0.1，兩份模型卡同步改標。示範語料另採 CC0-1.0。</p><small>GitHub · ca21271 ／ 數產署模型卡</small></div></li><li class="ta-reply"><div class="ta-date"><time datetime="2026-12-18">2026-12-18</time><br><small>回函說法 · 經費</small></div>
+<div class="ta-when"><b>數產署說明 3,000 萬元分包內容</b><p>回函列出四語辨識模型與至少 500 個場域實證，交付項目不含語音資料集。函中未附實際訓練資料清單。</p><small>產服字第 1150020664 號</small></div></li></ol><details class="ta-repeat"><summary>查看日期與來源表</summary><table><caption>公開版本與機關陳述</caption><colgroup><col style="width:25%"><col style="width:45%"><col style="width:30%"></colgroup><thead><tr><th scope="col">日期</th><th scope="col">事件</th><th scope="col">查核依據</th></tr></thead><tbody><tr><th scope="row"><time datetime="2025-10-01">2025-10-01</time></th><td>數產署上傳兩份 v1.0 權重<br>可微調版與推論版都有提交紀錄。上傳日無法確定訓練何時完成。</td><td>版本紀錄 · 模型<br>Hugging Face · 75bad7d、d7f1af1</td></tr>
+<tr><th scope="row"><time datetime="2025-10-02">2025-10-02</time></th><td>GitHub 首次上傳程式<br>這次提交一次放入 60 個檔案。公開歷史無法還原此前的開發過程。</td><td>版本紀錄 · 程式<br>GitHub · 506bc68</td></tr>
+<tr><th scope="row"><time datetime="2025-10-03">2025-10-03</time></th><td>舊資料卡稱為「預訓練資料」<br>國語資料卡將這批語料描述為專案所用的預訓練資料。當天程式專案的授權也改為 TRAIL v0.1。</td><td>版本紀錄 · 語料<br>國語資料卡 · d1af4532 ／ GitHub · 8c08892</td></tr>
+<tr><th scope="row"><time datetime="2025-11-28">2025-11-28</time></th><td>Breeze-ASR-26 公開<br>MediaTek Research 的公開模型庫晚了 58 天建立。時間先後無法排除更早的非公開版本。</td><td>版本紀錄 · 模型<br>Hugging Face · MediaTek-Research/Breeze-ASR-26</td></tr>
+<tr><th scope="row"><time datetime="2026-07-11">2026-07-11</time></th><td>模型卡補列 Whisper large-v2<br>這次改版首次寫明基底，並刪去配合對應語料庫進行預訓練與微調的說法。</td><td>版本紀錄 · 模型<br>數產署模型卡版本紀錄</td></tr>
+<tr><th scope="row"><time datetime="2026-12-03">2026-12-03</time></th><td>數產署稱接獲反映後下架<br>回函將下架列在 12 月 3 日。國語資料庫同日有移除 zh-CN 樣本及更新來源說明的紀錄。</td><td>回函說法 · 語料<br>數產署回函 ／ 國語資料卡 · 48583f38</td></tr>
+<tr><th scope="row"><time datetime="2026-12-04">2026-12-04</time></th><td>國語資料庫撤下檔案，只留說明<br>當天先改採 CC0-1.0 並補列來源，稍後的版本只剩說明檔。GitHub 也將「開源語料」改稱「示範語料」。</td><td>版本紀錄 · 語料<br>國語資料庫 · e61243d5、768210de ／ GitHub · db8ab04</td></tr>
+<tr><th scope="row"><time datetime="2026-12-05">2026-12-05</time> 至 <time datetime="2026-12-06">06 日</time></th><td>示範語料重新上架<br>數產署稱 5 日重新上架，版本紀錄延續到 6 日。新版資料卡稱模型另用其他資料集訓練。</td><td>版本紀錄 · 語料<br>數產署回函 ／ 國語資料庫 · 4f156087 起</td></tr>
+<tr><th scope="row"><time datetime="2026-12-16">2026-12-16</time></th><td>程式與模型改採 Apache-2.0<br>GitHub 的 LICENSE 取代原有的 TRAIL v0.1，兩份模型卡同步改標。示範語料另採 CC0-1.0。</td><td>版本紀錄 · 授權<br>GitHub · ca21271 ／ 數產署模型卡</td></tr>
+<tr><th scope="row"><time datetime="2026-12-18">2026-12-18</time></th><td>數產署說明 3,000 萬元分包內容<br>回函列出四語辨識模型與至少 500 個場域實證，交付項目不含語音資料集。函中未附實際訓練資料清單。</td><td>回函說法 · 經費<br>產服字第 1150020664 號</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　模型與國語資料庫提交紀錄、GitHub 授權變更、數產署 2026 年 12 月 18 日回函。</p>
+</figure><div class="tools"><a href="components/timeline/index.html">單獨查看</a>　<a href="components/timeline/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section><section id="evidence"><h2>證據分級</h2><figure class="ta-figure ta-evidence" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">閱讀指引　／　證據等級</span>
+<strong class="ta-title">這句話有多少證據支持？</strong><p>標示只適用於緊接著的說法。能核對一份回函寫了什麼，與能確認廠商如何履約，是兩個不同的問題。</p></figcaption>
+<div class="ta-grade"><span class="ta-badge" data-grade="confirmed">確證</span><div><b>可直接核對紀錄或重算數值。</b><p>逐值比對後，數產署兩版模型的對應權重相同。</p></div></div><div class="ta-grade"><span class="ta-badge" data-grade="strong">強證據</span><div><b>數項檢查指向同一解釋，仍有其他可能。</b><p>設定檔與權重變化都支持模型源自 Whisper large-v2 系列。</p></div></div><div class="ta-grade"><span class="ta-badge" data-grade="suggestive">提示</span><div><b>觀察到線索，仍需其他證據驗證。</b><p>繁簡字的更新方向有差異，可能與訓練文字有關。</p></div></div><div class="ta-grade"><span class="ta-badge" data-grade="absent">未發現證據</span><div><b>已檢查的範圍內，未找到支持該說法的證據。</b><p>受測的公開候選中，未找到數產署直接沿用特定微調版的證據。</p></div></div><div class="ta-grade"><span class="ta-badge" data-grade="unknown">無法判定</span><div><b>缺少必要資料，或現有方法無法區分不同解釋。</b><p>只看最後的權重，無法推算實際用過幾小時的不重複錄音。</p></div></div><aside class="ta-limit" aria-label="還有哪些資料查不到？"><strong>還有哪些資料查不到？</strong>
+<p>FormoSpeech 客語模型的原始權重須申請授權，本次未取得。我們比對了 ouob 公開的第三方轉檔，無法確認轉檔前後完全一致。</p><p>若要確認原版與數產署模型的關係，仍需取得原始權重，逐層比對。</p></aside><details class="ta-repeat"><summary>查看證據分級表</summary><table><caption>各等級的意義與例子</caption><colgroup><col style="width:26%"><col style="width:35%"><col style="width:39%"></colgroup><thead><tr><th scope="col">標示</th><th scope="col">意義</th><th scope="col">例子</th></tr></thead><tbody><tr><th scope="row">確證</th><td>可直接核對紀錄或重算數值。</td><td>逐值比對後，數產署兩版模型的對應權重相同。</td></tr>
+<tr><th scope="row">強證據</th><td>數項檢查指向同一解釋，仍有其他可能。</td><td>設定檔與權重變化都支持模型源自 Whisper large-v2 系列。</td></tr>
+<tr><th scope="row">提示</th><td>觀察到線索，仍需其他證據驗證。</td><td>繁簡字的更新方向有差異，可能與訓練文字有關。</td></tr>
+<tr><th scope="row">未發現證據</th><td>已檢查的範圍內，未找到支持該說法的證據。</td><td>受測的公開候選中，未找到數產署直接沿用特定微調版的證據。</td></tr>
+<tr><th scope="row">無法判定</th><td>缺少必要資料，或現有方法無法區分不同解釋。</td><td>只看最後的權重，無法推算實際用過幾小時的不重複錄音。</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　權重來源、微調規模與公開腳本查核報告。</p>
+</figure><div class="tools"><a href="components/evidence/index.html">單獨查看</a>　<a href="components/evidence/data.json">資料 JSON</a>　<a href="#top">回頁首 ↑</a></div></section></main></body></html>

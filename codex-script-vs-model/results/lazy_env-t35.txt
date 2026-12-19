@@ -1,0 +1,7 @@
+$CONDA_ENVS/env-t35/bin/python 2.15.0
+
+Map:   0%|          | 0/2 [00:00<?, ? examples/s]
+Map:  50%|█████     | 1/2 [00:00<00:00,  6.69 examples/s]
+Map: 100%|██████████| 2/2 [00:00<00:00,  8.32 examples/s]
+LazyRow zh False None
+LazyRow en False None

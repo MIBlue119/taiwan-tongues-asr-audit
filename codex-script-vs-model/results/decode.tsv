@@ -1,0 +1,12 @@
+# faster-whisper=1.2.1 ctranslate2=4.9.4 ct=377a5ad846a925b37caea7e4f3973181b76671d0 cpu int8 beam=1 temp=0 without_timestamps=True vad=False condition_on_previous_text=False
+sample	revision	tar_member	sha256	ref	language	raw_text
+en	c4419abb693bc73f376853e1b407dc51e8b60304	test-000000000.mp3	b1cfcb382f75a321d4cf4c81f1cb1fe6ce234cc1a3343d887429953818cb4975	Joe Keaton disapproved of films, and Buster also had reservations about the medium.	zh	joel keton disapproved of films and buster also had reservations about the museum
+en	c4419abb693bc73f376853e1b407dc51e8b60304	test-000000000.mp3	b1cfcb382f75a321d4cf4c81f1cb1fe6ce234cc1a3343d887429953818cb4975	Joe Keaton disapproved of films, and Buster also had reservations about the medium.	en	joel keton disapproved of films and buster also had reservations about the museum
+en	c4419abb693bc73f376853e1b407dc51e8b60304	test-000000001.mp3	07b329b705fe9a6b429290a8904706b20b5a800087754035f7bb8ae8e0c3647e	She'll be all right.	zh	she'd be alright
+en	c4419abb693bc73f376853e1b407dc51e8b60304	test-000000001.mp3	07b329b705fe9a6b429290a8904706b20b5a800087754035f7bb8ae8e0c3647e	She'll be all right.	en	 she'd be alright
+zhtw	ae716234c7188e2b87431b7c1a8a18036819b334	test-000000000.mp3	0900c16ae1cd755d29a1ef62559165da8806da1b7fe2f58e19e79bdea1bc73ea	遲遲未定的原因	zh	遲遲未定的原因
+zhtw	ae716234c7188e2b87431b7c1a8a18036819b334	test-000000001.mp3	b80d0085932f4955201ae3bfb5f9732a31afcfdaee9678d66379f46c5cf6c2f1	整理裡面的聲音與字幕	zh	整理裡面的聲音與字幕
+hokkien	bd6f66281acd082d26cd5e40f8d6289e2adf40d1	test-000000000.mp3	089e18ef1d098045ef785f8c914afb1928162867962c74f794ee7c63f9790968	我沒咧驚（guá bô leh kiann）	zh	我沒有兒子
+hokkien	bd6f66281acd082d26cd5e40f8d6289e2adf40d1	test-000000001.mp3	d7d2d28498b675e84f2a7c2b4435f77c0fd3b2c12904db6fed5b23ec7e5395ad	無一下著（bô tsi̍t-ē tio̍h）	zh	沒有一個要丟
+hakka	dc02f48233f7067951557f2ac4e192f8b176f247	test-000000000.wav	4bd02045902a3a224d74518d8e5cdabe3304da6f9c8b82d457d1bdffd849f5d9	有一次我跑到半路突然下大雨，雖然全身濕透，但那感覺反而讓我更覺得活著。	zh	有一次我走到半路河流很大雖然全身很累但是那感覺反而讓我還大聲的說 
+hakka	dc02f48233f7067951557f2ac4e192f8b176f247	test-000000001.wav	cec52f38b83ddae78a4ffc232e0c60bb6a710576fa7c87fe288ae68e60133929	我發現跑步後的那杯水特別好喝，感覺所有汗水和疲憊都被沖刷乾淨了。	zh	我發現早表之後的瓶水特別好喝感覺早有汗水還有冬天就會充滿綠油了 

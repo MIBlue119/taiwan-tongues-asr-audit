@@ -1,0 +1,223 @@
+{
+ "hokkien": {
+  "n_new": {
+   "train": 28310,
+   "test": 302
+  },
+  "n_old": {
+   "train": 31482,
+   "test": 323
+  },
+  "new_train_in_old_train": 28310,
+  "new_train_in_old_test": 0,
+  "new_test_in_old_test": 302,
+  "new_test_in_old_train": 0,
+  "new_train_and_test": 0,
+  "old_train_and_test": 0,
+  "new_test_speakers": 67,
+  "new_test_speakers_in_train": 67,
+  "new_train_speakers": 273,
+  "new_test_clips_sentence_in_train": 116,
+  "new_clip_prefixes": {
+   "common_voice_nan-tw": 28612
+  },
+  "old_test_speakers": 78,
+  "old_test_speakers_in_train": 78,
+  "old_train_speakers": 639,
+  "old_test_clips_sentence_in_train": 119,
+  "old_clip_prefixes": {
+   "common_voice_nan-tw": 28995,
+   "common_voice_zh-CN": 2810
+  },
+  "sentences_changed_old_to_new": 27111,
+  "sentences_changed_examples": [
+   [
+    "common_voice_nan-tw_38085995",
+    "大屯橋（T?a-t?n-ki?）",
+    "大屯橋（Tōa-tūn-kiô）"
+   ],
+   [
+    "common_voice_nan-tw_38067536",
+    "食薰（tsia?h-hun）",
+    "食薰（tsia̍h-hun）"
+   ],
+   [
+    "common_voice_nan-tw_38070630",
+    "穩當（?n-t?ng）",
+    "穩當（ún-tòng）"
+   ],
+   [
+    "common_voice_nan-tw_38072287",
+    "積穗（Tsik-su? | Chek-s?i）",
+    "積穗（Tsik-suī | Chek-sūi）"
+   ],
+   [
+    "common_voice_nan-tw_38076667",
+    "人懸漢大 （l?ng ku?n h?n tu?）",
+    "人懸漢大 （lâng kuân hàn tuā）"
+   ]
+  ],
+  "new_revision": "bd6f66281acd082d26cd5e40f8d6289e2adf40d1",
+  "old_revision": "ffcc36b9afe31ec50f7742c0c4c614f1a5b40151",
+  "sample_counts": {
+   "test": 302,
+   "train": 604,
+   "train_random": 300
+  }
+ },
+ "en": {
+  "n_new": {
+   "train": 31528,
+   "test": 267
+  },
+  "n_old": {
+   "train": 31736,
+   "test": 268
+  },
+  "new_train_in_old_train": 31528,
+  "new_train_in_old_test": 0,
+  "new_test_in_old_test": 267,
+  "new_test_in_old_train": 0,
+  "new_train_and_test": 0,
+  "old_train_and_test": 0,
+  "new_test_speakers": 267,
+  "new_test_speakers_in_train": 0,
+  "new_train_speakers": 17662,
+  "new_test_clips_sentence_in_train": 73,
+  "new_clip_prefixes": {
+   "common_voice_en": 31795
+  },
+  "old_test_speakers": 268,
+  "old_test_speakers_in_train": 0,
+  "old_train_speakers": 17713,
+  "old_test_clips_sentence_in_train": 74,
+  "old_clip_prefixes": {
+   "common_voice_en": 32004
+  },
+  "sentences_changed_old_to_new": 1238,
+  "sentences_changed_examples": [
+   [
+    "common_voice_en_17426037",
+    "You're a good lad, you know? he told his son with stern eyes.",
+    "\"You're a good lad, you know?\" he told his son with stern eyes."
+   ],
+   [
+    "common_voice_en_20289257",
+    "\"It included a new production of \"\"Passion\"\" directed by Jamie Lloyd.\"",
+    "It included a new production of \"Passion\" directed by Jamie Lloyd."
+   ],
+   [
+    "common_voice_en_17915682",
+    "\"You might hear \"\"font families\"\" more than \"\"typefaces\"\", even though they could mean the same thing.\"",
+    "You might hear \"font families\" more than \"typefaces\", even though they could mean the same thing."
+   ],
+   [
+    "common_voice_en_40045217",
+    "\"He played different styles of music including \"\"Indian, Celtic, bluegrass and folk\"\".\"",
+    "He played different styles of music including \"Indian, Celtic, bluegrass and folk\"."
+   ],
+   [
+    "common_voice_en_29515592",
+    "\"The instruments have names like \"\"exhaustaphone\"\", \"\"tank bass\"\", \"\"doorimba\"\", \"\"tube flute\"\", and \"\"percarsion\"\".\"",
+    "The instruments have names like \"exhaustaphone\", \"tank bass\", \"doorimba\", \"tube flute\", and \"percarsion\"."
+   ]
+  ],
+  "new_revision": "c4419abb693bc73f376853e1b407dc51e8b60304",
+  "old_revision": "deb015ad6c9e5600d360d5918ff2f622a758137b",
+  "sample_counts": {
+   "test": 267,
+   "train": 801,
+   "train_random": 300
+  }
+ },
+ "zhtw": {
+  "n_new": {
+   "train": 82140,
+   "test": 1267
+  },
+  "n_old": {
+   "train": 118695,
+   "test": 1317
+  },
+  "new_train_in_old_train": 82140,
+  "new_train_in_old_test": 0,
+  "new_test_in_old_test": 1267,
+  "new_test_in_old_train": 0,
+  "new_train_and_test": 0,
+  "old_train_and_test": 5,
+  "new_test_speakers": 387,
+  "new_test_speakers_in_train": 385,
+  "new_train_speakers": 1766,
+  "new_test_clips_sentence_in_train": 1225,
+  "new_clip_prefixes": {
+   "common_voice_zh-TW": 83407
+  },
+  "old_test_speakers": 410,
+  "old_test_speakers_in_train": 408,
+  "old_train_speakers": 2766,
+  "old_test_clips_sentence_in_train": 1261,
+  "old_clip_prefixes": {
+   "common_voice_zh-TW": 84515,
+   "common_voice_zh-CN": 35497
+  },
+  "sentences_changed_old_to_new": 199,
+  "sentences_changed_examples": [
+   [
+    "common_voice_zh-TW_17395264",
+    "所以我最後什?都沒有",
+    "所以我最後什麼都沒有"
+   ],
+   [
+    "common_voice_zh-TW_24524972",
+    "聊齋誌異裏鬼狐仙俠的故事",
+    "聊齋誌異裡鬼狐仙俠的故事"
+   ],
+   [
+    "common_voice_zh-TW_19323952",
+    "?有太多的時間等待",
+    "沒有太多的時間等待"
+   ],
+   [
+    "common_voice_zh-TW_17476508",
+    "中風後還需要柺杖幫助走路",
+    "中風後還需要拐杖幫助走路"
+   ],
+   [
+    "common_voice_zh-TW_17433029",
+    "中風後還需要柺杖幫助走路",
+    "中風後還需要拐杖幫助走路"
+   ]
+  ],
+  "new_revision": "ae716234c7188e2b87431b7c1a8a18036819b334",
+  "old_revision": "ff0e8047bdce71c881c6d26eec7b2bbab6381ac1",
+  "sample_counts": {
+   "test": 1267,
+   "train": 1267,
+   "train_random": 600
+  }
+ },
+ "hakka": {
+  "n_new": {
+   "train": 5538,
+   "test": 50
+  },
+  "n_old": {
+   "train": 5550,
+   "test": 50
+  },
+  "new_train_in_old_train": 5538,
+  "new_train_in_old_test": 0,
+  "new_test_in_old_test": 50,
+  "new_test_in_old_train": 0,
+  "new_train_and_test": 0,
+  "old_train_and_test": 0,
+  "sentences_changed_old_to_new": 0,
+  "sentences_changed_examples": [],
+  "new_revision": "dc02f48233f7067951557f2ac4e192f8b176f247",
+  "old_revision": "f0bf7332be464f875664b818386c2c30c145d21f",
+  "sample_counts": {
+   "test": 50,
+   "train": 500
+  }
+ }
+}

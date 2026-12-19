@@ -1,0 +1,14 @@
+# Python 3.11. Versions used for the reported run (the eval agent's venv, reused read-only).
+# torch was the CUDA 13 build (2.16.0+cu132); install the build that matches your driver.
+torch==2.16.0
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==0.36.2
+numpy==2.4.6
+scipy==1.17.1
+librosa==0.11.0
+soundfile==0.14.0
+av==18.1.1
+jiwer==4.0.0
+opencc-python-reimplemented==0.1.7

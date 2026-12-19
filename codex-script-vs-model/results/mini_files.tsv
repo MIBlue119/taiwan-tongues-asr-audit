@@ -1,0 +1,28 @@
+out/README.md	1389
+out/added_tokens.json	34604
+out/all_results.json	350
+out/checkpoint-2/config.json	1225
+out/checkpoint-2/generation_config.json	3863
+out/checkpoint-2/model.safetensors	966995080
+out/checkpoint-2/model.safetensors#header	(479, {'format': 'pt'}, None, {'dtype': 'F32', 'shape': [51865, 768], 'data_offsets': [1376256, 160705536]})
+out/checkpoint-2/optimizer.pt	1925051133
+out/checkpoint-2/preprocessor_config.json	356
+out/checkpoint-2/rng_state.pth	14391
+out/checkpoint-2/scheduler.pt	1465
+out/checkpoint-2/trainer_state.json	1237
+out/checkpoint-2/training_args.bin	5969
+out/config.json	1225
+out/eval_results.json	183
+out/generation_config.json	3863
+out/merges.txt	493869
+out/model.safetensors	966995080
+out/model.safetensors#header	(479, {'format': 'pt'}, None, {'dtype': 'F32', 'shape': [51865, 768], 'data_offsets': [1376256, 160705536]})
+out/normalizer.json	52666
+out/preprocessor_config.json	356
+out/special_tokens_map.json	2194
+out/tokenizer.json	3931230
+out/tokenizer_config.json	282713
+out/train_results.json	188
+out/trainer_state.json	1477
+out/training_args.bin	5969
+out/vocab.json	835550

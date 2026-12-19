@@ -1,0 +1,6 @@
+$CONDA_ENVS/env-aux/bin/python 3.6.0
+
+Map:   0%|          | 0/2 [00:00<?, ? examples/s]
+Map: 100%|██████████| 2/2 [00:00<00:00, 17.38 examples/s]
+LazyRow zh False None
+LazyRow en False None

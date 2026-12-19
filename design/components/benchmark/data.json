@@ -1,0 +1,201 @@
+{
+  "source": "hyp/common/test",
+  "seed": 20261219,
+  "nBoot": 10000,
+  "panels": [
+    {
+      "lang": "zhtw",
+      "label": "國語",
+      "origin": "common_voice",
+      "metric": "CER",
+      "expected": 1267,
+      "cells": [
+        {
+          "model": "whisper-large-v2",
+          "label": "whisper-large-v2",
+          "rate": 0.07708573625528643,
+          "ci95": [
+            0.06870253999385184,
+            0.08599875318205591
+          ],
+          "n": 1267
+        },
+        {
+          "model": "taiwan-tongues-v1.0",
+          "label": "Taiwan-Tongues-ASR-CE-v1.0",
+          "rate": 0.1852172241445598,
+          "ci95": [
+            0.15832683715642912,
+            0.21463329827927285
+          ],
+          "n": 1267
+        },
+        {
+          "model": "breeze-asr-26",
+          "label": "Breeze-ASR-26",
+          "rate": 0.11735870818915801,
+          "ci95": [
+            0.10166752672777406,
+            0.1352811582682003
+          ],
+          "n": 1267
+        },
+        {
+          "model": "breeze-asr-25",
+          "label": "Breeze-ASR-25",
+          "rate": 0.08227604767397155,
+          "ci95": [
+            0.07110342418803785,
+            0.09471295331362671
+          ],
+          "n": 1267
+        }
+      ]
+    },
+    {
+      "lang": "hokkien",
+      "label": "台語",
+      "origin": "common_voice",
+      "metric": "CER",
+      "expected": 302,
+      "cells": [
+        {
+          "model": "whisper-large-v2",
+          "label": "whisper-large-v2",
+          "rate": 1.267650158061117,
+          "ci95": [
+            0.9670666000797724,
+            1.7025109289710874
+          ],
+          "n": 302
+        },
+        {
+          "model": "taiwan-tongues-v1.0",
+          "label": "Taiwan-Tongues-ASR-CE-v1.0",
+          "rate": 0.9157007376185459,
+          "ci95": [
+            0.8554710073566493,
+            0.9794600140096901
+          ],
+          "n": 302
+        },
+        {
+          "model": "breeze-asr-26",
+          "label": "Breeze-ASR-26",
+          "rate": 0.6691253951527925,
+          "ci95": [
+            0.6066093414785716,
+            0.7371666535039225
+          ],
+          "n": 302
+        },
+        {
+          "model": "breeze-asr-25",
+          "label": "Breeze-ASR-25",
+          "rate": 1.309799789251844,
+          "ci95": [
+            1.2079505786798037,
+            1.4195953141640043
+          ],
+          "n": 302
+        }
+      ]
+    },
+    {
+      "lang": "hakka",
+      "label": "客語",
+      "origin": "tts_synthetic",
+      "metric": "CER",
+      "expected": 50,
+      "cells": [
+        {
+          "model": "whisper-large-v2",
+          "label": "whisper-large-v2",
+          "rate": 0.6486280487804879,
+          "ci95": [
+            0.6001511014890625,
+            0.6955007032348804
+          ],
+          "n": 50
+        },
+        {
+          "model": "taiwan-tongues-v1.0",
+          "label": "Taiwan-Tongues-ASR-CE-v1.0",
+          "rate": 0.35365853658536583,
+          "ci95": [
+            0.32108485650427127,
+            0.3858830735969732
+          ],
+          "n": 50
+        },
+        {
+          "model": "breeze-asr-26",
+          "label": "Breeze-ASR-26",
+          "rate": 0.770579268292683,
+          "ci95": [
+            0.6999259266526696,
+            0.8563840288066472
+          ],
+          "n": 50
+        },
+        {
+          "model": "breeze-asr-25",
+          "label": "Breeze-ASR-25",
+          "rate": 0.6661585365853658,
+          "ci95": [
+            0.6201983376776881,
+            0.7121921929047499
+          ],
+          "n": 50
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "label": "英語",
+      "origin": "common_voice",
+      "metric": "WER",
+      "expected": 267,
+      "cells": [
+        {
+          "model": "whisper-large-v2",
+          "label": "whisper-large-v2",
+          "rate": 0.12987535182951346,
+          "ci95": [
+            0.1002288659441826,
+            0.16352516540169934
+          ],
+          "n": 267
+        },
+        {
+          "model": "taiwan-tongues-v1.0",
+          "label": "Taiwan-Tongues-ASR-CE-v1.0",
+          "rate": 0.14997989545637314,
+          "ci95": [
+            0.12110217395091191,
+            0.18118906474697205
+          ],
+          "n": 267
+        },
+        {
+          "model": "breeze-asr-26",
+          "label": "Breeze-ASR-26",
+          "rate": 0.35022114997989545,
+          "ci95": [
+            0.3039127468689322,
+            0.39872433529162377
+          ],
+          "n": 267
+        },
+        {
+          "model": "breeze-asr-25",
+          "label": "Breeze-ASR-25",
+          "rate": null,
+          "ci95": null,
+          "n": null,
+          "placeholder": true
+        }
+      ]
+    }
+  ]
+}

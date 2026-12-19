@@ -1,0 +1,109 @@
+{
+  "base": "openai/whisper-large-v2",
+  "delta": 0.029821384400390567,
+  "layers": 64,
+  "models": [
+    {
+      "tag": "B26",
+      "label": "Breeze-ASR-26",
+      "repo": "MediaTek-Research/Breeze-ASR-26",
+      "low": 0.014862993653184602,
+      "median": 0.03003983110098427,
+      "high": 0.08451561000206904,
+      "decoder": 0.026029949760378944
+    },
+    {
+      "tag": "OU",
+      "label": "ouob・客語轉檔",
+      "repo": "ouob/whisper-large-v2-taiwanese-hakka-v1-ct2",
+      "low": 0.01129970090292668,
+      "median": 0.024847764039370543,
+      "high": 0.09076675296634172,
+      "decoder": 0.021362478195940195
+    },
+    {
+      "tag": "SH",
+      "label": "shaobai・台語版",
+      "repo": "shaobai880824/breeze-asr-25-local-hokkien_v1",
+      "low": 0.007491935564566476,
+      "median": 0.02240848934035253,
+      "high": 0.08358054101836587,
+      "decoder": null
+    },
+    {
+      "tag": "TW",
+      "label": "thomas0104・台語",
+      "repo": "thomas0104/whisper_large_v2_nan_tw",
+      "low": 0.0046101793997474095,
+      "median": 0.0154316376929701,
+      "high": 0.04942914064425832,
+      "decoder": 0.012271056943964286
+    },
+    {
+      "tag": "TH",
+      "label": "thomas0104・純漢字",
+      "repo": "thomas0104/whisper-large-v2-nan-tw-only-char",
+      "low": -0.0061754011603806485,
+      "median": 0.012828681358884552,
+      "high": 0.04120085682887741,
+      "decoder": 0.014554380916424844
+    },
+    {
+      "tag": "XA",
+      "label": "XA9・台灣華語",
+      "repo": "XA9/faster-whisper-large-v2-zh-TW",
+      "low": -0.0003128670377566399,
+      "median": 0.005108595219034961,
+      "high": 0.014464788838572247,
+      "decoder": 0.005084530063799644
+    },
+    {
+      "tag": "B25",
+      "label": "Breeze-ASR-25",
+      "repo": "MediaTek-Research/Breeze-ASR-25",
+      "low": -0.0008884291879303963,
+      "median": 0.0012887874524194006,
+      "high": 0.019063396492049845,
+      "decoder": 0.007433861609727705
+    }
+  ],
+  "alias": "Speech-AI-Research-Center/Breeze-ASR-26",
+  "controls": [
+    {
+      "left": "B25",
+      "right": "TH",
+      "kind": "independent",
+      "low": -0.007054699050056906,
+      "median": 0.0004146292488587329,
+      "high": 0.00948884903115856
+    },
+    {
+      "left": "B26",
+      "right": "TW",
+      "kind": "independent",
+      "low": -0.009686704683377043,
+      "median": 0.02010084527335535,
+      "high": 0.07276576261557809
+    },
+    {
+      "left": "B25",
+      "right": "SH",
+      "kind": "child",
+      "low": 0.09236434699037993,
+      "median": 0.3936352528029746,
+      "high": 0.8353941619919464
+    }
+  ],
+  "screen": {
+    "found": 512,
+    "ok": 374,
+    "selected": 260,
+    "valid": 251,
+    "low": -0.013654549081721045,
+    "median": 0.006235843687976503,
+    "high": 0.035867736118392064,
+    "childLow": 0.7730526517605713,
+    "childHigh": 0.9999999999998689,
+    "childN": 4
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程式來源｜Taiwan Tongues ASR CE 獨立查核</title>
+<style>html{color-scheme:light dark}body{margin:0;background:#fafaf7;color:#1d1d1b;font:16px/1.7 "Noto Sans TC","PingFang TC","Noto Sans CJK TC",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{background:#141412;color:#ecebe6}}
+main{max-width:880px;margin:auto;padding:0 clamp(16px,4vw,32px)}
+@media print{body{background:white}main{padding:0}}
+/* The host can supply --bg, --fg, --muted, --acc, --code and --line. */
+.ta-figure,.ta-badge,.ta-limit {
+  --ta-paper:var(--bg,#fafaf7);--ta-ink:var(--fg,#1d1d1b);--ta-muted:var(--muted,#555853);
+  --ta-red:var(--acc,#9a3412);--ta-blue:#145667;--ta-faint:#d9e8e8;--ta-rust:#f6e5d6;
+  --ta-line:var(--line,#d8d9d3);--ta-wash:var(--code,#f0f0e9);
+}
+@media(prefers-color-scheme:dark){
+  .ta-figure,.ta-badge,.ta-limit {
+    --ta-paper:var(--bg,#141412);--ta-ink:var(--fg,#ecebe6);--ta-muted:var(--muted,#b6b8b2);
+    --ta-red:var(--acc,#fb923c);--ta-blue:#8fd6e1;--ta-faint:#223e44;--ta-rust:#46291c;
+    --ta-line:var(--line,#42433d);--ta-wash:var(--code,#252520);
+  }
+}
+.ta-figure,.ta-figure *,.ta-limit,.ta-badge {box-sizing:border-box}
+.ta-figure {container:ta / inline-size; margin:2em 0; padding:1.1em 0 .9em;
+  border-top:2px solid var(--ta-ink);border-bottom:1px solid var(--ta-ink);
+  color:var(--ta-ink);background:var(--ta-paper);line-height:1.65;font-size:1rem;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-break:strict}
+.ta-figure figcaption{margin-bottom:1.25em}
+.ta-figure strong,.ta-figure b {font-weight:700}
+.ta-figure .ta-title{display:block;font-size:clamp(1.28rem,3cqi,1.65rem);line-height:1.4;
+  font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;text-wrap:balance}
+.ta-figure .ta-kicker{display:flex;align-items:center;gap:.75em;font-size:.85rem;color:var(--ta-red);
+  font-weight:700;letter-spacing:.07em;margin-bottom:.6em}
+.ta-kicker:before{content:"";width:1.6em;border-top:3px solid}
+.ta-figure p{margin:.45em 0;max-width:45em}
+.ta-figure .ta-note,.ta-figure small,.ta-figure .ta-source,.ta-figure .ta-scale{
+  color:var(--ta-muted);font-size:.89rem;line-height:1.6}
+.ta-figure .ta-source{margin-top:1.1em}
+.ta-figure .ta-sub{margin:1.45em 0 .55em;line-height:1.45;font-size:1.08em;font-weight:700}
+.ta-figure .ta-red{color:var(--ta-red)}
+.ta-figure .ta-blue{color:var(--ta-blue)}
+.ta-figure .ta-num{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;white-space:nowrap;letter-spacing:-.035em}
+.ta-figure a{color:var(--ta-red);text-underline-offset:.21em}
+.ta-figure details{font-size:.93rem;color:var(--ta-ink);border-top:1px solid var(--ta-line);margin:1.2em 0 0}
+.ta-figure summary{padding:.65em .3em;cursor:pointer;color:var(--ta-blue);font-weight:700;min-height:44px}
+.ta-figure :focus-visible{outline:3px solid var(--ta-red);outline-offset:2px}
+.ta-figure table{display:table;width:100%;table-layout:fixed;border-collapse:collapse;font-size:.91rem;margin:.6em 0 1em}
+.ta-figure caption{text-align:left;padding-bottom:.6em;font-weight:700}
+.ta-figure th,.ta-figure td{border:0;border-bottom:1px solid var(--ta-line);padding:.58em .45em;
+  text-align:left;vertical-align:top;background:none;line-height:1.5}
+.ta-figure thead th{background:var(--ta-wash)}
+.ta-figure tbody th{font-weight:500}
+.ta-figure .ta-table-num{text-align:right}
+.ta-figure .ta-block{margin-top:1em;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-figure .ta-between{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15em .8em}
+.ta-line,.ta-interval,.ta-file{display:grid;align-items:center;column-gap:1em;min-height:2.6em;
+  grid-template-columns:12em minmax(0,1fr) 4.3em}
+.ta-line>:last-child,.ta-file>:last-child,.ta-interval>:last-child{text-align:right}
+.ta-figure .ta-scale{display:flex;justify-content:space-between;margin:.15em 0 .6em}
+.ta-track,.ta-strip{display:block;position:relative;color:var(--ta-blue);height:1.85em}
+.ta-track:before{content:"";position:absolute;inset:50% 0 auto;border-top:1px solid var(--ta-line)}
+.ta-track i,.ta-strip i,.ta-stack i {display:block;position:absolute}
+.ta-track .ta-band{inset-block:0;border-inline:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-track .ta-child{border-color:var(--ta-red);border-inline-style:dashed;background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-dot{width:.72em;height:.72em;left:var(--x);top:50%;transform:translate(-50%,-50%);border-radius:50%;background:currentColor;border:2px solid currentColor}
+.ta-interval .ta-track{background:linear-gradient(to right,var(--ta-line) 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--ta-line)}
+.ta-track .ta-ci{top:50%;height:.65em;transform:translateY(-50%);border-inline:2px solid}
+.ta-ci:before{content:"";position:absolute;top:50%;left:-2px;right:-2px;border-top:2px solid;transform:translateY(-50%)}
+.ta-subject .ta-track,.ta-subject{color:var(--ta-red);font-weight:700}
+.ta-subject .ta-dot,.ta-control .ta-dot{border-radius:0;transform:translate(-50%,-50%) rotate(45deg)}
+.ta-control .ta-dot{color:var(--ta-red)}
+.ta-figure .ta-key{display:flex;gap:.4em 1.4em;flex-wrap:wrap;margin-bottom:1.2em;font-size:.91rem}
+.ta-key span{display:inline-flex;align-items:center;gap:.55em}
+.ta-key span:before{content:"";display:inline-block;width:1.4em;height:.85em;
+  border:1px solid var(--ta-blue);background:var(--ta-faint)}
+.ta-key .ta-hatch:before{border:1px dashed var(--ta-red);background:repeating-linear-gradient(120deg,transparent 0 4px,var(--ta-rust) 4px 7px)}
+.ta-figure .ta-flow{display:flex;gap:1.4em;align-items:start;margin:.8em 0}
+.ta-flow div{flex:1;position:relative}
+.ta-flow div+div:before{content:"›";position:absolute;left:-.85em;top:0;font-size:1.15em;color:var(--ta-muted)}
+.ta-flow b{display:block;font-size:1.38rem;color:var(--ta-blue);line-height:1.25}
+.ta-flow small{display:block;margin-top:.25em}
+.ta-stack,.ta-strip{height:.68em;background:var(--ta-wash)}
+.ta-stack{display:flex;position:relative;height:1.65em;margin:.9em 0}
+.ta-stack i{position:static;border-right:2px solid var(--ta-paper)}
+.ta-stack .ta-hf,.ta-strip i,.ta-figure .ta-hf .ta-strip i{background:var(--ta-blue)}
+.ta-stack .ta-voice,.ta-voice .ta-strip i{background:var(--ta-red)}
+.ta-stack .ta-other{background:repeating-linear-gradient(120deg,var(--ta-muted) 0 1px,transparent 1px 5px)}
+.ta-strip i{height:100%;left:0;top:0}
+.ta-file{grid-template-columns:minmax(13em,1fr) minmax(4em,.9fr) 4em;font-size:.92rem;padding:.4em 0;border-bottom:1px solid var(--ta-line);line-height:1.45}
+.ta-file .ta-strip{height:.47em}
+.ta-other .ta-strip i{background:var(--ta-muted)}
+.ta-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
+.ta-groups b{display:block;margin:.15em 0;font-size:1.28rem}
+.ta-groups small{display:block}
+.ta-figure .ta-warning,.ta-limit{padding:.78em 1em;background:var(--ta-wash);border-left:4px solid var(--ta-red);color:var(--ta-ink);margin:.85em 0}
+.ta-limit strong,.ta-warning strong{color:var(--ta-red)}
+.ta-figure .ta-interval{grid-template-columns:11.3em minmax(0,1fr) 11.5em;margin-top:.32em}
+.ta-interval small{display:block;font-weight:400}
+.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{grid-column:2;text-align:left}
+.ta-figure .ta-missing{color:var(--ta-muted);font-size:.91rem;font-weight:400}
+.ta-figure .ta-cost{margin:1em 0}
+.ta-cost .ta-strip{height:.95em;margin-top:.4em}
+.ta-figure .ta-ref{margin-top:1.6em;border-top:2px dashed var(--ta-red);padding-top:.85em}
+.ta-ref .ta-strip i{border:2px solid var(--ta-red);background:repeating-linear-gradient(120deg,var(--ta-red) 0 2px,transparent 2px 6px)}
+.ta-figure .ta-big{font-size:clamp(1.55rem,4.5cqi,2.1rem);font-weight:700;line-height:1.3;color:var(--ta-blue)}
+.ta-figure .ta-events{padding:0;list-style:none;margin:0}
+.ta-events li{display:grid;grid-template-columns:9em 1fr;gap:1.55em;position:relative}
+.ta-events .ta-date{font-weight:600;font-size:.96rem;padding-top:.05em}
+.ta-when{padding:0 0 1.3em 1.5em;border-left:1px solid var(--ta-blue);position:relative}
+.ta-when:before{content:"";position:absolute;top:.48em;left:-.35em;width:.62em;height:.62em;background:var(--ta-blue);border-radius:50%}
+.ta-events .ta-reply .ta-when:before{background:var(--ta-paper);border:2px solid var(--ta-red);border-radius:0;transform:rotate(45deg);box-sizing:border-box}
+.ta-events .ta-reply .ta-date{color:var(--ta-red)}
+.ta-when small{display:block}
+.ta-when b{font-size:1.06em}
+.ta-figure .ta-grade{display:grid;grid-template-columns:9em 1fr;gap:1.1em;align-items:baseline;padding:1em 0;border-top:1px solid var(--ta-line)}
+.ta-badge{display:inline-flex;gap:.45em;align-items:center;width:fit-content;padding:.13em .64em;
+  font:700 .9rem/1.65 "Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;white-space:nowrap;
+  border:1px solid currentColor;border-radius:3px;color:var(--ta-blue);vertical-align:baseline}
+.ta-badge:before{content:"";height:.6em;width:.6em;background:currentColor;border-radius:50%}
+.ta-badge[data-grade=strong]:before{border-radius:0;transform:rotate(45deg)}
+.ta-badge[data-grade=suggestive]{color:var(--ta-red)}
+.ta-badge[data-grade=suggestive]:before{clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}
+.ta-badge[data-grade=absent],.ta-badge[data-grade=unknown]{color:var(--ta-muted)}
+.ta-badge[data-grade=absent]:before{background:none;border:1.5px solid currentColor}
+.ta-badge[data-grade=unknown]{border-style:dashed}
+.ta-badge[data-grade=unknown]:before{border-radius:0;height:2px}
+@container ta (max-width:43rem){
+  .ta-interval,.ta-figure .ta-interval,.ta-line,.ta-file{grid-template-columns:minmax(0,1fr) auto;gap:.1em .6em;padding:.38em 0}
+  .ta-line .ta-track,.ta-file .ta-strip,.ta-interval .ta-track,.ta-figure .ta-interval .ta-scale,.ta-figure .ta-line .ta-scale{
+    grid-column:1/-1;grid-row:2}
+  .ta-figure .ta-line .ta-scale,.ta-figure .ta-interval .ta-scale{margin:0}
+  .ta-line,.ta-figure .ta-interval{min-height:0}
+  .ta-figure .ta-interval{grid-template-columns:1fr auto}
+  .ta-interval .ta-missing:empty{display:none}
+  .ta-file{gap:.45em}
+  .ta-groups{grid-template-columns:1fr;gap:.7em}
+  .ta-groups b{display:inline;margin-left:.4em;font-size:1.05em}
+  .ta-events li,.ta-figure .ta-grade{grid-template-columns:1fr;gap:.3em}
+  .ta-events .ta-date{padding-left:1.3em}
+  .ta-events .ta-when{margin-left:.4em;padding-left:.85em}
+  .ta-figure th,.ta-figure td{padding:.45em .26em}
+  .ta-figure .ta-flow{gap:1em}
+  .ta-flow div+div:before{left:-.66em}
+}
+@media(forced-colors:active){
+  .ta-figure .ta-dot,.ta-figure .ta-strip i,.ta-figure .ta-stack i,.ta-figure .ta-when:before{background:CanvasText}
+  .ta-figure .ta-band{border:1px solid CanvasText}
+  .ta-figure .ta-child{border-style:dashed}
+}
+@media print{
+  .ta-figure,.ta-badge,.ta-limit{--ta-ink:#111;--ta-paper:white;--ta-muted:#333;--ta-blue:#164554;--ta-red:#762908;
+    --ta-line:#bbb;--ta-wash:#f6f6f6;--ta-rust:#eee;--ta-faint:#ddd;print-color-adjust:exact}
+  .ta-figure{font-size:10pt;container-type:normal}
+  .ta-figure figcaption,.ta-figure .ta-sub{break-after:avoid}
+  .ta-figure tr,.ta-figure .ta-line,.ta-figure .ta-file,.ta-cost,.ta-interval,.ta-events li,.ta-grade,.ta-limit,.ta-panel{break-inside:avoid}
+  .ta-figure summary{display:none}
+  .ta-figure details:not([open])::details-content{display:block;content-visibility:visible}
+  .ta-figure details,.ta-figure details>*:not(summary){display:block}
+  .ta-figure details table{display:table}
+  .ta-figure .ta-repeat{display:none}
+}
+.ta-interval .ta-scale{position:relative;height:1.5em}
+.ta-interval .ta-scale span{position:absolute;transform:translateX(-50%)}
+.ta-interval .ta-scale span:first-child{left:0;transform:none}
+.ta-interval .ta-scale span:nth-child(2){left:25%}
+.ta-interval .ta-scale span:nth-child(3){left:50%}
+.ta-interval .ta-scale span:nth-child(4){left:75%}
+.ta-interval .ta-scale span:last-child{right:0;transform:none}
+.ta-figure .ta-line .ta-scale{font-size:.86rem}
+.ta-figure .ta-panel>.ta-between strong{font-size:1.12em}
+.ta-figure .ta-interval .ta-track{min-width:0}
+.ta-figure .ta-interval small{white-space:nowrap}
+@container ta (max-width:23rem){
+ .ta-figure .ta-interval{font-size:.92rem}
+ .ta-figure .ta-interval small{font-size:.83rem}
+}
+</style></head>
+<body><main><figure class="ta-figure ta-provenance" lang="zh-Hant-TW">
+<figcaption><span class="ta-kicker">程式來源　／　Python</span>
+<strong class="ta-title">哪些檔案看得出開源專案的痕跡？</strong><p>這個版本有 26 個非空 Python 檔，共 5,322 個非空行。依檔案可辨認的來源分組，再加總各組行數（含註解）。</p></figcaption>
+<div aria-hidden="true" class="ta-stack"><i class="ta-hf" style="width:14.468245%"></i><i class="ta-voice" style="width:22.547914%"></i><i class="ta-other" style="width:62.983841%"></i></div><div class="ta-groups"><div>Hugging Face 範例衍生 <b>14.5%</b><small>1 檔 · 770 行</small></div><div>VoiceStreamAI 衍生 <b>22.5%</b><small>13 檔 · 1,200 行</small></div><div>未找到上游 <b>63.0%</b><small>12 檔 · 3,352 行</small></div></div><p class="ta-note">同名比對的 12 檔加上沿用語言代碼表的 utils.py，共 13 檔歸入 VoiceStreamAI。混合改寫的檔案整份歸類。這些比例不能換算為複製行數、原創程度或開發工時。</p><div class="ta-sub">逐檔比對與授權標示</div><p class="ta-note">線條越長，非空行的排列越相似。1 代表比對後完全相同。串流檔名省略 api/stt_streaming/src/。</p><div class="ta-sub">Hugging Face 範例衍生</div><p class="ta-note">保留 Apache-2.0 標頭，未見修改聲明。</p><div class="ta-file ta-hf"><span>train_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:68.90000%"></i></span><span class="ta-num">0.689</span></div><div class="ta-sub">VoiceStreamAI 衍生</div><p class="ta-note">專案內未找到上游的 MIT 授權文字或著作權人姓名。</p><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategy_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategy_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>vad/vad_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:100.00000%"></i></span><span class="ta-num">1.000</span></div><div class="ta-file ta-voice"><span>audio_utils.py</span><span class="ta-strip" aria-hidden="true"><i style="width:88.90000%"></i></span><span class="ta-num">0.889</span></div><div class="ta-file ta-voice"><span>vad/pyannote_vad.py</span><span class="ta-strip" aria-hidden="true"><i style="width:88.50000%"></i></span><span class="ta-num">0.885</span></div><div class="ta-file ta-voice"><span>asr/asr_interface.py</span><span class="ta-strip" aria-hidden="true"><i style="width:76.20000%"></i></span><span class="ta-num">0.762</span></div><div class="ta-file ta-voice"><span>client.py</span><span class="ta-strip" aria-hidden="true"><i style="width:63.90000%"></i></span><span class="ta-num">0.639</span></div><div class="ta-file ta-voice"><span>buffering_strategy/buffering_strategies.py</span><span class="ta-strip" aria-hidden="true"><i style="width:53.30000%"></i></span><span class="ta-num">0.533</span></div><div class="ta-file ta-voice"><span>utils.py</span><span class="ta-strip" aria-hidden="true"><i style="width:51.90000%"></i></span><span class="ta-num">0.519</span></div><div class="ta-file ta-voice"><span>vad/vad_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:50.90000%"></i></span><span class="ta-num">0.509</span></div><div class="ta-file ta-voice"><span>asr/asr_factory.py</span><span class="ta-strip" aria-hidden="true"><i style="width:33.30000%"></i></span><span class="ta-num">0.333</span></div><div class="ta-file ta-voice"><span>main.py</span><span class="ta-strip" aria-hidden="true"><i style="width:32.20000%"></i></span><span class="ta-num">0.322</span></div><div class="ta-file ta-voice"><span>asr/faster_whisper_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:10.20000%"></i></span><span class="ta-num">0.102</span></div><div class="ta-sub">未找到上游</div><p class="ta-note">未找到可歸屬的上游檔案，無從比對聲明。</p><div class="ta-file ta-other"><span>vad/simple_vad.py</span><span class="ta-strip" aria-hidden="true"><i style="width:29.20000%"></i></span><span class="ta-num">0.292</span></div><div class="ta-file ta-other"><span>api/auth_shared.py</span><span class="ta-strip" aria-hidden="true"><i style="width:8.20000%"></i></span><span class="ta-num">0.082</span></div><div class="ta-file ta-other"><span>api/punctuation.py</span><span class="ta-strip" aria-hidden="true"><i style="width:6.70000%"></i></span><span class="ta-num">0.067</span></div><div class="ta-file ta-other"><span>api/repetition.py</span><span class="ta-strip" aria-hidden="true"><i style="width:6.00000%"></i></span><span class="ta-num">0.060</span></div><div class="ta-file ta-other"><span>cer.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.50000%"></i></span><span class="ta-num">0.055</span></div><div class="ta-file ta-other"><span>api/app.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.00000%"></i></span><span class="ta-num">0.050</span></div><div class="ta-file ta-other"><span>evaluate_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:5.00000%"></i></span><span class="ta-num">0.050</span></div><div class="ta-file ta-other"><span>api/auth_api.py</span><span class="ta-strip" aria-hidden="true"><i style="width:4.70000%"></i></span><span class="ta-num">0.047</span></div><div class="ta-file ta-other"><span>api/streaming_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:4.50000%"></i></span><span class="ta-num">0.045</span></div><div class="ta-file ta-other"><span>api/file_asr.py</span><span class="ta-strip" aria-hidden="true"><i style="width:3.40000%"></i></span><span class="ta-num">0.034</span></div><div class="ta-file ta-other"><span>api/build.py</span><span class="ta-strip" aria-hidden="true"><i style="width:2.50000%"></i></span><span class="ta-num">0.025</span></div><div class="ta-file ta-other"><span>api/config.py</span><span></span><span class="ta-num">未量測</span></div><p class="ta-note">訓練腳本另按詞元比對，相似度為 0.875，上游範例有 98.9% 的詞元依序保留。兩者分母不同。</p><p class="ta-note">串流模組取上游歷史版本的最佳匹配。faster_whisper_asr.py 只沿用類別名與介面，內容已重寫。未找到上游的檔案也列出與 VoiceStreamAI 的比對值。授權標示僅列查核所見。</p><details class="ta-repeat"><summary>查看完整路徑、行數和相似度</summary><table><caption>依整份檔案歸類</caption><thead><tr><th scope="col">推定來源</th><th scope="col">規模</th><th scope="col">授權標示</th></tr></thead><tbody><tr><th scope="row">Hugging Face 範例衍生</th><td>1 檔，770 行<br>14.5%</td><td>保留 Apache-2.0 標頭，未見修改聲明。</td></tr>
+<tr><th scope="row">VoiceStreamAI 衍生</th><td>13 檔，1,200 行<br>22.5%</td><td>專案內未找到上游的 MIT 授權文字或著作權人姓名。</td></tr>
+<tr><th scope="row">未找到上游</th><td>12 檔，3,352 行<br>63.0%</td><td>未找到可歸屬的上游檔案，無從比對聲明。</td></tr>
+</tbody></table><table><caption>Python 非空檔案</caption><colgroup><col style="width:42%"><col style="width:24%"><col style="width:14%"><col style="width:20%"></colgroup><thead><tr><th scope="col">檔案</th><th scope="col">歸類</th><th scope="col">行數</th><th scope="col">行相似度</th></tr></thead><tbody><tr><th scope="row">train_asr.py</th><td>Hugging Face 範例衍生</td><td>770</td><td>0.689</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategy_factory.py</th><td>VoiceStreamAI 衍生</td><td>32</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategy_interface.py</th><td>VoiceStreamAI 衍生</td><td>24</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/vad_interface.py</th><td>VoiceStreamAI 衍生</td><td>13</td><td>1.000</td></tr>
+<tr><th scope="row">api/stt_streaming/src/audio_utils.py</th><td>VoiceStreamAI 衍生</td><td>22</td><td>0.889</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/pyannote_vad.py</th><td>VoiceStreamAI 衍生</td><td>51</td><td>0.885</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/asr_interface.py</th><td>VoiceStreamAI 衍生</td><td>13</td><td>0.762</td></tr>
+<tr><th scope="row">api/stt_streaming/src/client.py</th><td>VoiceStreamAI 衍生</td><td>74</td><td>0.639</td></tr>
+<tr><th scope="row">api/stt_streaming/src/buffering_strategy/buffering_strategies.py</th><td>VoiceStreamAI 衍生</td><td>158</td><td>0.533</td></tr>
+<tr><th scope="row">api/stt_streaming/src/utils.py</th><td>VoiceStreamAI 衍生</td><td>265</td><td>0.519</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/vad_factory.py</th><td>VoiceStreamAI 衍生</td><td>36</td><td>0.509</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/asr_factory.py</th><td>VoiceStreamAI 衍生</td><td>25</td><td>0.333</td></tr>
+<tr><th scope="row">api/stt_streaming/src/main.py</th><td>VoiceStreamAI 衍生</td><td>222</td><td>0.322</td></tr>
+<tr><th scope="row">api/stt_streaming/src/asr/faster_whisper_asr.py</th><td>VoiceStreamAI 衍生</td><td>265</td><td>0.102</td></tr>
+<tr><th scope="row">api/stt_streaming/src/vad/simple_vad.py</th><td>未找到上游</td><td>35</td><td>0.292</td></tr>
+<tr><th scope="row">api/auth_shared.py</th><td>未找到上游</td><td>45</td><td>0.082</td></tr>
+<tr><th scope="row">api/punctuation.py</th><td>未找到上游</td><td>173</td><td>0.067</td></tr>
+<tr><th scope="row">api/repetition.py</th><td>未找到上游</td><td>94</td><td>0.060</td></tr>
+<tr><th scope="row">cer.py</th><td>未找到上游</td><td>283</td><td>0.055</td></tr>
+<tr><th scope="row">api/app.py</th><td>未找到上游</td><td>91</td><td>0.050</td></tr>
+<tr><th scope="row">evaluate_asr.py</th><td>未找到上游</td><td>333</td><td>0.050</td></tr>
+<tr><th scope="row">api/auth_api.py</th><td>未找到上游</td><td>275</td><td>0.047</td></tr>
+<tr><th scope="row">api/streaming_asr.py</th><td>未找到上游</td><td>473</td><td>0.045</td></tr>
+<tr><th scope="row">api/file_asr.py</th><td>未找到上游</td><td>738</td><td>0.034</td></tr>
+<tr><th scope="row">api/build.py</th><td>未找到上游</td><td>801</td><td>0.025</td></tr>
+<tr><th scope="row">api/config.py</th><td>未找到上游</td><td>11</td><td>未量測</td></tr>
+</tbody></table></details>
+<p class="ta-source">資料來源　程式來源查核、相似度量測及原始專案 c4b2c27。</p>
+</figure></main></body></html>

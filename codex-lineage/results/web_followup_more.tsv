@@ -1,0 +1,49 @@
+group	query	url
+2	site:huggingface.co/models "Models" "whisper-large-v2" "Most downloads" "BELLE" "Breeze"	https://huggingface.co/models?other=whisper&p=17&sort=downloads
+2	site:huggingface.co/models "Models" "whisper-large-v2" "Most downloads" "BELLE" "Breeze"	https://huggingface.co/models?other=whisper&p=65&sort=downloads
+3	site:huggingface.co "whisper-large-v2" "臺灣" CTranslate2 Taigi Taiwanese Hokkien "zh-TW" -breeze -adi-gov-tw	https://huggingface.co/Maxkuo/Qwen3-ASR-0.6B-zh-TW/blob/main/README.md
+3	site:huggingface.co "whisper-large-v2" "臺灣" CTranslate2 Taigi Taiwanese Hokkien "zh-TW" -breeze -adi-gov-tw	https://huggingface.co/Maxkuo/Qwen3-ASR-0.6B-zh-TW
+3	site:huggingface.co "whisper-large-v2" "臺灣" CTranslate2 Taigi Taiwanese Hokkien "zh-TW" -breeze -adi-gov-tw	https://huggingface.co/Maxkuo/Qwen3-ASR-1.7B-zh-TW
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/README.md
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr?library=peft
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/sandy1990418/whisper-large-v3-turbo-zh-tw/discussions/1
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/johnnycpu/taiwan-tongues-welfare-asr-lora
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/AImpower/StutteredSpeechASR?hardware=rx-6750-xt
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/jshrdt/lowhipa-large-cv
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/jshrdt/lowhipa-large-comb
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/bearbearyu1223/whisper-large-peft-lora-zh_TW-v0.1
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/shooding/taiwan-breeze-asr-26/commit/4fa41c69d0df5ff82a9b38851908ce4123ddc8df
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/VocaLink/vocalink-whisper-atypical-zh-tw-v1
+4	site:huggingface.co "whisper-large-v2" 台語 閩南語 客家語 "LoRA" Gordon119	https://huggingface.co/bearbearyu1223/whisper-large-peft-lora-zh_TW-v0.2
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/ouob
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/ouob/models
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/models?p=47&search=whisper-large-v2&sort=trending
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/models?license=license%3Acc-by-nc-4.0&p=10&sort=downloads
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/models?p=46&search=whisper-large-v2&sort=trending
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/models?other=base_model%3Afinetune%3Aopenai%2Fwhisper-large-v2&p=8&sort=trending
+5	site:huggingface.co "whisper-large-v2" "taiwanese-hakka" "CT2" ouob 李鴻欣	https://huggingface.co/models?p=4&search=whisper&sort=downloads
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/8e6a5aa1f72cf8693b254d6dcb334ad67d080964/README.md
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/main/README.md?code=true
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=a800-80gb
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/db254cb22ee5363ba41009659cea6e30be8a52f7/README.md
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blame/6621bf8f42db0653aefddf9640be41484a4ba5fa/README.md
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25?hardware=radeon-860m-32gb
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/4ae75562bebaee99813e2a9ca7b1cb8da165008f/README.md?code=true
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/8e6a5aa1f72cf8693b254d6dcb334ad67d080964/README.md?code=true
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/commit/4ae75562bebaee99813e2a9ca7b1cb8da165008f
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/168express/Breeze-ASR-25
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/5542f59dc4f8780f31509fff816ede5cfcc53565/README.md
+6	site:huggingface.co "Whisper" "zh-TW" "Taiwanese Mandarin" fine-tuned "whisper-large-v2" -Breeze-ASR-25 -large-v3	https://huggingface.co/MediaTek-Research/Breeze-ASR-25/blob/317604eb1e37ee5f87e0470bec0aafde395cd9ae/README.md?code=true
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/blob/main/README.md
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/alex4lin/whisper-large-v2-ggml-q4_0
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/shooding/taiwan-breeze-asr-26
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/doggy8088/Breeze-ASR-26-GGML
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-4bit
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/MediaTek-Research/Breeze-ASR-26
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/blob/main/README.md
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-8bit?library=mlx
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX-4bit?library=mlx
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/doggy8088/Breeze-ASR-26-MLX
+8	site:huggingface.co "whisper-large-v2" "Taiwanese" "Hokkien" -breeze -large-v3 -tongues formosan taiwanese speech	https://huggingface.co/litert-community/Breeze-ASR-26-LiteRT

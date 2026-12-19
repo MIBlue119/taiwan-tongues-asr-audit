@@ -1,0 +1,87 @@
+lead	source	first_sha256	dates_as_displayed
+Speech-AI-Research-Center/Breeze-ASR-26	https://huggingface.co/Speech-AI-Research-Center/Breeze-ASR-26/blob/main/training_args.bin	404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5	
+Speech-AI-Research-Center/Breeze-ASR-26	https://huggingface.co/Speech-AI-Research-Center/Breeze-ASR-26/commit/0df08d2d538cb0c1f8b863436edb5f9801a4a3dc		
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/tree/b674127b275a5da8e546b2224c5615bf066c95f5		
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/commits/f6cd40d23ab3429a8906dc3a78bc5e33f7d3613a		Aug 21, 2023|Aug 15, 2023|Aug 14, 2023|Aug 5, 2023|Aug 4, 2023
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/commit/1d81fb5ea9f5a0aa2fb11b5c33910be8126c8be3	46815212c03bee9064490ba29b680d3ae59dd90316317867375af9b83490c64c	Aug 14, 2023
+thomas0104/whisper-large-v2-nan-tw-only-char	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/commit/9a1e0528318d9f7435b54536ea88f42ed647793e	4ef4e1637cc218a82689705eefba3dfb4c61dd4754c6462e1492eb4c9dee2738	May 25, 2023
+thomas0104/whisper-large-v2-nan-tw-only-char	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/commit/1c4c9b77904d4ee4b654aecca5d3e6fc748f005e	7ce5d412286fe735ff8f7b3d21595df7236d692a4a1344ecdd9d9188e7f0ce3d	May 27, 2023
+EricChang/openai-whisper-large-v2-Lora	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora/commit/bc4e828756f2720df59d43244fbc2d83aa0953b1	57a1ba2a82c093cabff2541409ae778c97145378b9ddfa722763cb1cb8f9020b	Oct 30, 2024
+XA9/faster-whisper-large-v2-zh-TW-int8	https://huggingface.co/XA9/faster-whisper-large-v2-zh-TW-int8/blob/main/model.bin	9181a073ede0977028da565db98cd137932138b8f36a51e2d08477f1d8359dcc	
+Systran/faster-whisper-large-v2	https://huggingface.co/Systran/faster-whisper-large-v2/blob/fecb99cc227a240ccd295d99b6c9026e7a179508/model.bin	bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a	
+Systran/faster-whisper-large-v2	https://huggingface.co/Systran/faster-whisper-large-v2/commits/fecb99cc227a240ccd295d99b6c9026e7a179508		Mar 30, 2023|Mar 23, 2023|Mar 23, 2023
+Systran/faster-whisper-large-v2	https://huggingface.co/Systran/faster-whisper-large-v2/blob/main/.gitattributes		
+BELLE-2/Belle-whisper-large-v2-zh	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/commits/b6e71166a361b2c26b67bda2ff2e432cc2607ce9/README.md		Dec 26, 2023|Dec 20, 2023|Dec 19, 2023
+simonl0909/whisper-large-v2-cantonese	https://huggingface.co/simonl0909/whisper-large-v2-cantonese/commits/76bc70c684e6af820a71f59fc81771ccbc5a838f		Dec 11, 2022
+simonl0909/whisper-large-v2-cantonese	https://huggingface.co/simonl0909/whisper-large-v2-cantonese/blame/refs%2Fpr%2F2/model.safetensors	e30e03aaf9c85c0f5500ecf62e20f1347781b762ec16420049c0a466ee7c2e16	
+SoybeanMilk/faster-whisper-Breeze-ASR-25	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/commits/dd0b240ce7eb837b6d91dc71aff5b66f8a49071e		Jun 20, 2025|Jun 20, 2025|Jun 20, 2025|Jun 19, 2025|Jun 19, 2025
+SoybeanMilk/faster-whisper-Breeze-ASR-25	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/tree/5199b2b3ab76b24ef7f1e769e8d2dbd5dfeed4e6		
+SoybeanMilk/faster-whisper-Breeze-ASR-25	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/blob/dd0b240ce7eb837b6d91dc71aff5b66f8a49071e/.gitattributes		
+WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/blob/main/model.bin	2717d6523ece56561eac975d080e3d8d9e42dfb857de77f4c4a9c26069e48fce	
+WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/commits/main		
+WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/commit/906050b4c56a44c1d3f16013eda50870d8382170	2717d6523ece56561eac975d080e3d8d9e42dfb857de77f4c4a9c26069e48fce	
+WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/commit/8e7a79040229543c504b6275e984fff6bd75a5aa		
+WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/blob/main/.gitattributes		
+SoybeanMilk/faster-whisper-Breeze-ASR-26	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/commit/64c367d28ea1e5ae4e8a1be2ad397e99ecf40aed	9c4b0ef7b12fb0055ad313deb891dc6d1532cbd65145f3054557818d67b86aaf	
+paulpengtw/faster-whisper-Breeze-ASR-26	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/blob/main/model.bin	9c4b0ef7b12fb0055ad313deb891dc6d1532cbd65145f3054557818d67b86aaf	
+paulpengtw/faster-whisper-Breeze-ASR-26	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/commit/57652563066887d96898cce3f57e1d5bf61b8960	9c4b0ef7b12fb0055ad313deb891dc6d1532cbd65145f3054557818d67b86aaf	
+shooding/taiwan-breeze-asr-26	https://huggingface.co/shooding/taiwan-breeze-asr-26/commits/main		
+shooding/taiwan-breeze-asr-26	https://huggingface.co/shooding/taiwan-breeze-asr-26/commit/4fa41c69d0df5ff82a9b38851908ce4123ddc8df	a563e6cedcbb2c0b4940b50372be7ef5bc6f167abcc7491b8d3a5184a02a1008	
+shooding/taiwan-breeze-asr-26	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/.gitattributes		
+EricChang	https://huggingface.co/EricChang/Taiwanese-Whisper		
+EricChang	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora		
+EricChang	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora/commit/bc4e828756f2720df59d43244fbc2d83aa0953b1		
+Jobaula	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice?hardware=h200		
+Jobaula	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/tree/main		
+formospeech	https://huggingface.co/formospeech/whisper-small-formosan-all		
+formospeech	https://huggingface.co/formospeech/whisper-large-v3-formosan-iso-prompt		
+formospeech	https://huggingface.co/formospeech/whisper-large-v2-formosan-lang-tokens		
+formospeech	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka?hardware=apple-macbook-neo		
+formospeech	https://huggingface.co/formospeech/whisper-large-v3-formosan-iso-prompt?library=transformers		
+formospeech	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka?hardware=apple-m4-pro-64gb		
+formospeech	https://huggingface.co/formospeech/whisper-large-v2-taiwanese-hakka-v1		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/config.json		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/preprocessor_config.json		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese?library=transformers		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-local-hokkien_v1		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/tree/main		
+shaobai880824	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/model-00001-of-00002.safetensors		
+WANGTINGTING	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2/tree/main		
+WANGTINGTING	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW		
+WANGTINGTING	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2		
+thomas0104	https://huggingface.co/thomas0104/whisper_large_v2_nan_tw		
+thomas0104	https://huggingface.co/thomas0104/whisper-medium-nan-tw-only-char?library=transformers		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char?library=transformers		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/blob/9a1e0528318d9f7435b54536ea88f42ed647793e/README.md		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/commit/f3c836b6e932d5c135cf3e19588deef7ddbb654d		Mar 1, 2023
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/tree/36501bfab742efc65bb09a2f1e06dfe106fcc914		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/blob/refs%2Fpr%2F1/label.txt		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/tree/9a1e0528318d9f7435b54536ea88f42ed647793e		
+thomas0104	https://huggingface.co/thomas0104/whisper-large-v2-nan-tw-only-char/commit/1c4c9b77904d4ee4b654aecca5d3e6fc748f005e		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-large-v3-turbo-common_voice_19_0-zh-TW		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-medium-tw		
+JacobLinCool	https://huggingface.co/JacobLinCool/TEA-ASR-1		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-small-tw2		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-large-v3-turbo-common_voice_19_0-zh-TW?hardware=apple-m1-8gb		
+JacobLinCool	https://huggingface.co/JacobLinCool/TEA-ASR-1.1		
+JacobLinCool	https://huggingface.co/JacobLinCool/TEA-ASR-1.1?hardware=rtx-5070-ti		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-large-v3-turbo-zh-TW-clean-1-merged		
+JacobLinCool	https://huggingface.co/JacobLinCool/whisper-large-v3-turbo-zh-TW-clean-1		
+JacobLinCool	https://huggingface.co/JacobLinCool/TEA-ASR-1.1-mini?library=transformers		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/blame/main/README.md		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/tree/main		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/commit/64c367d28ea1e5ae4e8a1be2ad397e99ecf40aed		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/tree/main		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/Breeze-ASR-25-quantized.w4a16		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/blob/main/preprocessor_config.json		
+SoybeanMilk	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/blob/dd0b240ce7eb837b6d91dc71aff5b66f8a49071e/REAME_ZH.md		
+ouob	https://huggingface.co/ouob/models		
+ouob	https://huggingface.co/ouob/whisper-base-hi		
+ouob	https://huggingface.co/ouob/whisper-hakka-t1/blob/a203a0643130bda36337f86f7f3260506de5373d/pytorch_model.bin	2bd22f991ae05c98945b3db92c7a91284177e502096f7b9602251e13933504e0	
+XA9	https://huggingface.co/XA9/faster-whisper-large-v2-zh-TW-int8/blob/main/model.bin	9181a073ede0977028da565db98cd137932138b8f36a51e2d08477f1d8359dcc	
+XA9	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-2-int8/tree/main		
+XA9	https://huggingface.co/XA9/faster-whisper-large-v2-zh-TW		
+XA9	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-2-int8?library=transformers		
+XA9	https://huggingface.co/XA9/faster-whisper-large-v2-zh-TW-int8/tree/main		

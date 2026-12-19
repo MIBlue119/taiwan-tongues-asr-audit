@@ -1,0 +1,85 @@
+{
+  "events": [
+    {
+      "date": "2025-10-01",
+      "category": "模型",
+      "title": "數產署上傳兩份 v1.0 權重",
+      "detail": "可微調版與推論版都有提交紀錄。上傳日無法確定訓練何時完成。",
+      "source": "Hugging Face · 75bad7d、d7f1af1",
+      "type": "record"
+    },
+    {
+      "date": "2025-10-02",
+      "category": "程式",
+      "title": "GitHub 首次上傳程式",
+      "detail": "這次提交一次放入 60 個檔案。公開歷史無法還原此前的開發過程。",
+      "source": "GitHub · 506bc68",
+      "type": "record"
+    },
+    {
+      "date": "2025-10-03",
+      "category": "語料",
+      "title": "舊資料卡稱為「預訓練資料」",
+      "detail": "國語資料卡將這批語料描述為專案所用的預訓練資料。當天程式專案的授權也改為 TRAIL v0.1。",
+      "source": "國語資料卡 · d1af4532 ／ GitHub · 8c08892",
+      "type": "record"
+    },
+    {
+      "date": "2025-11-28",
+      "category": "模型",
+      "title": "Breeze-ASR-26 公開",
+      "detail": "MediaTek Research 的公開模型庫晚了 58 天建立。時間先後無法排除更早的非公開版本。",
+      "source": "Hugging Face · MediaTek-Research/Breeze-ASR-26",
+      "type": "record"
+    },
+    {
+      "date": "2026-07-11",
+      "category": "模型",
+      "title": "模型卡補列 Whisper large-v2",
+      "detail": "這次改版首次寫明基底，並刪去配合對應語料庫進行預訓練與微調的說法。",
+      "source": "數產署模型卡版本紀錄",
+      "type": "record"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "語料",
+      "title": "數產署稱接獲反映後下架",
+      "detail": "回函將下架列在 12 月 3 日。國語資料庫同日有移除 zh-CN 樣本及更新來源說明的紀錄。",
+      "source": "數產署回函 ／ 國語資料卡 · 48583f38",
+      "type": "reply"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "語料",
+      "title": "國語資料庫撤下檔案，只留說明",
+      "detail": "當天先改採 CC0-1.0 並補列來源，稍後的版本只剩說明檔。GitHub 也將「開源語料」改稱「示範語料」。",
+      "source": "國語資料庫 · e61243d5、768210de ／ GitHub · db8ab04",
+      "type": "record"
+    },
+    {
+      "date": "2026-12-05",
+      "end": "2026-12-06",
+      "category": "語料",
+      "title": "示範語料重新上架",
+      "detail": "數產署稱 5 日重新上架，版本紀錄延續到 6 日。新版資料卡稱模型另用其他資料集訓練。",
+      "source": "數產署回函 ／ 國語資料庫 · 4f156087 起",
+      "type": "record"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "授權",
+      "title": "程式與模型改採 Apache-2.0",
+      "detail": "GitHub 的 LICENSE 取代原有的 TRAIL v0.1，兩份模型卡同步改標。示範語料另採 CC0-1.0。",
+      "source": "GitHub · ca21271 ／ 數產署模型卡",
+      "type": "record"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "經費",
+      "title": "數產署說明 3,000 萬元分包內容",
+      "detail": "回函列出四語辨識模型與至少 500 個場域實證，交付項目不含語音資料集。函中未附實際訓練資料清單。",
+      "source": "產服字第 1150020664 號",
+      "type": "reply"
+    }
+  ]
+}

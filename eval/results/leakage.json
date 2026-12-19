@@ -1,0 +1,115 @@
+{
+  "zhtw": {
+    "n_test": 1267,
+    "n_train": 82140,
+    "columns": [
+      "client_id",
+      "path",
+      "sentence_id",
+      "sentence",
+      "age",
+      "gender",
+      "locale",
+      "source",
+      "source_record",
+      "text_license",
+      "audio_license"
+    ],
+    "test_clips_also_in_train": 0,
+    "test_utts_sentence_in_train_exact": 1225,
+    "test_utts_sentence_in_train_normalised": 1225,
+    "test_unique_sentences": 1202,
+    "train_unique_sentences": 17108,
+    "test_utts_sentence_id_in_train": 1225,
+    "test_speakers": 387,
+    "train_speakers": 1766,
+    "test_speakers_also_in_train": 385,
+    "test_utts_speaker_in_train": 1265,
+    "test_locale_counts": {
+      "zh-TW": 1241,
+      "": 26
+    }
+  },
+  "hokkien": {
+    "n_test": 302,
+    "n_train": 28310,
+    "columns": [
+      "client_id",
+      "path",
+      "sentence_id",
+      "sentence",
+      "age",
+      "gender",
+      "locale",
+      "source",
+      "source_record",
+      "text_license",
+      "audio_license"
+    ],
+    "test_clips_also_in_train": 0,
+    "test_utts_sentence_in_train_exact": 116,
+    "test_utts_sentence_in_train_normalised": 141,
+    "test_unique_sentences": 300,
+    "train_unique_sentences": 23191,
+    "test_utts_sentence_id_in_train": 115,
+    "test_speakers": 67,
+    "train_speakers": 273,
+    "test_speakers_also_in_train": 67,
+    "test_utts_speaker_in_train": 302,
+    "test_locale_counts": {
+      "": 64,
+      "nan-tw": 238
+    }
+  },
+  "hakka": {
+    "n_test": 50,
+    "n_train": 5538,
+    "columns": [
+      "id",
+      "path",
+      "sentence",
+      "duration_seconds",
+      "source",
+      "synthetic",
+      "text_origin",
+      "text_license",
+      "audio_license"
+    ],
+    "test_clips_also_in_train": 0,
+    "test_utts_sentence_in_train_exact": 1,
+    "test_utts_sentence_in_train_normalised": 1,
+    "test_unique_sentences": 50,
+    "train_unique_sentences": 5406,
+    "speaker_info": "none (single-source TTS; no speaker column)"
+  },
+  "en": {
+    "n_test": 267,
+    "n_train": 31528,
+    "columns": [
+      "client_id",
+      "path",
+      "sentence_id",
+      "sentence",
+      "age",
+      "gender",
+      "locale",
+      "source",
+      "source_record",
+      "text_license",
+      "audio_license"
+    ],
+    "test_clips_also_in_train": 0,
+    "test_utts_sentence_in_train_exact": 73,
+    "test_utts_sentence_in_train_normalised": 73,
+    "test_unique_sentences": 265,
+    "train_unique_sentences": 22684,
+    "test_utts_sentence_id_in_train": 64,
+    "test_speakers": 267,
+    "train_speakers": 17662,
+    "test_speakers_also_in_train": 0,
+    "test_utts_speaker_in_train": 0,
+    "test_locale_counts": {
+      "en": 267
+    }
+  }
+}

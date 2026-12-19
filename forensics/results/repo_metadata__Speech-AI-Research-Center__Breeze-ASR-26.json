@@ -1,0 +1,1363 @@
+{
+ "repo": "Speech-AI-Research-Center/Breeze-ASR-26",
+ "createdAt": "2026-04-16T02:36:42.000Z",
+ "lastModified": "2026-04-21T07:34:00.000Z",
+ "sha": "15fe0db5389df2e51d6d08f8bee65f5768b68e32",
+ "gated": false,
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "nan",
+   "zh"
+  ],
+  "metrics": [
+   "cer"
+  ],
+  "base_model": [
+   "openai/whisper-large-v2"
+  ],
+  "pipeline_tag": "automatic-speech-recognition",
+  "library_name": "transformers",
+  "tags": [
+   "automatic-speech-recognition",
+   "whisper",
+   "taiwanese-hokkien",
+   "taigi",
+   "low-resource-language",
+   "fine-tuned"
+  ]
+ },
+ "tags": [
+  "transformers",
+  "safetensors",
+  "whisper",
+  "automatic-speech-recognition",
+  "taiwanese-hokkien",
+  "taigi",
+  "low-resource-language",
+  "fine-tuned",
+  "nan",
+  "zh",
+  "arxiv:2603.19259",
+  "base_model:openai/whisper-large-v2",
+  "base_model:finetune:openai/whisper-large-v2",
+  "license:apache-2.0",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1519,
+   "lfs_sha256": null,
+   "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+  },
+  {
+   "path": "README.md",
+   "size": 9303,
+   "lfs_sha256": null,
+   "blob_id": "227ee40e4d73dfe14dbd662b505755f942114d24"
+  },
+  {
+   "path": "added_tokens.json",
+   "size": 34604,
+   "lfs_sha256": null,
+   "blob_id": "e3d256c988462aa153dcabe2aa38b8e9b436c06f"
+  },
+  {
+   "path": "config.json",
+   "size": 1379,
+   "lfs_sha256": null,
+   "blob_id": "6bbdda2400b4365d2ce6329ab4730b106e4f6d1c"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 4289,
+   "lfs_sha256": null,
+   "blob_id": "3cc12df3ba2fd5a9358b2689cbca9edce2fb1e59"
+  },
+  {
+   "path": "merges.txt",
+   "size": 493869,
+   "lfs_sha256": null,
+   "blob_id": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+  },
+  {
+   "path": "model-00001-of-00002.safetensors",
+   "size": 4992706480,
+   "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535",
+   "blob_id": "f3a5f2bf26ffab91193d469e00b2326e10424685"
+  },
+  {
+   "path": "model-00002-of-00002.safetensors",
+   "size": 1180663192,
+   "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e",
+   "blob_id": "e74cf9b884b3ff84d90e85d174a4e74e0048354b"
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 111598,
+   "lfs_sha256": null,
+   "blob_id": "24151282ff868725b117fb8cfd96642d85e4d28a"
+  },
+  {
+   "path": "normalizer.json",
+   "size": 52666,
+   "lfs_sha256": null,
+   "blob_id": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 339,
+   "lfs_sha256": null,
+   "blob_id": "91876762a536a746d268353c5cba57286e76b058"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 2194,
+   "lfs_sha256": null,
+   "blob_id": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 282713,
+   "lfs_sha256": null,
+   "blob_id": "3ae24e088bb83a2aaa76a3bf6e3f1cef13e78b53"
+  },
+  {
+   "path": "training_args.bin",
+   "size": 5304,
+   "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5",
+   "blob_id": "0023bdf36dbb4c5c6c7b9991c1763b2275978d42"
+  },
+  {
+   "path": "vocab.json",
+   "size": 1036584,
+   "lfs_sha256": null,
+   "blob_id": "90e797dd4fd05d9dea443d702ca06be2463c5f2f"
+  }
+ ],
+ "refs": {
+  "tags": [],
+  "branches": [
+   {
+    "name": "main",
+    "ref": "refs/heads/main",
+    "targetCommit": "15fe0db5389df2e51d6d08f8bee65f5768b68e32"
+   }
+  ],
+  "converts": []
+ },
+ "commits": [
+  {
+   "id": "15fe0db5389df2e51d6d08f8bee65f5768b68e32",
+   "date": "2026-04-21T07:34:00.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9303,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "693ac39105c712a33bb241d6d67fe4bc85b1b745",
+   "date": "2026-04-20T15:43:17.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9276,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "eca17fd07dfaa616665a570f173c9ee86c2e246b",
+   "date": "2026-04-20T15:33:36.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9186,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "580041c70934a9f3c0ce34ed78983de4e24ccccc",
+   "date": "2026-04-20T13:29:05.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9167,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "af44c734973d0d3f12cbef874277e22d8dc80e7c",
+   "date": "2026-04-20T03:59:59.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9018,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "5cdf6ef05b6283ba67b819915f8623e77bdaf6a8",
+   "date": "2026-04-20T03:58:13.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9017,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "3841f2b94ad287db1e4b636e4b45cd15cc7cc521",
+   "date": "2026-04-20T03:53:48.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8992,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "5329a30b72cc1b3de92c1c9daaddcecee1474846",
+   "date": "2026-04-19T23:09:10.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9036,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "6faea214d37bc66727dd09fed7b906f95f47528f",
+   "date": "2026-04-19T23:08:16.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 9028,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "e2c5f34148c7013544e7b90e3ea05f034fe63a89",
+   "date": "2026-04-19T22:53:51.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8807,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "ee5b4ffd8c0ea15ce2cb267572fdba210d424cb3",
+   "date": "2026-04-19T22:40:43.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8705,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "0444a659dda7ed9faf6e1377b76d76207c06f924",
+   "date": "2026-04-19T22:13:10.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "yfliao"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8224,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "dede5864779e0a4372c73a4665b1d0a981f5b8f2",
+   "date": "2026-04-16T06:59:38.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "ChipsRin"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8356,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "7ea165664cab0540b43dcadfd1e7c124ec7108c0",
+   "date": "2026-04-16T02:39:49.000Z",
+   "title": "Upload 13 files",
+   "authors": [
+    "ChipsRin"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 31,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 1379,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model-00001-of-00002.safetensors",
+     "size": 4992706480,
+     "lfs_sha256": "78e177c9a5228eed20f1f33485f8288bda5308a077fa7758281088c2a3100535"
+    },
+    {
+     "path": "model-00002-of-00002.safetensors",
+     "size": 1180663192,
+     "lfs_sha256": "9c1f45081c3a2a606a1dc75e02653770956279d2942015587cf4880879952a7e"
+    },
+    {
+     "path": "model.safetensors.index.json",
+     "size": 111598,
+     "lfs_sha256": null
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282713,
+     "lfs_sha256": null
+    },
+    {
+     "path": "training_args.bin",
+     "size": 5304,
+     "lfs_sha256": "404f80a4e22a656e2c87fe68b3115c28b9d2b461706c5d72cd3aaa6e87b332c5"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1036584,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "0df08d2d538cb0c1f8b863436edb5f9801a4a3dc",
+   "date": "2026-04-16T02:36:42.000Z",
+   "title": "initial commit",
+   "authors": [
+    "ChipsRin"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 31,
+     "lfs_sha256": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "repo": "Systran/faster-whisper-large-v2",
+ "createdAt": "2023-11-23T09:50:45.000Z",
+ "lastModified": "2023-11-23T11:44:31.000Z",
+ "sha": "f0fe81560cb8b68660e564f55dd99207059c092e",
+ "gated": false,
+ "cardData": {
+  "language": [
+   "en",
+   "zh",
+   "de",
+   "es",
+   "ru",
+   "ko",
+   "fr",
+   "ja",
+   "pt",
+   "tr",
+   "pl",
+   "ca",
+   "nl",
+   "ar",
+   "sv",
+   "it",
+   "id",
+   "hi",
+   "fi",
+   "vi",
+   "he",
+   "uk",
+   "el",
+   "ms",
+   "cs",
+   "ro",
+   "da",
+   "hu",
+   "ta",
+   "no",
+   "th",
+   "ur",
+   "hr",
+   "bg",
+   "lt",
+   "la",
+   "mi",
+   "ml",
+   "cy",
+   "sk",
+   "te",
+   "fa",
+   "lv",
+   "bn",
+   "sr",
+   "az",
+   "sl",
+   "kn",
+   "et",
+   "mk",
+   "br",
+   "eu",
+   "is",
+   "hy",
+   "ne",
+   "mn",
+   "bs",
+   "kk",
+   "sq",
+   "sw",
+   "gl",
+   "mr",
+   "pa",
+   "si",
+   "km",
+   "sn",
+   "yo",
+   "so",
+   "af",
+   "oc",
+   "ka",
+   "be",
+   "tg",
+   "sd",
+   "gu",
+   "am",
+   "yi",
+   "lo",
+   "uz",
+   "fo",
+   "ht",
+   "ps",
+   "tk",
+   "nn",
+   "mt",
+   "sa",
+   "lb",
+   "my",
+   "bo",
+   "tl",
+   "mg",
+   "as",
+   "tt",
+   "haw",
+   "ln",
+   "ha",
+   "ba",
+   "jw",
+   "su"
+  ],
+  "tags": [
+   "audio",
+   "automatic-speech-recognition"
+  ],
+  "license": "mit",
+  "library_name": "ctranslate2"
+ },
+ "tags": [
+  "ctranslate2",
+  "audio",
+  "automatic-speech-recognition",
+  "en",
+  "zh",
+  "de",
+  "es",
+  "ru",
+  "ko",
+  "fr",
+  "ja",
+  "pt",
+  "tr",
+  "pl",
+  "ca",
+  "nl",
+  "ar",
+  "sv",
+  "it",
+  "id",
+  "hi",
+  "fi",
+  "vi",
+  "he",
+  "uk",
+  "el",
+  "ms",
+  "cs",
+  "ro",
+  "da",
+  "hu",
+  "ta",
+  "no",
+  "th",
+  "ur",
+  "hr",
+  "bg",
+  "lt",
+  "la",
+  "mi",
+  "ml",
+  "cy",
+  "sk",
+  "te",
+  "fa",
+  "lv",
+  "bn",
+  "sr",
+  "az",
+  "sl",
+  "kn",
+  "et",
+  "mk",
+  "br",
+  "eu",
+  "is",
+  "hy",
+  "ne",
+  "mn",
+  "bs",
+  "kk",
+  "sq",
+  "sw",
+  "gl",
+  "mr",
+  "pa",
+  "si",
+  "km",
+  "sn",
+  "yo",
+  "so",
+  "af",
+  "oc",
+  "ka",
+  "be",
+  "tg",
+  "sd",
+  "gu",
+  "am",
+  "yi",
+  "lo",
+  "uz",
+  "fo",
+  "ht",
+  "ps",
+  "tk",
+  "nn",
+  "mt",
+  "sa",
+  "lb",
+  "my",
+  "bo",
+  "tl",
+  "mg",
+  "as",
+  "tt",
+  "haw",
+  "ln",
+  "ha",
+  "ba",
+  "jw",
+  "su",
+  "license:mit",
+  "region:us"
+ ],
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1477,
+   "lfs_sha256": null,
+   "blob_id": "c7d9f3332a950355d5a77d85000f05e6f45435ea"
+  },
+  {
+   "path": "README.md",
+   "size": 2019,
+   "lfs_sha256": null,
+   "blob_id": "7f318da4d83500b49baa7e26917e96294dc449e5"
+  },
+  {
+   "path": "config.json",
+   "size": 2796,
+   "lfs_sha256": null,
+   "blob_id": "346bb8684801a61c15ce82bcb80c29a63c2d1f94"
+  },
+  {
+   "path": "model.bin",
+   "size": 3086912962,
+   "lfs_sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a",
+   "blob_id": "574f3935f6e143166b10c758528448cdfd596b5b"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 2203239,
+   "lfs_sha256": null,
+   "blob_id": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+  },
+  {
+   "path": "vocabulary.txt",
+   "size": 459861,
+   "lfs_sha256": null,
+   "blob_id": "c9074644d9d1205686f16d411564729461324b75"
+  }
+ ],
+ "refs": {
+  "tags": [],
+  "branches": [
+   {
+    "name": "main",
+    "ref": "refs/heads/main",
+    "targetCommit": "f0fe81560cb8b68660e564f55dd99207059c092e"
+   }
+  ],
+  "converts": []
+ },
+ "commits": [
+  {
+   "id": "f0fe81560cb8b68660e564f55dd99207059c092e",
+   "date": "2023-11-23T11:44:31.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "ngkien"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1477,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2019,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086912962,
+     "lfs_sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "f541c54c566e32dc1fbce16f98df699208837e8b",
+   "date": "2023-05-12T18:58:25.000Z",
+   "title": "Fix small typo in README.md",
+   "authors": [
+    "guillaumekln"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1477,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2024,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086912962,
+     "lfs_sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "fecb99cc227a240ccd295d99b6c9026e7a179508",
+   "date": "2023-03-30T10:07:08.000Z",
+   "title": "Disable the generation of task tokens",
+   "authors": [
+    "guillaumekln"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1477,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2023,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2796,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086912962,
+     "lfs_sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "47b1fd895c197bbe767f346ecdade5bfeb303eab",
+   "date": "2023-03-23T11:02:02.000Z",
+   "title": "Upload  with huggingface_hub",
+   "authors": [
+    "guillaumekln"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1477,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 2023,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2774,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.bin",
+     "size": 3086912962,
+     "lfs_sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "e2488ccc3403e60cb1f72be7a822cbf5d43702c8",
+   "date": "2023-03-23T10:36:07.000Z",
+   "title": "initial commit",
+   "authors": [
+    "guillaumekln"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1477,
+     "lfs_sha256": null
+    }
+   ]
+  }
+ ]
+}

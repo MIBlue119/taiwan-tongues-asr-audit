@@ -1,0 +1,100 @@
+[
+ {
+  "id": "MasatoShima1618/Whisper-fine-tuned-large-v2-company-earnings-call-v0",
+  "lr": 1e-05,
+  "steps": 40,
+  "warmup": 5,
+  "batch": 32
+ },
+ {
+  "id": "realtime-speech/shona-finetune",
+  "lr": 1e-05,
+  "steps": 1000,
+  "warmup": 100,
+  "batch": 64
+ },
+ {
+  "id": "lanmandragoran/urdu-whisper-large-v2",
+  "lr": 1e-05,
+  "steps": 1000,
+  "warmup": 500,
+  "batch": 64
+ },
+ {
+  "id": "Sagicc/whisper-large-v2-sr-combined",
+  "lr": 1e-05,
+  "steps": 1500,
+  "warmup": 50,
+  "batch": 16
+ },
+ {
+  "id": "alpcansoydas/whisper-large-v2-tr-ft-07-04-26-full-ft-50ksamples-simulated-data",
+  "lr": 1e-05,
+  "steps": 2200,
+  "warmup": 500,
+  "batch": 32
+ },
+ {
+  "id": "alpcansoydas/whisper-large-v2-tr-ft-16-03-26-full-ft",
+  "lr": 5e-06,
+  "steps": 4500,
+  "warmup": 500,
+  "batch": 16
+ },
+ {
+  "id": "didiudom94/whisper-large-v2-kor2-en",
+  "lr": 1e-05,
+  "steps": 4000,
+  "warmup": 400,
+  "batch": 8
+ },
+ {
+  "id": "thomas0104/whisper-large-v2-nan-tw-only-char",
+  "lr": 1e-05,
+  "steps": 5000,
+  "warmup": 500,
+  "batch": 2
+ },
+ {
+  "id": "simonl0909/whisper-large-v2-cantonese",
+  "lr": 1e-05,
+  "steps": 5000,
+  "warmup": 500,
+  "batch": 64
+ },
+ {
+  "id": "byoussef/whisper-large-v2-Ko",
+  "lr": 1e-05,
+  "steps": 5000,
+  "warmup": 500,
+  "batch": 224
+ },
+ {
+  "id": "mikr/whisper-large2-czech-cv11-v2",
+  "lr": 1e-05,
+  "steps": 5000,
+  "warmup": 500,
+  "batch": 64
+ },
+ {
+  "id": "EdoAbati/whisper-large-v2-it",
+  "lr": 1e-05,
+  "steps": 6000,
+  "warmup": 500,
+  "batch": 64
+ },
+ {
+  "id": "Ansu/whisper-large-v2-basque",
+  "lr": 2e-05,
+  "steps": 5000,
+  "warmup": 500,
+  "batch": 512
+ },
+ {
+  "id": "NbAiLab/whisper-large-sme",
+  "lr": 1e-05,
+  "steps": 60000,
+  "warmup": 500,
+  "batch": 12
+ }
+]

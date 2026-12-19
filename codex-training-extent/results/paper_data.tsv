@@ -1,0 +1,5 @@
+model	url	locator	item	value
+B25	https://arxiv.org/pdf/2506.11130	p4 Table I, IV.B	raw hours; Mandarin left after filtering	10000+1738+11; 4000
+B25	https://arxiv.org/pdf/2506.11130	p5 Table II	final Mandarin long/short, English, mixed hours	4000+70+10+1715
+B25	https://arxiv.org/pdf/2506.11130	p5 IV.C	steps, batch, LR, H100 GPUs; shared language initialization	10000,256,2e-5,8; mean(zh,en)
+B26	https://arxiv.org/pdf/2603.19259	p5 §§4.1–4.2	synthetic hours approximate	10000

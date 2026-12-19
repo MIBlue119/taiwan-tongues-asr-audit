@@ -1,0 +1,908 @@
+id	displayed_update	source
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2	Oct 23, 2025	https://huggingface.co/models?search=whisper-large-v2
+vokra/whisper-large-v2	2 days ago	https://huggingface.co/models?search=whisper-large-v2
+openai/whisper-large-v2	Feb 29, 2024	https://huggingface.co/models?search=whisper-large-v2
+joey234/whisper-large-v2-vi	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+geninhu/whisper-large-v2-vi	Dec 10, 2022	https://huggingface.co/models?search=whisper-large-v2
+vumichien/whisper-large-v2-jp	Sep 12, 2023	https://huggingface.co/models?search=whisper-large-v2
+jlondonobo/whisper-large-v2-pt	Dec 11, 2022	https://huggingface.co/models?search=whisper-large-v2
+geninhu/whisper-large-v2-multiset-vi	Dec 10, 2022	https://huggingface.co/models?search=whisper-large-v2
+hedronstone/whisper-large-v2-sw	Dec 20, 2022	https://huggingface.co/models?search=whisper-large-v2
+arpagon/whisper-large-v2-es	Dec 14, 2022	https://huggingface.co/models?search=whisper-large-v2
+Zaid/whisper-large-v2-ar-1000	Dec 9, 2022	https://huggingface.co/models?search=whisper-large-v2
+Zaid/whisper-large-v2-ar	Dec 10, 2022	https://huggingface.co/models?search=whisper-large-v2
+simonl0909/whisper-large-v2-cantonese	Sep 30, 2023	https://huggingface.co/models?search=whisper-large-v2
+shripadbhat/whisper-large-v2-hindi	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+anuragshas/whisper-large-v2-hi-v2	Dec 11, 2022	https://huggingface.co/models?search=whisper-large-v2
+pranay-j/whisper-large-v2-hindi	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+Shiry/whisper-large-v2-he	Jan 26, 2023	https://huggingface.co/models?search=whisper-large-v2
+GeoffVdr/whisper-large-v2-nlcv11	Dec 15, 2022	https://huggingface.co/models?search=whisper-large-v2
+bardsai/whisper-large-v2-pl	Dec 19, 2022	https://huggingface.co/models?search=whisper-large-v2
+AymanMansour/whisper-large-v2-mgb2-non-frozen	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+anuragshas/whisper-large-v2-ml	Dec 18, 2022	https://huggingface.co/models?search=whisper-large-v2
+anuragshas/whisper-large-v2-pa-IN	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+ethz-mtc/whisper-large-v2-de	Mar 1, 2023	https://huggingface.co/models?search=whisper-large-v2
+anuragshas/whisper-large-v2-as	Dec 12, 2022	https://huggingface.co/models?search=whisper-large-v2
+DrishtiSharma/whisper-large-v2-vietnamese	Dec 13, 2022	https://huggingface.co/models?search=whisper-large-v2
+sgangireddy/whisper-largev2-mls-es	Dec 21, 2022	https://huggingface.co/models?search=whisper-large-v2
+DrishtiSharma/whisper-large-v2-azerbaijani	Dec 21, 2022	https://huggingface.co/models?search=whisper-large-v2
+DrishtiSharma/whisper-large-v2-kk-v1	Dec 13, 2022	https://huggingface.co/models?search=whisper-large-v2
+DrishtiSharma/whisper-large-v2-ne-NP-v1	Dec 21, 2022	https://huggingface.co/models?search=whisper-large-v2
+sgangireddy/whisper-largev2-mls-fr	Dec 21, 2022	https://huggingface.co/models?search=whisper-large-v2
+agnesluhtaru/whisper-large-et-ERR2020-v2	Dec 30, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+bofenghuang/deprecated-whisper-large-v2-cv11-french-punct-plus	Dec 22, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+sanchit-gandhi/whisper-large-v2-ft-ls-960h	Dec 23, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+luigisaetta/whisper-atco2-largev2-v2	Dec 22, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+Ari/whisper-large-v2-af-za	Dec 22, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+luigisaetta/whisper-large-v2-it-test1	Dec 24, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+drmeeseeks/whisper-large-v2-amet	Dec 26, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+Mithilss/whisper-large-v2-hi-sainya-rs	Dec 26, 2022	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+clu-ling/whisper-large-v2-spanish	Mar 3, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+vasista22/whisper-tamil-large-v2	Apr 24, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+shields/whisper-largev2-hindi	Jan 1, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+thomas0104/whisper_large_v2_nan_tw	Sep 27, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+bofenghuang/whisper-large-v2-cv11-french	Feb 14, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+Sagicc/whisper-large-v2-sr	Jan 8, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+bofenghuang/whisper-large-v2-french	Dec 20, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+marccgrau/whisper-large-v2	Jan 12, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+marccgrau/whisper-small-large-v2	Jan 12, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+vasista22/whisper-hindi-large-v2	Apr 24, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+clu-ling/whisper-large-v2-spanish-5k-steps	Mar 3, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+tartuNLP/whisper-large-v2-et-children	May 26, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+oyvindgrutle/amk-whisper-large-v2	Jan 25, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+clu-ling/whisper-large-v2-japanese-5k-steps	Mar 3, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+clu-ling/whisper-large-v2-arabic-5k-steps	Mar 3, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-mn	Jan 3, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-hi	Jan 3, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-sr	Jan 3, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-fa	Dec 17, 2024	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-ar	Jan 3, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-fr	Jan 3, 2025	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+shields/whisper-large-v2-catalan	Feb 6, 2023	https://huggingface.co/models?p=4&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-ar	Jan 3, 2025	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+speechbrain/asr-whisper-large-v2-commonvoice-fr	Jan 3, 2025	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+shields/whisper-large-v2-catalan	Feb 6, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst55h	Feb 16, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_pf10h	Feb 15, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst_pf	Feb 15, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst_cmu	Feb 15, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst_cmu_pf	Feb 17, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst_cmu_pf_ot100	Feb 17, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+rishabhjain16/whisper_large_v2_to_myst_cmu_pf_ot50	Feb 17, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+smangrul/openai-whisper-large-v2-LORA-hi-transcribe-colab	Feb 21, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+manjunathke/openai-whisper-large-v2-LORA	Feb 23, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+clu-ling/whisper-large-v2-english-2k-steps	Mar 3, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+acul3/openai-whisper-large-v2-LORA-colab	Feb 24, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+AigizK/openai-whisper-large-v2-test-LORA	Feb 27, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+AigizK/openai-whisper-large-v2-LORA	Feb 26, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+MohammedNasri/openai-whisper-large-v2-LORA-diacs	Feb 26, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+birgermoell/openai-whisper-large-v2-LORA-sv-SE-transcribe-colab	Feb 25, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+GoooIce/openai-whisper-large-v2-LORA-colab	Mar 1, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+thomas0104/whisper-large-v2-nan-tw-only-char	Sep 18, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+byoussef/whisper-large-v2-ko-PEFT	Aug 25, 2025	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+Nina-HK/whisper-large-v2-arabic-native-nonnative	Mar 2, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+javilonso/openai-whisper-large-v2-LORA-colab2	Mar 3, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+hts98/openai-whisper-large-v2-LORA	Mar 5, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+EdwardTaiwan/whisper-large-v2-dharmazen	Mar 7, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+javilonso/openai-whisper-large-v2-LORA-colab8	Mar 8, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+abdullah/clu-ling-whisper-large-v2-arabic-5k-steps-LORA-colab	Mar 10, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+byoussef/whisper-large-v2-Ko	Sep 16, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+cardev212/openai-whisper-large-v2-LORA-es-transcribe-colab	Mar 13, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+silvacarl/openai-whisper-large-v2-LORA-hi-transcribe-colab	Mar 20, 2023	https://huggingface.co/models?p=5&search=whisper-large-v2&sort=trending
+DrishtiSharma/whisper-large-v2-punjabi-100-steps-LoRA	Jun 9, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/openai-whisper-large-v2-Lora	Jun 11, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+latata/whisper-large-v2-korean-100steps	Jun 15, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+jlvdoorn/whisper-large-v2-atco2-asr	Jan 16, 2024	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch1-total5epoch	Jun 19, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch2-total5epoch	Jun 20, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch3-total5epoch	Jun 20, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch4-total5epoch	Jun 20, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch5-total5epoch	Jun 21, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+mort666/faster-whisper-large-v2-th	Jun 25, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+hts98/paper-whisper-large-v2	Jun 20, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+infertron/whisper-large-v2-ct2	Jun 20, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+jlvdoorn/whisper-large-v2-atcosim	Jan 16, 2024	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+Daya7624/openai-whisper-large-v2-LORA-colab	Jun 21, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+Tejas56/whisper-large-v2	Jun 22, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+hts98/whisper-large-v2-paper_	Jun 22, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+EricChang/openai-whisper-large-v2-Lora	Jun 26, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+NNMD2809/whisper_largev2_ggfl_vlspt1	Jun 23, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+mfaiq2307/whisper-large-v2-indo-peft-merged	Jun 23, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+mfaiq2307/whisper-large-v2-indo-peft-v100	Jun 23, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+mfaiq2307/whisper-large-v2-peft-sota	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+mfaiq2307/whisper-large-v2-peft-ori	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch1-total5epoch	Jun 25, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch2-total5epoch	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch3-total5epoch	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch4-total5epoch	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch5-total5epoch	Jun 24, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch5-total5epoch	Jun 28, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch4-total5epoch	Jun 27, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch3-total5epoch	Jun 26, 2023	https://huggingface.co/models?p=8&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch5-total5epoch	Jun 28, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch4-total5epoch	Jun 27, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch3-total5epoch	Jun 26, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch2-total5epoch	Jun 26, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch1-total5epoch	Jun 25, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+mfaiq2307/whisper-large-v2-5000steps-peft	Jun 24, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Evan-Lin/whisper-large-v2-Lora	Jun 25, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+bvkbharadwaj/whisper-large-sanskasr-37000-V2	Jun 26, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Srikanthr2/whisper-large-sanskasr-37000-V2	Jun 26, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+ncannings/openai-whisper-large-v2-LORA-da-transcribe-colab	Jun 26, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+tovera/wis-whisper-large-v2	Jun 27, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+bofenghuang/whisper-large-v2-cv11-french-ct2	Jun 28, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+bofenghuang/whisper-large-v2-cv11-german-ct2	Jun 28, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+slplab/whisper-large_v2-asd_v1	Aug 14, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+jed351/whisper-large-v2-LORA-zh-HK	Jul 11, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+jlvdoorn/whisper-large-v2-atco2-asr-atcosim	Jan 16, 2024	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+koldborg/whisper-large-v2-Danish	Jun 30, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+ghwang/whisper-large-v2-t1	Jul 3, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+slplab/whisper-largev2-freeze-asd	Jul 3, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+devasheeshG/whisper_large_v2_fp16_transformers	Jul 11, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+zh-plus/faster-whisper-large-v2-japanese-5k-steps	Jul 3, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+ykirpichev/whisper-large-v2-finetuned-gtzan	Jul 4, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+arc-r/faster-whisper-large-v2-mix-jp	Jul 7, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+arc-r/faster-whisper-large-v2-jp	Jul 7, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+arc-r/faster-whisper-large-v2-Ko	Jul 7, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+b-koopman/distil-whisper-large-v2-8-ls-finetuned-gtzan	Jul 10, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Suryabhan/openai-whisper-large-v2-LORA-colab	Jul 10, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+JBJoyce/whisper-large-v2-finetuned-gtzan	Jul 10, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Sanyam0605/whisper-large-v2-hi	Jul 12, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Suryabhan/whisper-large-v2-compressed-hindi	Jul 11, 2023	https://huggingface.co/models?p=9&search=whisper-large-v2&sort=trending
+Suryabhan/whisper-large-v2-compressed-hindi-h	Jul 11, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Suryabhan/peft_bnb_whisper_large_v2_Hindi_compressed_model	Jul 11, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+waliaMuskaan011/whisper-largev2-hindi	Aug 2, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+EryX666/whisper-large-v2-ONNX	Jul 13, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Suryabhan/peft_Qlora_whisper_large_v2_Tamil_compressed_model	Jul 14, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+IliyanGochev/whisper-large-v2-bg-peft	Oct 5, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-greek	Nov 11, 2024	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+timespirit/whisperlargev2	Aug 23, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+nastassja-bellisario/whisper-large-v2-15-07-2023	Jul 16, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+PerTxt/whisper-large-v2	Jul 17, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+nastassja-bellisario/whisper-large-v2-17-07-2023	Jul 17, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+MarcusFisken/whisper-large-v2-da-test	Jul 20, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+nastassja-bellisario/whisper-large-v2-17-07-2023-N2	Jul 17, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+nastassja-bellisario/whisper-large-v2-18-07-2023	Jul 18, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-french	Jan 29, 2025	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-german	Sep 13, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+sawradip/openai-whisper-large-v2-LORA-colab	Jul 18, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+flelli/whisper-large-v2-round-1	Jul 20, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+darioali/openai-whisper-large-v2-LORA-colab	Jul 20, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-italian	Sep 12, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+darioali/openai-whisper-large-v2-LORA-colab-v2	Jul 20, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+simplyfarzad/whisper-large-v2-fa	Jul 21, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-german-2	Jan 29, 2025	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+slplab/whisper-largev2-asd230724	Jul 24, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+ruiwei687/whisper-large-v2-hi	Jul 25, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+ruiwei687/whisper-large-v2	Jul 27, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+kowshik/whisper-telugu-large-v2	Jul 27, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+kowshik/whisper-hindi-large-v2	Jul 27, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+kowshik/whisper-tamil-large-v2	Jul 27, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+kowshik/whisper-large-v2	Jul 27, 2023	https://huggingface.co/models?p=10&search=whisper-large-v2&sort=trending
+kmnis/openai-whisper-large-v2-LORA-v4	Aug 4, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Sandiago21/whisper-large-v2-spanish	Sep 12, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+maztehran/whisper-large-v2-fa	Aug 2, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+hi-august/whisper-large-v2-Japanese-10steps	Aug 6, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+celal0/whisper-large-v2-hi	Aug 7, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+arminhaberl/faster-whisper-large-v2	Aug 9, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Blaxzter/whisper-large-v2-inference-endpoint	Aug 12, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+hajime0303/whisper-large-v2-ja	Aug 12, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+smaz/whisper-large-v2-fa	Aug 12, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+slplab/whisper-large_v2_test	Aug 14, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+sophie98/whisper-large-v2-turkmen-100steps	Aug 14, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+csukuangfj/sherpa-onnx-whisper-large-v2	Jul 13, 2024	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Renato0402/whisper-large-v2-pt-100steps	Aug 16, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+yuekai/model_repo_whisper_large_v2	Aug 31, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+EricChang/TD500-openai-whisper-large-v2-Lora-epoch1-total5epoch	Aug 21, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+EricChang/TD500-openai-whisper-large-v2-Lora-epoch2-total5epoch	Aug 21, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+elvismtw/whisper_large_v2_pure_canto_mix_mandalish	Aug 23, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+elvismtw/whisper_large_v2_cantonese_pure_chi_pure_eng	Aug 23, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+thisiskeithkwan/int8-whisper-large-v2-cantomed	Aug 23, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch1-total5epoch	Aug 24, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+nikhilbh/whisper-large-v2-custom-hi	Aug 27, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Wiam/whisper-large-v2-finetuned-ravdess-v5	Aug 26, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+zerolimi/whisper_large_v2_LORA_colab	Aug 26, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Wiam/whisper-large-v2-finetuned-ravdess-v3	Aug 26, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+TopCoderTv/faster-whisper-large-v2	Aug 26, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch2-total5epoch	Aug 27, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Oblivion208/whisper-large-v2-lora-cantonese	Aug 30, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+NS-Y/whisper-large-v2-he	Aug 30, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch3-total5epoch	Aug 30, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+Jack200133/whisper-large-v2_es	Aug 31, 2023	https://huggingface.co/models?p=11&search=whisper-large-v2&sort=trending
+aTrain-core/faster-whisper-large-v2	Apr 9, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+aTrain-core/faster-distil-whisper-large-v2	Apr 9, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+tingting/openai-whisper-large-v2-common_voice_11_0-LORA	Apr 10, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+tingting/openai-whisper-large-v2-common_voice_17_0-LORA	Apr 10, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+zwang9331/whisper-large-v2-en	Apr 10, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+tingting/openai-whisper-large-v2-common_voice_16_1-LORA	Apr 10, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+tingting/openai-whisper-large-v2-common_voice_11_12_13_14_15_16_161-LORA	Apr 10, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch1-total5epoch	Apr 11, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+simonamdev/openai-whisper-large-v2-jv-PeftType.LORA	Apr 11, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch2-total5epoch	Apr 13, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+zuazo/whisper-large-v2-eu-cv16_1	Apr 24, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch3-total5epoch	Apr 14, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+simonamdev/openai-whisper-large-v2-mt-PeftType.LORA	Apr 15, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+MasatoShima1618/Whisper-fine-tuned-large-v2-company-earnings-call-v0	Apr 15, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+MasatoShima1618/Whisper-fine-tuned-large-v2-company-earnings-call-v0-aws	Apr 15, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+JhonVanced/whisper-large-v2-test	Apr 15, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+bond005/whisper-large-v2-ru-podlodka	May 2, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch4-total5epoch	Apr 16, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch5-total5epoch	Apr 18, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+ymoslem/whisper-large-ga2en-v2.1	Apr 20, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+ikimhope/whisper-large-v2-commonko-100steps	Apr 20, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Cafet/whisper-large_v2-mongolian	Apr 21, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+devkya/openai-whisper-large-v2-ko-transcribe-self	Apr 24, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+wanghp/Belle-whisper-large-v2-zh	Apr 25, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+ZeroWater93/whisper-large-v2-korea-common_13	Apr 26, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Piranav/whisper-large-v2-mundari	Apr 26, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+Piranav/faster-whisper-large-v2-mundari	Apr 26, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+ZeroWater93/fast_whisper-large-v2-korea-common_17	Apr 29, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+sdinger/whisper-large-v2-dv	Apr 30, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+mesolitica/malaysian-whisper-large-v2	May 7, 2024	https://huggingface.co/models?p=23&search=whisper-large-v2&sort=trending
+nathanhunt/whisper-large-v2-ceb	Jul 13, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+nathanhunt/whisper-large-v2-ceb_ph	Jul 13, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-cantonese-1-int8	Jul 15, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-cantonese-2-int8	Jul 15, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-zh-TW-int8	Jul 15, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+Shailendra12/openai-whisper-large-v2-LoRA-colab-6epoch-15jul24	Jul 15, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+Shailendra12/openai-whisper-large-v2-LoRA-colab-CCrecording	Jul 26, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+liqi03/whisper-large-v2-th	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-cantonese-1	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-cantonese-2	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+XA9/faster-whisper-large-v2-zh-TW	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+Ahmedalla/whisper-largeV2-06-ms-v10-LORA	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+userdata/whisper-largeV2-03-ms-v11-LORA	Jul 17, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+sheenrooff/whisper_large_v2	Jul 16, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+userdata/whisper-largeV2-03-ms-v11-LORA-Merged	Jul 17, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+huangruizhe/openai-whisper-large-v2-LORA-colab	Aug 14, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+baseten/whisper-large-v2-0.11.0.dev2024061800-bs8-mbw5	Jul 18, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+habibsalimov/whisper-large-v2-uzbek-100steps	Jul 18, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+xugmu/whisper-large-v2-mix-jp	Jul 18, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+Stevetheo/whisper-large-v2-indo-100step	Jul 19, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+habibsalimov/whisper-large-v2-uzbe-60-80_100steps	Jul 19, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+habibsalimov/whisper-large-v2-uzbe-20-40_100steps	Jul 19, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+ravianbnb/whisper-large-v2-hi	Jul 23, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+raisvaza/whisper-large-v2-indo-qlora-faiq	Jul 23, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+davidilag/whisper-large-v2-fo-100h-30k-steps	Jul 25, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+raisvaza/whisper-large-v2-indo-qlora-faiq-r16-alpha32	Jul 24, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+raisvaza/whisper-large-v2-indo-qlora-faiq-r64-alpha128	Jul 24, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+raisvaza/whisper-large-v2-indo-qlora-faiq-r16-alpha16	Jul 24, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+raisvaza/whisper-large-v2-indo-qlora-faiq-r16-alpha64	Jul 24, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+habibsalimov/whisper-large-v2-uzbe-100steps-b16	Jul 25, 2024	https://huggingface.co/models?p=28&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1_mix_snr0x1_50percent-241031-v2	Oct 31, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1_random_mix-241031-v2	Oct 31, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1	Oct 31, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+johnatanebonilla/whisper-large-v2_lv_70	Nov 8, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+kelvinbksoh/whisper-large-v2-vietnamese-lyrics-transcription	28 days ago	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+pdh0184/whisper_Large_ko_LoRA_V2	Nov 4, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+shhossain/whisper-large-bn-v2-ct2	Nov 4, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+akera/whisper-large-v2-multilingual-prompts-corrected	Nov 4, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+bromhir/whisper-large-v2-ft	Nov 5, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+cautroi/openai-whisper-large-v2-colab	Nov 6, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car500_owner12_notmix_copy8x_mp3-241107-v2	Nov 7, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car50_owner12_notmix_copy8x_mp3-241107-v3	Nov 7, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car300_owner12_notmix_copy8x_mp3-241109-v1	Nov 9, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car400_owner12_notmix_copy8x_mp3-241110-v1	Nov 9, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car200_owner12_notmix_copy8x_mp3-241110-v1	Nov 10, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car50_owner12_notmix_copy8x_mp3-241111-v1	Nov 11, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car100_owner12_notmix_copy8x_mp3-241111-v1	Nov 11, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car100_owner12_notmix_copy4x_mp3-241111-v1	Nov 11, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+sarasarasara/whisper-large-v2-finetuned-bmd-V1-fp16-20241111_193312-LOSO-section-out1	Nov 11, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car10_owner12_notmix_copy8x_mp3-241113-v1	Nov 13, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car30_owner12_notmix_copy8x_mp3-241113-v1	Nov 13, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1__my_dataset_car50_owner12_notmix_copy8x_mp3-241114-test	Nov 14, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-my_dataset_car30_owner12_notmix_copy8x_mp3-241114-v1	Nov 14, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+ippersky/whisper-large-v2-accented-zh	Nov 14, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1__my_dataset_car50_owner12_notmix_copy8x_mp3-241114-v1	Nov 14, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+Sanjana6178/openai-whisper-large-v2-LORA-colab_phase2	Nov 15, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1__my_dataset_car50_owner12_notmix_copy1x_mp3-241117-v1	Nov 17, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+dylanewbie/whisper-large-v2-ft-cv16-1__my_dataset_car50_owner12_notmix_copy2x_mp3-241117-v1	Nov 17, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+Decoder953/whisper-large-v2-greek-CT2-FP16	Nov 17, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+Decoder953/whisper-large-v2-greek-CT2-FP32	Nov 17, 2024	https://huggingface.co/models?p=33&search=whisper-large-v2&sort=trending
+formospeech/yourtts-htia-240704	May 15	https://huggingface.co/formospeech/models
+formospeech/omnivoice-hakka-community-1	May 12	https://huggingface.co/formospeech/models
+formospeech/cohere-transcribe-03-2026-taiwanese-hakka	May 12	https://huggingface.co/formospeech/models
+formospeech/whisper-large-v2-taiwanese-hakka-v1	May 12	https://huggingface.co/formospeech/models
+formospeech/f5-tts-hita-finetune-v1	May 12	https://huggingface.co/formospeech/models
+formospeech/whisper-large-v3-taiwanese-hakka	May 12	https://huggingface.co/formospeech/models
+formospeech/Hakka_Sixian-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/Hakka_Raoping-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/Hakka_Dapu-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/Hakka_Hailu-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/Hakka_NanSixian-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/Hakka_Zhaoan-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech/models
+formospeech/whisper-small-formosan-all	Apr 7, 2025	https://huggingface.co/formospeech/models
+formospeech/whisper-large-v3-formosan-iso-prompt	Apr 7, 2025	https://huggingface.co/formospeech/models
+formospeech/taiwanese-hakka-tts-sixian-hailu-mix-se	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-dapu	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-hailu	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-nansixian	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-raoping	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-sixian	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-zhaoan	Jan 2, 2025	https://huggingface.co/formospeech/models
+formospeech/kaldi-taiwanese-hakka-merge	Jan 2, 2025	https://huggingface.co/formospeech/models
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-Guard-26	Mar 17	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/qwen_ckpt	Jan 21	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze2-3B-8W16A-Instruct-mobile-npu	Aug 8, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/vits-mr-20250709	Aug 8, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-ASR-25-onnx-250806	Aug 6, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-ASR-25	Jul 8, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama-1B-TASTE-V0	Jun 11, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama-3.2-3B-Instruct-executorch	Jun 6, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama-3.2-3B-Instruct-SpinQuant_INT4_EO8-executorch	Jun 6, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze2-3B-Instruct-mobile-npu	May 22, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-Tiny-Instruct-v0_1-mobile	Mar 11, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama-Breeze2-3B-Instruct	Mar 2, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama-Breeze2-8B-Instruct	Mar 2, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/BreezeApp	Feb 27, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/BreezyVoice	Feb 18, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze2-VITS-onnx	Feb 13, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Llama3.2-3B-Instruct-mobile	Jan 22, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-FC-v1_0	Jan 15, 2025	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/DeepSeek-V2-Lite-Coder-Instruct-RTLCoder-Finetune	Oct 9, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breexe-8x7B-Instruct-v0_1	Aug 2, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-Instruct-v1_0	Jun 28, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-32k-Instruct-v1_0	May 12, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-32k-Base-v1_0	Apr 24, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-Instruct-v0_1	Apr 24, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-Base-v1_0	Mar 7, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Breeze-7B-Base-v0_1	Mar 7, 2024	https://huggingface.co/MediaTek-Research/models
+MediaTek-Research/Clairaudience	Oct 2, 2023	https://huggingface.co/MediaTek-Research/models
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v2.0	24 days ago	https://huggingface.co/adi-gov-tw/models
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v2.0	26 days ago	https://huggingface.co/adi-gov-tw/models
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0	27 days ago	https://huggingface.co/adi-gov-tw/models
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	27 days ago	https://huggingface.co/adi-gov-tw/models
+ouob/f5-tts-hita-finetune-v1	May 9	https://huggingface.co/ouob/models
+ouob/whisper-large-v2-taiwanese-hakka-v1-ct2	Apr 23	https://huggingface.co/ouob/models
+ouob/whisper-hakka-t1	Aug 22, 2023	https://huggingface.co/ouob/models
+ouob/whisper-base-hi	Aug 3, 2023	https://huggingface.co/ouob/models
+formospeech/whisper-large-v2-taiwanese-hakka-v1	21 days ago	https://huggingface.co/formospeech
+formospeech/cutetts-hakka-community-1	Nov 10	https://huggingface.co/formospeech
+formospeech/cutetts-hakka-community-1-distill	Nov 10	https://huggingface.co/formospeech
+formospeech/omnivoice-hakka-community-1	Oct 8	https://huggingface.co/formospeech
+formospeech/yourtts-htia-240704	May 15	https://huggingface.co/formospeech
+formospeech/cohere-transcribe-03-2026-taiwanese-hakka	May 12	https://huggingface.co/formospeech
+formospeech/f5-tts-hita-finetune-v1	May 12	https://huggingface.co/formospeech
+formospeech/whisper-large-v3-taiwanese-hakka	May 12	https://huggingface.co/formospeech
+formospeech/Hakka_Sixian-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech
+formospeech/Hakka_Raoping-hakka_251203	Dec 4, 2025	https://huggingface.co/formospeech
+formospeech/twisas	about 2 hours ago	https://huggingface.co/formospeech
+formospeech/tat_moe_multichannel	1 day ago	https://huggingface.co/formospeech
+formospeech/tat_asr_multichannel	1 day ago	https://huggingface.co/formospeech
+formospeech/tat_moe	1 day ago	https://huggingface.co/formospeech
+formospeech/tat_asr	2 days ago	https://huggingface.co/formospeech
+formospeech/tat_tts	2 days ago	https://huggingface.co/formospeech
+formospeech/hat_asr_multichannel	8 days ago	https://huggingface.co/formospeech
+formospeech/hakkatv	8 days ago	https://huggingface.co/formospeech
+formospeech/hat_asr	8 days ago	https://huggingface.co/formospeech
+formospeech/klokah	9 days ago	https://huggingface.co/formospeech
+JacobLinCool/softchart-v17	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-small	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-tiny	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v16	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-small	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-tiny	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v16	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-barscript	15 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v18	24 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-tiny	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17-small	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v17	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v16-tiny	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v16-small	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/softchart-v16	28 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/TEA-ASR-1.1-mini	Jul 10	https://huggingface.co/JacobLinCool
+JacobLinCool/TEA-ASR-1.1	Jul 10	https://huggingface.co/JacobLinCool
+JacobLinCool/zh-tw-tts-arena-votes	17 days ago	https://huggingface.co/JacobLinCool
+JacobLinCool/taiko-1000-parsed-clean	Jul 9	https://huggingface.co/JacobLinCool
+JacobLinCool/mouse-run-run-1	Jul 2	https://huggingface.co/JacobLinCool
+JacobLinCool/TaiMECS	Jun 30	https://huggingface.co/JacobLinCool
+JacobLinCool/zh-tw-tts-comparison	Jun 26	https://huggingface.co/JacobLinCool
+JacobLinCool/temp-data	May 22	https://huggingface.co/JacobLinCool
+JacobLinCool/ami-multiscale	Dec 5, 2025	https://huggingface.co/JacobLinCool
+JacobLinCool/ami-long-form	Dec 5, 2025	https://huggingface.co/JacobLinCool
+JacobLinCool/ami-speaker-voice-characteristics	Dec 5, 2025	https://huggingface.co/JacobLinCool
+JacobLinCool/ami-long-form-profiles	Dec 5, 2025	https://huggingface.co/JacobLinCool
+Speech-AI-Research-Center/Breeze-ASR-26	Apr 21	https://huggingface.co/Speech-AI-Research-Center
+Speech-AI-Research-Center/SARC-Taigi-LLM-12b-GGUF	Apr 15	https://huggingface.co/Speech-AI-Research-Center
+Speech-AI-Research-Center/SARC-Taigi-LLM-27b-GGUF	Apr 12	https://huggingface.co/Speech-AI-Research-Center
+Speech-AI-Research-Center/SARC-Taigi-LLM-27b	Apr 6	https://huggingface.co/Speech-AI-Research-Center
+Speech-AI-Research-Center/SARC-Taigi-LLM-12b	Apr 6	https://huggingface.co/Speech-AI-Research-Center
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-25	Jul 8, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Llama-1B-TASTE-V0	Jun 11, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/TASTE-Dump	Jun 20, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-25	Jul 8, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Llama-1B-TASTE-V0	Jun 11, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/TASTE-Dump	Jun 20, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-Guard-26	Mar 17	https://huggingface.co/MediaTek-Research
+MediaTek-Research/qwen_ckpt	Jan 21	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze2-3B-8W16A-Instruct-mobile-npu	Aug 8, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/vits-mr-20250709	Aug 8, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-25-onnx-250806	Aug 6, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Breeze-ASR-25	Jul 8, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Llama-1B-TASTE-V0	Jun 11, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Llama-3.2-3B-Instruct-executorch	Jun 6, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/Llama-3.2-3B-Instruct-SpinQuant_INT4_EO8-executorch	Jun 6, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/GroupThink_4k	19 days ago	https://huggingface.co/MediaTek-Research
+MediaTek-Research/TASTE-Dump	Jun 20, 2025	https://huggingface.co/MediaTek-Research
+MediaTek-Research/formosaspeech	May 23, 2024	https://huggingface.co/MediaTek-Research
+MediaTek-Research/TCEval-v2	Apr 2, 2024	https://huggingface.co/MediaTek-Research
+MediaTek-Research/T-RAG	Apr 2, 2024	https://huggingface.co/MediaTek-Research
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0	3 days ago	https://huggingface.co/adi-gov-tw
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	3 days ago	https://huggingface.co/adi-gov-tw
+adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-zhtw-sample	13 days ago	https://huggingface.co/adi-gov-tw
+adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-en-sample	13 days ago	https://huggingface.co/adi-gov-tw
+adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-hokkien-sample	13 days ago	https://huggingface.co/adi-gov-tw
+adi-gov-tw/Taiwan-Tongues-ASR-CE-dataset-hakka-sample	13 days ago	https://huggingface.co/adi-gov-tw
+yfliao/whisper-large-v3-turbo	May 30, 2025	https://huggingface.co/yfliao
+yfliao/Qwen-2.5-7B-Simple-RL	Mar 1, 2025	https://huggingface.co/yfliao
+yfliao/X-R1-0.5B	Feb 27, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-1.5B-Open-R1-Distill	Feb 27, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-1.5B-Instruct-Simple-RL	Feb 25, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-3B-Instruct-Simple-RL	Feb 25, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-Math-1.5B-Instruct-Simple-RL	Feb 25, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-1.5B-Simple-RL	Feb 25, 2025	https://huggingface.co/yfliao
+yfliao/Qwen2.5-7B-Simple-RL	Feb 23, 2025	https://huggingface.co/yfliao
+yfliao/Qwen-2.5-1.5B-Simple-RL	Feb 22, 2025	https://huggingface.co/yfliao
+ouob/f5-tts-hita-finetune-v1	May 9	https://huggingface.co/ouob
+ouob/whisper-large-v2-taiwanese-hakka-v1-ct2	Apr 23	https://huggingface.co/ouob
+ouob/whisper-hakka-t1	Aug 22, 2023	https://huggingface.co/ouob
+ouob/whisper-base-hi	Aug 3, 2023	https://huggingface.co/ouob
+ouob/hakkadict_210430_sixian	Nov 7, 2023	https://huggingface.co/ouob
+XA9/faster-whisper-large-v2-zh-TW	Jul 16, 2024	https://huggingface.co/XA9
+XA9/Belle-faster-whisper-large-v3-zh-punct	Jul 16, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v2-cantonese-2	Jul 16, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v2-cantonese-1	Jul 16, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v3-ja	Jul 16, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v2-zh-TW-int8	Jul 15, 2024	https://huggingface.co/XA9
+XA9/Belle-faster-whisper-large-v3-zh-punct-int8	Jul 15, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v2-cantonese-2-int8	Jul 15, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v2-cantonese-1-int8	Jul 15, 2024	https://huggingface.co/XA9
+XA9/faster-whisper-large-v3-ja-int8	Jul 14, 2024	https://huggingface.co/XA9
+EdwardTaiwan/whisper-large-v2-dharmazen	Mar 7, 2023	https://huggingface.co/EdwardTaiwan
+BELLE-2/Belle-whisper-large-v2-zh	Jan 6	https://huggingface.co/BELLE-2
+BELLE-2/Belle-whisper-large-v3-zh-punct	Apr 16, 2025	https://huggingface.co/BELLE-2
+BELLE-2/Belle-whisper-large-v3-turbo-zh-ggml	Dec 16, 2024	https://huggingface.co/BELLE-2
+BELLE-2/Belle-whisper-large-v3-turbo-zh	Dec 16, 2024	https://huggingface.co/BELLE-2
+BELLE-2/Belle-whisper-large-v3-zh	Dec 16, 2024	https://huggingface.co/BELLE-2
+BELLE-2/Belle-distilwhisper-large-v2-zh	Jun 21, 2024	https://huggingface.co/BELLE-2
+BELLE-2/BELLE-VL	Dec 4, 2023	https://huggingface.co/BELLE-2
+BELLE-2/BELLE-Llama2-13B-chat-0.4M	Oct 18, 2023	https://huggingface.co/BELLE-2
+BELLE-2/train_3.5M_CN_With_Category	Oct 18, 2023	https://huggingface.co/BELLE-2
+japanese-asr/en2ja.s2t_translation	Sep 24, 2024	https://huggingface.co/japanese-asr
+japanese-asr/ja2en.s2t_translation	Sep 24, 2024	https://huggingface.co/japanese-asr
+japanese-asr/ja-cascaded-s2t-translation	Sep 28, 2024	https://huggingface.co/japanese-asr
+japanese-asr/en-cascaded-s2t-translation	Sep 28, 2024	https://huggingface.co/japanese-asr
+japanese-asr/en_asr.mls	Sep 4, 2024	https://huggingface.co/japanese-asr
+japanese-asr/whisper_transcriptions.mls	Sep 10, 2024	https://huggingface.co/japanese-asr
+japanese-asr/whisper_transcriptions.mls.wer_10.0	Sep 14, 2024	https://huggingface.co/japanese-asr
+japanese-asr/whisper_transcriptions.mls.wer_10.0.vectorized	Sep 15, 2024	https://huggingface.co/japanese-asr
+japanese-asr/en2ja.s2t_translation	Sep 24, 2024	https://huggingface.co/japanese-asr
+japanese-asr/ja2en.s2t_translation	Sep 24, 2024	https://huggingface.co/japanese-asr
+japanese-asr/ja-cascaded-s2t-translation	Sep 28, 2024	https://huggingface.co/japanese-asr
+japanese-asr/en-cascaded-s2t-translation	Sep 28, 2024	https://huggingface.co/japanese-asr
+kotoba-tech/kotoba-whisper-v2.2	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0	Sep 30, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0-ggml	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0-faster	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-speech-v0.1	Apr 17, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-speech-v0.1-kansai	Apr 17, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.2	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0	Sep 30, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0-ggml	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0-faster	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-speech-v0.1	Apr 17, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-speech-v0.1-kansai	Apr 17, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.2	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.1	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v1.1	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.0	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v1.0	Oct 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0	Sep 30, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-bilingual-v1.0-faster	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.0-faster	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v2.0-ggml	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-v1.0-ggml	Sep 29, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/speaker-clustering	Aug 22, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/seamless-align-enA-jaA	May 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/seamless-align-enA-jaA-tmp	May 23, 2024	https://huggingface.co/kotoba-tech
+kotoba-tech/kotoba-whisper-eval	Apr 21, 2024	https://huggingface.co/kotoba-tech
+jonatasgrosman/wav2vec2-large-xlsr-53-english	Mar 25, 2023	https://huggingface.co/jonatasgrosman
+jonatasgrosman/whisper-large-fr-cv11	Jan 3, 2023	https://huggingface.co/jonatasgrosman
+jonatasgrosman/whisper-large-es-cv11	Dec 22, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/whisper-large-zh-cv11	Dec 22, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/whisper-large-pt-cv11	Dec 22, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/wav2vec2-large-xlsr-53-italian	Dec 14, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/wav2vec2-xls-r-1b-spanish	Dec 14, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/wav2vec2-xls-r-1b-portuguese	Dec 14, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/wav2vec2-xls-r-1b-russian	Dec 14, 2022	https://huggingface.co/jonatasgrosman
+jonatasgrosman/wav2vec2-xls-r-1b-english	Dec 14, 2022	https://huggingface.co/jonatasgrosman
+biodatlab/medfuse-seg	Jun 18	https://huggingface.co/biodatlab
+biodatlab/kanainet	Jun 13	https://huggingface.co/biodatlab
+biodatlab/distill-whisper-th-small	Apr 2	https://huggingface.co/biodatlab
+biodatlab/distill-whisper-th-medium	Apr 2	https://huggingface.co/biodatlab
+biodatlab/distill-whisper-th-large-v3	Apr 2	https://huggingface.co/biodatlab
+biodatlab/ThonburianTTS	Jan 13	https://huggingface.co/biodatlab
+biodatlab/ec-raft	Jun 12, 2025	https://huggingface.co/biodatlab
+biodatlab/whisper-th-large-combined	Sep 14, 2024	https://huggingface.co/biodatlab
+biodatlab/whisper-th-medium-timestamp	Sep 12, 2024	https://huggingface.co/biodatlab
+biodatlab/whisper-th-small	Mar 2, 2024	https://huggingface.co/biodatlab
+biodatlab/Med-ReasonSeg	Jun 19	https://huggingface.co/biodatlab
+biodatlab/ec-raft-dataset	Jun 7, 2025	https://huggingface.co/biodatlab
+biodatlab/thai_buddhist_studies_exam	Jan 25, 2025	https://huggingface.co/biodatlab
+biodatlab/whisper-th-custom	May 6, 2023	https://huggingface.co/biodatlab
+NbAiLab/nb-sami-asr-nemotron-3.5-streaming	Jun 5	https://huggingface.co/NbAiLab
+NbAiLab/salmon-f5-tts-north-sami	Dec 5, 2024	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-north-parakeet-e20-lr1p25e-3-g4	Jun 19	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-nemotron-3.5-streaming	Jun 5	https://huggingface.co/NbAiLab
+NbAiLab/salmon-f5-tts-north-sami	Dec 5, 2024	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-north-parakeet-e20-lr1p25e-3-g4	Jun 19	https://huggingface.co/NbAiLab
+NbAiLab/nb-gpt-gemma4-26b-a4b-instruct-aurora-2604-pre-aurora-sft-2606-post-epoch2	5 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-gpt-gemma4-26b-a4b-instruct-aurora-2604-pre-aurora-sft-2606-post-epoch1	5 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-gpt-gemma4-26b-a4b-instruct-aurora-2604-pre-aurora-sft-2606-post-epoch3	6 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-gpt-gemma4-26b-a4b-instruct-aurora-2604-pre	9 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-tts-voxcpm2-voices-2607	22 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-tts-norwegian-voices	26 days ago	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-north-parakeet-e20-lr1p25e-3-g4	Jun 19	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-north-nemotron35	Jun 15	https://huggingface.co/NbAiLab
+NbAiLab/nb-sami-asr-north-nemotron-lr030-step239000	Jun 11	https://huggingface.co/NbAiLab
+NbAiLab/nb-asr-beta-qwen06b-lunde05	Jun 8	https://huggingface.co/NbAiLab
+NbAiLab/nb-asr-eval-withwav-sorted	Jun 5	https://huggingface.co/NbAiLab
+NbAiLab/nb-asr-qwen3whisperxagreement-v1	Jun 5	https://huggingface.co/NbAiLab
+NbAiLab/maalfrid_parallel	May 5	https://huggingface.co/NbAiLab
+NbAiLab/norne	Apr 30	https://huggingface.co/NbAiLab
+NbAiLab/bifrost-translation-source-classifier-dataset	Apr 27	https://huggingface.co/NbAiLab
+NbAiLab/nb-smol-smoltalk2	Apr 21	https://huggingface.co/NbAiLab
+NbAiLab/aurora-robots-txt	Mar 25	https://huggingface.co/NbAiLab
+NbAiLab/lunde_nor_nob_reading_optimised	Feb 5	https://huggingface.co/NbAiLab
+NbAiLab/innbyggjarnamn	Jan 22	https://huggingface.co/NbAiLab
+NbAiLab/freddy-test	Oct 21, 2025	https://huggingface.co/NbAiLab
+turkish-nlp-suite/SentiTurca	Apr 28	https://huggingface.co/ysdede
+merve/turkish_instructions	Apr 27, 2023	https://huggingface.co/ysdede
+TFLai/Turkish-Alpaca	Nov 4, 2023	https://huggingface.co/ysdede
+winvoker/turkish-sentiment-analysis-dataset	Jul 19, 2023	https://huggingface.co/ysdede
+turkish-nlp-suite/SentiTurca	Apr 28	https://huggingface.co/ysdede
+merve/turkish_instructions	Apr 27, 2023	https://huggingface.co/ysdede
+TFLai/Turkish-Alpaca	Nov 4, 2023	https://huggingface.co/ysdede
+winvoker/turkish-sentiment-analysis-dataset	Jul 19, 2023	https://huggingface.co/ysdede
+ysdede/whisper-large-v3-turbo-onnx-4graph	Jun 14	https://huggingface.co/ysdede
+ysdede/wav2vec2-base-960h-onnx	May 30	https://huggingface.co/ysdede
+ysdede/wav2vec2-large-xlsr-turkish-onnx	May 30	https://huggingface.co/ysdede
+ysdede/whisper-base-onnx-4graph	May 29	https://huggingface.co/ysdede
+ysdede/nemo-canary-1b-v2-onnx-timestamped	Mar 17	https://huggingface.co/ysdede
+ysdede/parakeet-realtime-eou-120m-v1-onnx	Mar 16	https://huggingface.co/ysdede
+ysdede/canary-180m-flash-onnx	Mar 15	https://huggingface.co/ysdede
+ysdede/parakeet-tdt-0.6b-v3-onnx	Mar 14	https://huggingface.co/ysdede
+ysdede/parakeet-tdt-0.6b-v2-onnx	Mar 14	https://huggingface.co/ysdede
+ysdede/parakeet-tdt-0.6b-v2-onnx-tfjs4	Mar 1	https://huggingface.co/ysdede
+ysdede/asr_benchmark_store	11 days ago	https://huggingface.co/ysdede
+ysdede/parrot-radiology-asr-en	26 days ago	https://huggingface.co/ysdede
+ysdede/khanacademy-turkish	Feb 11, 2025	https://huggingface.co/ysdede
+ysdede/commonvoice_17_tr_fixed	Dec 26, 2024	https://huggingface.co/ysdede
+ysdede/khanacademy-turkish-math	Dec 12, 2024	https://huggingface.co/ysdede
+zh-plus/faster-whisper-large-v2-japanese-5k-steps	Jul 3, 2023	https://huggingface.co/zh-plus
+zh-plus/tiny-imagenet	Jul 12, 2022	https://huggingface.co/zh-plus
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2	Oct 23, 2025	https://huggingface.co/chickenrice0721
+chickenrice0721/whisper-large-v2-translate-zh-v0.2-st	Oct 23, 2025	https://huggingface.co/chickenrice0721
+chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt	Jul 4, 2024	https://huggingface.co/chickenrice0721
+chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt-ct2	Jul 4, 2024	https://huggingface.co/chickenrice0721
+chickenrice0721/whisper-large-v3-translate-zh-v0.1-lt-ct2	Jun 22, 2024	https://huggingface.co/chickenrice0721
+chickenrice0721/whisper-large-v3-translate-zh-v0.1-lt	Jun 22, 2024	https://huggingface.co/chickenrice0721
+openai/gpt-oss-safeguard-20b	Jan 14	https://huggingface.co/openai
+openai/gpt-oss-safeguard-120b	Oct 29, 2025	https://huggingface.co/openai
+openai/gpt-oss-120b	Aug 26, 2025	https://huggingface.co/openai
+openai/gpt-oss-20b	Aug 26, 2025	https://huggingface.co/openai
+openai/gpt-oss-safeguard-20b	Jan 14	https://huggingface.co/openai
+openai/gpt-oss-safeguard-120b	Oct 29, 2025	https://huggingface.co/openai
+openai/gpt-oss-120b	Aug 26, 2025	https://huggingface.co/openai
+openai/gpt-oss-20b	Aug 26, 2025	https://huggingface.co/openai
+Systran/Llama-3.1-8B-Instruct-ft-wmt25-classifier	Jul 8, 2025	https://huggingface.co/Systran
+Systran/EuroLLM-9B-cpt-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/EuroLLM-9B-sft-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/faster-whisper-large-v3	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-base	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-small	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-medium.en	Nov 23, 2023	https://huggingface.co/Systran
+Systran/Llama-3.1-8B-Instruct-ft-wmt25-classifier	Jul 8, 2025	https://huggingface.co/Systran
+Systran/EuroLLM-9B-cpt-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/EuroLLM-9B-sft-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/faster-whisper-large-v3	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-base	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-small	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-medium.en	Nov 23, 2023	https://huggingface.co/Systran
+Systran/EuroLLM-9B-sft-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/EuroLLM-9B-cpt-ft-wmt25-en-ja	Jul 10, 2025	https://huggingface.co/Systran
+Systran/Llama-3.1-8B-Instruct-ft-wmt25-classifier	Jul 8, 2025	https://huggingface.co/Systran
+Systran/faster-distil-whisper-large-v2	May 9, 2024	https://huggingface.co/Systran
+Systran/faster-distil-whisper-large-v3	Mar 25, 2024	https://huggingface.co/Systran
+Systran/faster-distil-whisper-small.en	Jan 22, 2024	https://huggingface.co/Systran
+Systran/faster-distil-whisper-medium.en	Jan 19, 2024	https://huggingface.co/Systran
+Systran/faster-whisper-large-v2	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-large-v1	Nov 23, 2023	https://huggingface.co/Systran
+Systran/faster-whisper-medium.en	Nov 23, 2023	https://huggingface.co/Systran
+andybi7676/reborn-uasr_ls100h_iter5-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_ls100h_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-de_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-nl_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_ls100h_iter5-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_ls100h_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-de_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-nl_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/taste-s-en-zhtw-small-gemma4	28 days ago	https://huggingface.co/andybi7676
+andybi7676/taste-s-en-small	Jun 18	https://huggingface.co/andybi7676
+andybi7676/test_taste	Oct 3, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-pt_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-it_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-es_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-fr_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-nl_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_mls-de_iter2-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_ls100h_iter5-stage1	Feb 20, 2025	https://huggingface.co/andybi7676
+andybi7676/emilia_en_small	Jun 18	https://huggingface.co/andybi7676
+andybi7676/libritts	Jun 18	https://huggingface.co/andybi7676
+andybi7676/rap	Jun 16	https://huggingface.co/andybi7676
+andybi7676/speechocean_with_mfa	Jan 6	https://huggingface.co/andybi7676
+andybi7676/ntuml2021_long	Jul 16, 2024	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_multilingual-librispeech-no-silence-100hr	Mar 12, 2024	https://huggingface.co/andybi7676
+andybi7676/reborn-uasr_librispeech-no-silence-100hr	Mar 12, 2024	https://huggingface.co/andybi7676
+k2-fsa/OmniVoice	29 days ago	https://huggingface.co/models?other=nan
+onnx-community/OmniVoice-Onnx	about 7 hours ago	https://huggingface.co/models?other=nan
+espnet/xeus	Jun 17, 2025	https://huggingface.co/models?other=nan
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/models?other=nan
+Prince-1/OmniVoice-Onnx	about 7 hours ago	https://huggingface.co/models?other=nan
+m3hrdadfi/zabanshenas-roberta-base-mix	Sep 12, 2022	https://huggingface.co/models?other=nan
+SebOchs/canine-c-lang-id	Mar 11, 2025	https://huggingface.co/models?other=nan
+cis-lmu/glotlid	Apr 18, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufan-whisper-small-nan-tw	Mar 15, 2024	https://huggingface.co/models?other=nan
+yuweiiizz/whisper-small-taiwanese-lora	Oct 26, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin	Mar 15, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw-pinyin	Mar 20, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw-pinyin-test	Mar 19, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin-several-datasets	Apr 11, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin-test-kautian	Apr 6, 2024	https://huggingface.co/models?other=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw	Apr 12, 2024	https://huggingface.co/models?other=nan
+goldfish-models/nan_latn_full	Aug 26, 2024	https://huggingface.co/models?other=nan
+goldfish-models/nan_latn_10mb	Aug 26, 2024	https://huggingface.co/models?other=nan
+goldfish-models/nan_latn_5mb	Aug 26, 2024	https://huggingface.co/models?other=nan
+BounharAbdelaziz/ModernBERT-Arabic-Embeddings	Dec 29, 2024	https://huggingface.co/models?other=nan
+Curiousfox/whisper_new_ver2	Feb 18, 2025	https://huggingface.co/models?other=nan
+Curiousfox/whisper_new_ver3	Feb 22, 2025	https://huggingface.co/models?other=nan
+Curiousfox/whisper_new_ver4	Feb 23, 2025	https://huggingface.co/models?other=nan
+Curiousfox/whisper-small_new_ver1	Feb 23, 2025	https://huggingface.co/models?other=nan
+Curiousfox/whisper-small_new_ver2	Feb 23, 2025	https://huggingface.co/models?other=nan
+ciderstt/whisper-small-nan-tw	Mar 15, 2025	https://huggingface.co/models?other=nan
+6x16/whisper-small-nan-tw-quicktrain	May 4, 2025	https://huggingface.co/models?other=nan
+Curiousfox/helsinki_new_ver1	May 5, 2025	https://huggingface.co/models?other=nan
+Curiousfox/helsinki_new_ver2	May 5, 2025	https://huggingface.co/models?other=nan
+Curiousfox/helsinki_new_ver3	May 5, 2025	https://huggingface.co/models?other=nan
+k2-fsa/OmniVoice	Jul 3	https://huggingface.co/models?language=nan
+MediaTek-Research/Breeze-ASR-26	Apr 21	https://huggingface.co/models?language=nan
+Prince-1/OmniVoice	Jun 2	https://huggingface.co/models?language=nan
+m3hrdadfi/zabanshenas-roberta-base-mix	Sep 12, 2022	https://huggingface.co/models?language=nan
+SebOchs/canine-c-lang-id	Mar 11, 2025	https://huggingface.co/models?language=nan
+cis-lmu/glotlid	Apr 18, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufan-whisper-small-nan-tw	Mar 15, 2024	https://huggingface.co/models?language=nan
+yuweiiizz/whisper-small-taiwanese-lora	Oct 26, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin	Mar 15, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw-pinyin	Mar 20, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw-pinyin-test	Mar 19, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin-several-datasets	Apr 11, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufan-whisper-small-nan-tw-pinyin-test-kautian	Apr 6, 2024	https://huggingface.co/models?language=nan
+linshoufan/linshoufanfork-whisper-small-nan-tw	Apr 12, 2024	https://huggingface.co/models?language=nan
+espnet/xeus	Jun 17, 2025	https://huggingface.co/models?language=nan
+goldfish-models/nan_latn_full	Aug 26, 2024	https://huggingface.co/models?language=nan
+goldfish-models/nan_latn_10mb	Aug 26, 2024	https://huggingface.co/models?language=nan
+goldfish-models/nan_latn_5mb	Aug 26, 2024	https://huggingface.co/models?language=nan
+BounharAbdelaziz/ModernBERT-Arabic-Embeddings	Dec 29, 2024	https://huggingface.co/models?language=nan
+Curiousfox/whisper_new_ver2	Feb 18, 2025	https://huggingface.co/models?language=nan
+Curiousfox/whisper_new_ver3	Feb 22, 2025	https://huggingface.co/models?language=nan
+Curiousfox/whisper_new_ver4	Feb 23, 2025	https://huggingface.co/models?language=nan
+Curiousfox/whisper-small_new_ver1	Feb 23, 2025	https://huggingface.co/models?language=nan
+Curiousfox/whisper-small_new_ver2	Feb 23, 2025	https://huggingface.co/models?language=nan
+ciderstt/whisper-small-nan-tw	Mar 15, 2025	https://huggingface.co/models?language=nan
+6x16/whisper-small-nan-tw-quicktrain	May 4, 2025	https://huggingface.co/models?language=nan
+Curiousfox/helsinki_new_ver1	May 5, 2025	https://huggingface.co/models?language=nan
+Curiousfox/helsinki_new_ver2	May 5, 2025	https://huggingface.co/models?language=nan
+Curiousfox/helsinki_new_ver3	May 5, 2025	https://huggingface.co/models?language=nan
+Curiousfox/helsinki_new_ver4	May 5, 2025	https://huggingface.co/models?language=nan
+jhu-clsp/mmBERT-base	Oct 7, 2025	https://huggingface.co/models?language=hak
+jhu-clsp/mmBERT-small	Oct 17, 2025	https://huggingface.co/models?language=hak
+guardion/ModernGuard-1	7 days ago	https://huggingface.co/models?language=hak
+m3hrdadfi/zabanshenas-roberta-base-mix	Sep 12, 2022	https://huggingface.co/models?language=hak
+SebOchs/canine-c-lang-id	Mar 11, 2025	https://huggingface.co/models?language=hak
+cis-lmu/glotlid	Apr 18, 2024	https://huggingface.co/models?language=hak
+formospeech/taiwanese-hakka-tts-sixian-hailu-mix-se	Jan 2, 2025	https://huggingface.co/models?language=hak
+formospeech/whisper-large-v3-taiwanese-hakka	May 12	https://huggingface.co/models?language=hak
+espnet/xeus	Jun 17, 2025	https://huggingface.co/models?language=hak
+formospeech/yourtts-htia-240704	May 15	https://huggingface.co/models?language=hak
+BounharAbdelaziz/ModernBERT-Arabic-Embeddings	Dec 29, 2024	https://huggingface.co/models?language=hak
+adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0	30 days ago	https://huggingface.co/models?language=hak
+adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0	30 days ago	https://huggingface.co/models?language=hak
+ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM	Jan 19	https://huggingface.co/models?language=hak
+ucrelnlp/PyMUSAS-Neural-Multilingual-Base-BEM	Jan 19	https://huggingface.co/models?language=hak
+formospeech/f5-tts-hita-finetune-v1	May 12	https://huggingface.co/models?language=hak
+onnx-community/mmBERT-small-ONNX	Dec 14, 2025	https://huggingface.co/models?language=hak
+formospeech/whisper-large-v2-taiwanese-hakka-v1	May 12	https://huggingface.co/models?language=hak
+mykor/mmBERT-base-GGUF	Jan 6	https://huggingface.co/models?language=hak
+mykor/mmBERT-small-GGUF	Jan 6	https://huggingface.co/models?language=hak
+wikilangs/hak	Jan 10	https://huggingface.co/models?language=hak
+onnx-community/mmBERT-base-ONNX	Jan 23	https://huggingface.co/models?language=hak
+MihaiPopa-1/OmniTranslate-1.0	Jun 13	https://huggingface.co/models?language=hak
+MihaiPopa-1/OmniTranslate-1.0-LoRA	Jun 13	https://huggingface.co/models?language=hak
+mradermacher/OmniTranslate-1.0-GGUF	Jun 14	https://huggingface.co/models?language=hak
+MihaiPopa-1/OmniTranslate-1.1	Jun 13	https://huggingface.co/models?language=hak
+mradermacher/OmniTranslate-1.1-GGUF	Jun 17	https://huggingface.co/models?language=hak
+formospeech/cohere-transcribe-03-2026-taiwanese-hakka	May 12	https://huggingface.co/models?language=hak
+formospeech/omnivoice-hakka-community-1	May 12	https://huggingface.co/models?language=hak
+lopatnov/glotlid	May 29	https://huggingface.co/models?language=hak
+Jasper881108/whisper-small-zh	Jul 18, 2023	https://huggingface.co/models?other=zh-TW
+Jasper881108/whisper-medium-zh	Jul 18, 2023	https://huggingface.co/models?other=zh-TW
+NeroUCH/Bailong-instruct-7B-GGUF	Feb 16, 2024	https://huggingface.co/models?other=zh-TW
+Luigi/whisper-small-zh_tw-ct2	Apr 9	https://huggingface.co/models?other=zh-TW
+DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF	about 6 hours ago	https://huggingface.co/models?other=zh
+LiquidAI/LFM2.5-2.6B	about 22 hours ago	https://huggingface.co/models?other=zh
+mistralai/Shieldstral-1.0-3B	3 days ago	https://huggingface.co/models?other=zh
+lightx2v/Minimax-h3-Turbo	about 18 hours ago	https://huggingface.co/models?other=zh
+LiquidAI/LFM2.5-2.6B-GGUF	1 day ago	https://huggingface.co/models?other=zh
+zai-org/GLM-5.2	Jul 2	https://huggingface.co/models?other=zh
+Kwaipilot/KAT-Coder-V2.5-Dev	11 days ago	https://huggingface.co/models?other=zh
+Audio8/Audio8-TTS-Preview-0.6b	8 days ago	https://huggingface.co/models?other=zh
+LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-V7-GGUF	about 16 hours ago	https://huggingface.co/models?other=zh
+DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF	1 day ago	https://huggingface.co/models?other=zh
+HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive	Apr 17	https://huggingface.co/models?other=zh
+openai/whisper-large-v3	Aug 12, 2024	https://huggingface.co/models?other=zh
+drowzeys/keys-DeepSeekV4-Flash-GA-0731-Dspark-Abliterated-32-32	7 days ago	https://huggingface.co/models?other=zh
+Nanbeige/Nanbeige4.2-3B	6 days ago	https://huggingface.co/models?other=zh
+ai9stars/G9v3-39A5B	5 days ago	https://huggingface.co/models?other=zh
+Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF	1 day ago	https://huggingface.co/models?other=zh
+sensenova/SenseNova-U1.5-8B-MoT-Preview	4 days ago	https://huggingface.co/models?other=zh
+jdopensource/JoyAI-Video-Edit	3 days ago	https://huggingface.co/models?other=zh
+Audio8/Audio8-ASR-0.1B	24 days ago	https://huggingface.co/models?other=zh
+fishaudio/s2-pro	Mar 11	https://huggingface.co/models?other=zh
+bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF	15 days ago	https://huggingface.co/models?other=zh
+LiquidAI/LFM2.5-2.6B-Base	4 days ago	https://huggingface.co/models?other=zh
+DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-MTP	3 days ago	https://huggingface.co/models?other=zh
+Lightricks/LTX-2.3	6 days ago	https://huggingface.co/models?other=zh
+microsoft/VibeVoice-ASR-BitNet	15 days ago	https://huggingface.co/models?other=zh
+nvidia/nemotron-3.5-asr-streaming-0.6b	3 days ago	https://huggingface.co/models?other=zh
+Audio8/Audio8-TTS-Preview-0.6B-ONNX-INT4	6 days ago	https://huggingface.co/models?other=zh
+HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive	Jun 5	https://huggingface.co/models?other=zh
+LiquidAI/LFM2.5-2.6B-MLX	2 days ago	https://huggingface.co/models?other=zh
+ASLP-lab/MeanVC2	5 days ago	https://huggingface.co/models?other=zh
+mistralai/NemoChonk-Nano-95B-A7B-Preview	about 7 hours ago	https://huggingface.co/models?language=zh
+ACE-Music/ACE-Music-V1-Flash	7 days ago	https://huggingface.co/models?language=zh
+mistralai/NemoChonk-Flash-422B-A24B-Preview	about 7 hours ago	https://huggingface.co/models?language=zh
+Lightricks/LTX-2.5	23 days ago	https://huggingface.co/models?language=zh
+fishaudio/realtime1-mini-thinker	4 days ago	https://huggingface.co/models?language=zh
+SC117/Qwen4-35B-A3B-abliterated-UD-GGUF	3 days ago	https://huggingface.co/models?language=zh
+Nanbeige/Nanbeige4.3-3B	8 days ago	https://huggingface.co/models?language=zh
+CohereLabs/cohere-transcribe-2.0	4 days ago	https://huggingface.co/models?language=zh
+unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF	about 12 hours ago	https://huggingface.co/models?language=zh
+sergiogmn/Qwen4-35B-A3B-Cyber-GGUF	about 15 hours ago	https://huggingface.co/models?language=zh
+nokeepai/Qwen4-35B-A3B-Unbound	5 days ago	https://huggingface.co/models?language=zh
+fishaudio/realtime1-mini-atd	3 days ago	https://huggingface.co/models?language=zh
+Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw	3 days ago	https://huggingface.co/models?language=zh
+orcarouter/Qwen4-35B-A3B-abliterated-GGUF	10 days ago	https://huggingface.co/models?language=zh
+mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF	about 1 month ago	https://huggingface.co/models?language=zh
+HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Balanced	4 days ago	https://huggingface.co/models?language=zh
+LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA	11 days ago	https://huggingface.co/models?language=zh
+PaddlePaddle/PaddleOCR-VL-1.8	2 days ago	https://huggingface.co/models?language=zh
+sensenova/SenseNova-Realita-V1.0	7 days ago	https://huggingface.co/models?language=zh
+LumineResearch/Lumine2	17 days ago	https://huggingface.co/models?language=zh
+Nanbeige/Nanbeige4.3-3B-GGUF	10 days ago	https://huggingface.co/models?language=zh
+SC117/Qwen4-35B-A3B-abliterated-Strata	3 days ago	https://huggingface.co/models?language=zh
+CohereLabs/cohere-transcribe-2.0-nano	4 days ago	https://huggingface.co/models?language=zh
+dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED	4 days ago	https://huggingface.co/models?language=zh
+zai-org/GLM-5.3	Oct 14	https://huggingface.co/models?language=zh
+OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored	40 minutes ago	https://huggingface.co/models?language=zh
+SC117/Qwen4-35B-A3B-abliterated-Basalt	3 days ago	https://huggingface.co/models?language=zh
+openbmb/MiniCPM5-15B-A2.5B	5 days ago	https://huggingface.co/models?language=zh
+fishaudio/drama-3	Oct 29	https://huggingface.co/models?language=zh
+SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF	3 days ago	https://huggingface.co/models?language=zh
+theta/MBTI-ckiplab-bert	Jan 10, 2023	https://huggingface.co/models?other=zh-tw
+theta/Argument_Type_Bert	Jul 11, 2022	https://huggingface.co/models?other=zh-tw
+theta/sentcore	Aug 9, 2022	https://huggingface.co/models?other=zh-tw
+feabries/TaiwanWordTranslator-v0.1	Feb 17, 2024	https://huggingface.co/models?other=zh-tw
+lianghsun/Llama-3.2-Taiwan-Legal-3B-Instruct	Nov 22, 2024	https://huggingface.co/models?other=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B	Apr 2, 2025	https://huggingface.co/models?other=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B-Instruct	Jan 9, 2025	https://huggingface.co/models?other=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 15, 2025	https://huggingface.co/models?other=zh-tw
+QuantFactory/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 3, 2025	https://huggingface.co/models?other=zh-tw
+QuantFactory/Llama-3.2-Taiwan-3B-GGUF	Jan 4, 2025	https://huggingface.co/models?other=zh-tw
+itlwas/Llama-3.2-Taiwan-3B-Q4_K_M-GGUF	Jan 15, 2025	https://huggingface.co/models?other=zh-tw
+itlwas/Llama-3.2-Taiwan-3B-Instruct-Q4_K_M-GGUF	Jan 15, 2025	https://huggingface.co/models?other=zh-tw
+DavidLanz/Llama-3.2-Taiwan-3B-Instruct	Feb 17, 2025	https://huggingface.co/models?other=zh-tw
+mradermacher/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 21, 2025	https://huggingface.co/models?other=zh-tw
+mradermacher/Llama-3.2-Taiwan-3B-Instruct-i1-GGUF	Jan 21, 2025	https://huggingface.co/models?other=zh-tw
+DavidLanz/Llama-3.2-Taiwan-3B-Instruct-GGUF	Feb 18, 2025	https://huggingface.co/models?other=zh-tw
+lianghsun/Marble-3B	Mar 20, 2025	https://huggingface.co/models?other=zh-tw
+lianghsun/Marble-3B-Instruct	Mar 29, 2025	https://huggingface.co/models?other=zh-tw
+lianghsun/F1-24B-Reasoner	Jul 9, 2025	https://huggingface.co/models?other=zh-tw
+aqweteddy/AuroraX-Reranker-Base-v1.0	Nov 14, 2025	https://huggingface.co/models?other=zh-tw
+theta/MBTI-ckiplab-bert	Jan 10, 2023	https://huggingface.co/models?language=zh-tw
+theta/Argument_Type_Bert	Jul 11, 2022	https://huggingface.co/models?language=zh-tw
+theta/sentcore	Aug 9, 2022	https://huggingface.co/models?language=zh-tw
+feabries/TaiwanWordTranslator-v0.1	Feb 17, 2024	https://huggingface.co/models?language=zh-tw
+lianghsun/Llama-3.2-Taiwan-Legal-3B-Instruct	Nov 22, 2024	https://huggingface.co/models?language=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B	Apr 2, 2025	https://huggingface.co/models?language=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B-Instruct	Jan 9, 2025	https://huggingface.co/models?language=zh-tw
+lianghsun/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 15, 2025	https://huggingface.co/models?language=zh-tw
+QuantFactory/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 3, 2025	https://huggingface.co/models?language=zh-tw
+QuantFactory/Llama-3.2-Taiwan-3B-GGUF	Jan 4, 2025	https://huggingface.co/models?language=zh-tw
+itlwas/Llama-3.2-Taiwan-3B-Q4_K_M-GGUF	Jan 15, 2025	https://huggingface.co/models?language=zh-tw
+itlwas/Llama-3.2-Taiwan-3B-Instruct-Q4_K_M-GGUF	Jan 15, 2025	https://huggingface.co/models?language=zh-tw
+DavidLanz/Llama-3.2-Taiwan-3B-Instruct	Feb 17, 2025	https://huggingface.co/models?language=zh-tw
+mradermacher/Llama-3.2-Taiwan-3B-Instruct-GGUF	Jan 21, 2025	https://huggingface.co/models?language=zh-tw
+mradermacher/Llama-3.2-Taiwan-3B-Instruct-i1-GGUF	Jan 21, 2025	https://huggingface.co/models?language=zh-tw
+DavidLanz/Llama-3.2-Taiwan-3B-Instruct-GGUF	Feb 18, 2025	https://huggingface.co/models?language=zh-tw
+lianghsun/Marble-3B	30 days ago	https://huggingface.co/models?language=zh-tw
+lianghsun/Marble-3B-Instruct	Mar 29, 2025	https://huggingface.co/models?language=zh-tw
+lianghsun/F1-24B-Reasoner	Jul 9, 2025	https://huggingface.co/models?language=zh-tw
+aqweteddy/AuroraX-Reranker-Base-v1.0	Nov 14, 2025	https://huggingface.co/models?language=zh-tw
+NbAiLab/whisper-large-sme	Feb 10	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+simonl0909/whisper-large-v2-cantonese	Sep 30, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+vumichien/whisper-large-v2-mix-jp	Sep 11, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+byoussef/whisper-large-v2-Ko	Sep 16, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-spanish	Sep 12, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+golesheed/whisper-native-elderly-9-dutch	Feb 6, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+unanam/finetuning_dog	Mar 29, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+unanam/whisper-large-dog	Apr 5, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+daisyyedda/whisper-large-v2-atcosim_corpus	Jul 14, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+ivrit-ai/faster-whisper-v2-d4	Sep 25, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+sagarchapara/whisper-small-tel	Mar 12	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+vumichien/whisper-large-v2-jp	Sep 12, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+mikr/whisper-large2-czech-cv11	Dec 21, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+mikr/whisper-large2-czech-cv11-v2	Sep 12, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+kpriyanshu256/whisper-large-v2-cy-500-32-1e-05	Sep 14, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+mikr/whisper-large2-hu-cv11	Sep 12, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+mikr/whisper-audio-concat-test	Dec 21, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+EdoAbati/whisper-large-v2-it	Feb 3, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+thomas0104/whisper_large_v2_nan_tw	Sep 27, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+thomas0104/whisper-large-v2-nan-tw-only-char	Sep 18, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+thomas0104/large_v2_nan_tw_so_short_30s	Sep 13, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-greek	Nov 11, 2024	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-french	Jan 29	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-german	Sep 13, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Apocalypse-19/whisper-large-odiya	Jul 19, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-italian	Sep 12, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Sandiago21/whisper-large-v2-german-2	Jan 29	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_partial	Jul 24, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_partial_40epoch	Jul 25, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Jungwonchang/whisper_finetune_ksponspeech_2000steps	Jul 25, 2023	https://huggingface.co/models?other=base_model:finetune:openai/whisper-large-v2
+Xenova/whisper-large-v2	12 days ago	https://huggingface.co/models?other=base_model:quantized:openai/whisper-large-v2
+NbAiLab/salmon-whisper-large-smj-lr7e-5	Dec 7, 2023	https://huggingface.co/models?other=base_model:quantized:openai/whisper-large-v2
+rishabbahal/whisper-large-v2-hindi-100steps	13 days ago	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+flozi00/whisper-large-german-lora-cv13	May 28	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+nrshoudi/Whisper-small-Arabic-phoneme	Nov 3, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-nsc-test-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-hindi-100steps	Oct 10, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+Masa1028/openai-whisper-large-v2-60-26000-colab	Oct 5, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+pepoo20/whisper_lora_big-LORA-colab	Oct 6, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+pepoo20/lora_big	Oct 7, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+pepoo20/lora_3	Oct 7, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+anzorq/openai-whisper-large-v2-LORA-colab	Oct 9, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+hasibirok0/whisper-large-v2-bengali-3000steps	Oct 9, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+Yuhthe/openai-whisper-large-v2-LORA-colab	Oct 11, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+Satyam/whisper_Satyam	Oct 27, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+Satyam/Peft_Whisper	Oct 27, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+bilal134191/whisper-large-v2-ur-finetuned	Oct 31, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-Biology-Fine-tuning-100steps	Nov 3, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-Biology-Fine-tuning-500steps	Nov 4, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+Jungwonchang/openai-whisper-large-v2-LORA-hi-transcribe-colab	Nov 7, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+mfidabel/int8-whisper-large-v2-asr-gn	Nov 13, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-Biology-Fine-tuning-mul-500steps	Nov 15, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-Biology-Fine-tuning-mul-200steps	Nov 15, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_1-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_4-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_8-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_2-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_5-100steps	Nov 20, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_9-100steps	Nov 21, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_7-100steps	Nov 21, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+ImNobody/whisper-large-v2-NSC_Korpora_6-100steps	Nov 21, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2
+User1115/whisper-large-v2-test-singleWord-200steps	Nov 22, 2023	https://huggingface.co/models?other=base_model:adapter:openai/whisper-large-v2

@@ -1,0 +1,9 @@
+tag	n	meta	types	key	shape	offset	SHA256
+B	1259	{'format': 'pt'}	Counter({'F32': 1259})	model.decoder.embed_tokens.weight	[51865, 1280]	2444072	0f19a5250ae6757335912b7931bf2d1c2632641b41c8cfdc57e068a39d7e385f
+B	1259	{'format': 'pt'}	Counter({'F32': 1259})	proj_out.weight	-	-	-
+B	1259	{'format': 'pt'}	Counter({'F32': 1259})	model.decoder.embed_positions.weight	[448, 1280]	150312	346749f85a0d38259e3cab24900f87aa83a8ffeff676298014a7cde98ef15dac
+B	1259	{'format': 'pt'}	Counter({'F32': 1259})	model.encoder.embed_positions.weight	[1500, 1280]	3647131432	895176f0c776615f074ac4cd2657c7ca3e25e0595bc6249937758ede5468df92
+P	1260	{'format': 'pt'}	Counter({'F16': 1260})	model.decoder.embed_tokens.weight	[51865, 1280]	1296824	54dc6c5654054bd30587f940289ab6a0fe3cbbce68a9c128e6654ac19f7f0571
+P	1260	{'format': 'pt'}	Counter({'F16': 1260})	proj_out.weight	[51865, 1280]	3086759864	54dc6c5654054bd30587f940289ab6a0fe3cbbce68a9c128e6654ac19f7f0571
+P	1260	{'format': 'pt'}	Counter({'F16': 1260})	model.decoder.embed_positions.weight	[448, 1280]	149944	44123eb021b4ee84233347fa0d319a04540b1c2c7f5aa4d010104525f7547fa8
+P	1260	{'format': 'pt'}	Counter({'F16': 1260})	model.encoder.embed_positions.weight	[1500, 1280]	1823640504	085217fad2ce19d5f894ba558e3fcad39ad585da1a5ed9ac27fc698a645e4839

@@ -1,0 +1,6009 @@
+{
+ "repo": "MediaTek-Research/Breeze-ASR-25",
+ "createdAt": "2025-06-06T02:13:02.000Z",
+ "lastModified": "2025-07-08T07:38:12.000Z",
+ "sha": "cffe7ccb404d025296a00758d0a33468bec3a9d0",
+ "gated": false,
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "zh",
+   "en"
+  ],
+  "base_model": [
+   "openai/whisper-large-v2"
+  ],
+  "pipeline_tag": "automatic-speech-recognition"
+ },
+ "tags": [
+  "safetensors",
+  "whisper",
+  "automatic-speech-recognition",
+  "zh",
+  "en",
+  "arxiv:2506.11130",
+  "base_model:openai/whisper-large-v2",
+  "base_model:finetune:openai/whisper-large-v2",
+  "license:apache-2.0",
+  "region:us"
+ ],
+ "files": [
+  {
+   "path": ".gitattributes",
+   "size": 1609,
+   "lfs_sha256": null,
+   "blob_id": "7b8dd44b82a709cb594f74176e3ec951afea2bc9"
+  },
+  {
+   "path": "BreezeASR25.png",
+   "size": 208751,
+   "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4",
+   "blob_id": "a51562367f98aa4a1af3d1e1d3f1076dee8fee8d"
+  },
+  {
+   "path": "LICENSE",
+   "size": 12624,
+   "lfs_sha256": null,
+   "blob_id": "9b2c5698fd50e5a6b5a9a3dc9808f529ca4fb290"
+  },
+  {
+   "path": "README.md",
+   "size": 8442,
+   "lfs_sha256": null,
+   "blob_id": "34eed8a2bc80495f56dc1af564d00fb0aa97f737"
+  },
+  {
+   "path": "added_tokens.json",
+   "size": 34604,
+   "lfs_sha256": null,
+   "blob_id": "e3d256c988462aa153dcabe2aa38b8e9b436c06f"
+  },
+  {
+   "path": "breezeasrpipe.png",
+   "size": 250678,
+   "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0",
+   "blob_id": "2579b3390290a22d15a6ad37086f52a7c77fe4b0"
+  },
+  {
+   "path": "config.json",
+   "size": 2281,
+   "lfs_sha256": null,
+   "blob_id": "c4b4ac4f3cdeafbbb975a7ca92c2d3aef7e7811e"
+  },
+  {
+   "path": "generation_config.json",
+   "size": 4289,
+   "lfs_sha256": null,
+   "blob_id": "b8fee016ab00ad0b7e10ab96fdaa9b50d67f5e54"
+  },
+  {
+   "path": "merges.txt",
+   "size": 493869,
+   "lfs_sha256": null,
+   "blob_id": "6038932a2a1f09a66991b1c2adae0d14066fa29e"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 3086761032,
+   "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6",
+   "blob_id": "be2b3fd797648df3c8388333965f605e571bde70"
+  },
+  {
+   "path": "normalizer.json",
+   "size": 52666,
+   "lfs_sha256": null,
+   "blob_id": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0"
+  },
+  {
+   "path": "optimizer.bin",
+   "size": 3624447515,
+   "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712",
+   "blob_id": "fc263f379f0d16eec1e878612a4cb574afdfe369"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 339,
+   "lfs_sha256": null,
+   "blob_id": "91876762a536a746d268353c5cba57286e76b058"
+  },
+  {
+   "path": "random_states_0.pkl",
+   "size": 16100,
+   "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa",
+   "blob_id": "cc96d4ad2f04f39d5bf33522eac295f6e253152e"
+  },
+  {
+   "path": "random_states_1.pkl",
+   "size": 16100,
+   "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6",
+   "blob_id": "9fdf8d314561b5712062defd3e5b67cbfae9bc46"
+  },
+  {
+   "path": "random_states_2.pkl",
+   "size": 16100,
+   "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02",
+   "blob_id": "f111dbbbc3bbdaa108c7f5c558420eef69cfb7c4"
+  },
+  {
+   "path": "random_states_3.pkl",
+   "size": 16100,
+   "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de",
+   "blob_id": "ffafdf59ba3552d9626858ee3e991f89eff1da64"
+  },
+  {
+   "path": "random_states_4.pkl",
+   "size": 16100,
+   "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35",
+   "blob_id": "876835ee36189a563639538de49d05b919906682"
+  },
+  {
+   "path": "random_states_5.pkl",
+   "size": 16100,
+   "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e",
+   "blob_id": "4f982304c0b7a0f757cfa4ccb14eeee356c8c8e3"
+  },
+  {
+   "path": "random_states_6.pkl",
+   "size": 16100,
+   "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea",
+   "blob_id": "33fa939b867de90faca63d1a9a72350df9915c6d"
+  },
+  {
+   "path": "random_states_7.pkl",
+   "size": 16100,
+   "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2",
+   "blob_id": "7a94464174ae56a4307f0dd01921b80277181927"
+  },
+  {
+   "path": "scheduler.bin",
+   "size": 1064,
+   "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267",
+   "blob_id": "654cc82138d868a94737c9443422c6d0bfbb4254"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 2194,
+   "lfs_sha256": null,
+   "blob_id": "bf69932dca4b3719b59fdd8f6cc1978109509f6c"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 3930832,
+   "lfs_sha256": null,
+   "blob_id": "1df22e83f1fce4ac6936884d7cbb62c08001a578"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 282733,
+   "lfs_sha256": null,
+   "blob_id": "3a3135f5ee273211fc8205b98a2530cb4d5e50dc"
+  },
+  {
+   "path": "vocab.json",
+   "size": 835550,
+   "lfs_sha256": null,
+   "blob_id": "d7016e21da8776c8a9d577d0f559600f09a240eb"
+  },
+  {
+   "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+   "size": 6173616862,
+   "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+   "blob_id": "15360922dbaf2fd4376c490214f06cec4e2033a5"
+  },
+  {
+   "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt",
+   "size": 3087008569,
+   "lfs_sha256": "9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690",
+   "blob_id": "a50426a1476d50c6a8bcf4fab2058d5e09105731"
+  }
+ ],
+ "refs": {
+  "tags": [],
+  "branches": [
+   {
+    "name": "main",
+    "ref": "refs/heads/main",
+    "targetCommit": "cffe7ccb404d025296a00758d0a33468bec3a9d0"
+   }
+  ],
+  "converts": []
+ },
+ "commits": [
+  {
+   "id": "cffe7ccb404d025296a00758d0a33468bec3a9d0",
+   "date": "2025-07-08T07:38:12.000Z",
+   "title": "Add pipeline tag🙏🏻 (#1)",
+   "authors": [
+    "Splend1dchan",
+    "merve"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8442,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt",
+     "size": 3087008569,
+     "lfs_sha256": "9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690"
+    }
+   ]
+  },
+  {
+   "id": "6cb3227fa11e0a60b80a6977f7341d4210d917cf",
+   "date": "2025-06-22T15:19:01.000Z",
+   "title": "Upload breeze-asr-25.pt",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt",
+     "size": 3087008569,
+     "lfs_sha256": "9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690"
+    }
+   ]
+  },
+  {
+   "id": "09a19d2e298ceaa469fc640017ab7a955108cafe",
+   "date": "2025-06-22T14:43:51.000Z",
+   "title": "Rename whisper-github/05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b/breeze-asr-25.pt to whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    },
+    {
+     "path": "whisper-github/9c94a3554ff4f0de83494e2ed7ba5826efa74bd87955c034b4d0fd681746b690/breeze-asr-25.pt",
+     "size": 34086912,
+     "lfs_sha256": "b4d04cd8b0fc1218704cfe1cfbd8ab85f8ac5e2277947b164378f786e6c2afbc"
+    }
+   ]
+  },
+  {
+   "id": "6621bf8f42db0653aefddf9640be41484a4ba5fa",
+   "date": "2025-06-22T14:38:36.000Z",
+   "title": "Upload breeze-asr-25.pt",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b/breeze-asr-25.pt",
+     "size": 34086912,
+     "lfs_sha256": "b4d04cd8b0fc1218704cfe1cfbd8ab85f8ac5e2277947b164378f786e6c2afbc"
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    }
+   ]
+  },
+  {
+   "id": "764728c5d1a13623def90622dc192f01b866ff2c",
+   "date": "2025-06-22T14:37:54.000Z",
+   "title": "Delete 05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    }
+   ]
+  },
+  {
+   "id": "8046461639f585875197f577b768905ba1544434",
+   "date": "2025-06-22T14:37:33.000Z",
+   "title": "Create 05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b/",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "05c8cccb6f2551c747b2ddfe975c240e573deba14329d07514a136df5a84671b",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    }
+   ]
+  },
+  {
+   "id": "3bfcb0d16a4d5add7e1e7bc6303bde557f9dfd1f",
+   "date": "2025-06-20T09:41:44.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8399,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    }
+   ]
+  },
+  {
+   "id": "9815725423ca2349dd625d6d61bb0147bec05caf",
+   "date": "2025-06-20T08:42:54.000Z",
+   "title": "Upload whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt with huggingface_hub",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": "whisper-github",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f",
+     "size": 0,
+     "lfs_sha256": null
+    },
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8096,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    },
+    {
+     "path": "whisper-github/45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f/breeze-asr-25.pt",
+     "size": 6173616862,
+     "lfs_sha256": "45df9c218f2037858b44e3af693bd063ad05bccc09eb0fb7a9a8c035859def3f"
+    }
+   ]
+  },
+  {
+   "id": "11e953fde5b4959fb3bde668079758b54c2529cc",
+   "date": "2025-06-19T10:19:02.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8096,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "f6c8733584704be862d40e195e837476d4ebfd69",
+   "date": "2025-06-19T10:02:08.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8064,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "9824b7078977582deac8a3109f3534f2b62df276",
+   "date": "2025-06-19T09:38:23.000Z",
+   "title": "img",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 208751,
+     "lfs_sha256": "c3c8ae2188e2fa2d1053d7a1ad3f88f12aae15b7c1d961d808f45491ef5407e4"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8156,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "317604eb1e37ee5f87e0470bec0aafde395cd9ae",
+   "date": "2025-06-19T09:33:19.000Z",
+   "title": "Delete BreezeASR25.png",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8147,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "5a1d5b4b4b349d5e57dfd7863860baa64c26625c",
+   "date": "2025-06-19T09:32:56.000Z",
+   "title": "Delete 25.png",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8147,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "d077c58dd3da517183e723c71c2c169db0538969",
+   "date": "2025-06-19T09:14:19.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "25.png",
+     "size": 170805,
+     "lfs_sha256": "427d8fdbc6d42ac0fdbcdb5cfeb93cdcec68a8cac561c62249f13c191244de1d"
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8147,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "d6f2b3fa734ce0ba1864a50a3137191fdf6ab862",
+   "date": "2025-06-19T08:29:32.000Z",
+   "title": "img",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "25.png",
+     "size": 170805,
+     "lfs_sha256": "427d8fdbc6d42ac0fdbcdb5cfeb93cdcec68a8cac561c62249f13c191244de1d"
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8123,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "dd8bb562d44eab025d1764dac62d4c059b493b4b",
+   "date": "2025-06-19T07:16:48.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 8132,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "c2c8dbb92ff0b021ec51552664c26d00ce4cc391",
+   "date": "2025-06-19T07:10:19.000Z",
+   "title": "Rename twister.png to breezeasrpipe.png",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7782,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "breezeasrpipe.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "0cba401d22e3f8c762a96459161e70dc1995ac45",
+   "date": "2025-06-19T06:25:43.000Z",
+   "title": "Upload BreezeASR25.png",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 133811,
+     "lfs_sha256": "87e1dfa30377326df76588f85590c6c2b999454660c951dffd658afc84c0008b"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7782,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "f51418cfebdd3b4675a498d64bc087739e127c63",
+   "date": "2025-06-19T06:21:18.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 118617,
+     "lfs_sha256": "0225c312e68acc8f95247dedeafe343c14fdcef2b090e5c4ef12196470843089"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7782,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "c807412335a34bceadde76753ac8cb0733444904",
+   "date": "2025-06-19T06:20:44.000Z",
+   "title": "Upload BreezeASR25.png",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "BreezeASR25.png",
+     "size": 118617,
+     "lfs_sha256": "0225c312e68acc8f95247dedeafe343c14fdcef2b090e5c4ef12196470843089"
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7784,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "9733c4eb73329b630cb87b2d30cc261d83bf4e33",
+   "date": "2025-06-19T05:51:53.000Z",
+   "title": "Create LICENSE",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "LICENSE",
+     "size": 12624,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7784,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "ee2e04acd587b6d13d1c6e95b36b9aa011b58fab",
+   "date": "2025-06-19T05:12:14.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 7784,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "5542f59dc4f8780f31509fff816ede5cfcc53565",
+   "date": "2025-06-19T04:10:17.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6738,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "ff743a6f4f2c1b4b770e91521ffd49c94d597270",
+   "date": "2025-06-18T04:26:53.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6143,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "3e47c29c8150ce2b47f9474610582693c7246fba",
+   "date": "2025-06-17T11:28:59.000Z",
+   "title": "improve",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6119,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "04119f18e71b823a19ed47e31b4e92838c2df58d",
+   "date": "2025-06-17T11:06:14.000Z",
+   "title": "WERR",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6125,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "08e8b33ddde6b6a602420cb02542f49b67ce74ac",
+   "date": "2025-06-17T11:05:02.000Z",
+   "title": "WERR",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6125,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "8e6a5aa1f72cf8693b254d6dcb334ad67d080964",
+   "date": "2025-06-16T17:08:55.000Z",
+   "title": "twister",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6013,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": "02fa6639431dee5156e17e1fda1da5741f69bb92daf2b354444cf5b0c45e1c93"
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "adc4f21497da102ef13b8a3012512713cb8daf59",
+   "date": "2025-06-16T17:02:55.000Z",
+   "title": "Track twister.png with Git LFS",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1609,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6009,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "cc6ef7aa5246a957556956ba5c86dfd3e70e18d1",
+   "date": "2025-06-16T16:57:25.000Z",
+   "title": "img",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1567,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6009,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twister.png",
+     "size": 250678,
+     "lfs_sha256": "f9d3a2a494ec9c65dc9ade5c1371c85f37f3c8999fe941ab76688eb8ec9e63b0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "67e11d93e7dba59e0745a2346bd4ef1c0fef0fdd",
+   "date": "2025-06-16T16:53:26.000Z",
+   "title": "image",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6009,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "72fcf7b26f17951b9cce3820686644804990a164",
+   "date": "2025-06-16T16:51:54.000Z",
+   "title": "Add image to README",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5959,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "twi.png",
+     "size": 51856,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "e12e21c125b6577c719593cac4645032ea37178d",
+   "date": "2025-06-16T16:45:55.000Z",
+   "title": "code",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5959,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "f67ed128d6c4d0031645a76172f04d8ee97279b6",
+   "date": "2025-06-16T09:58:44.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5958,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "db254cb22ee5363ba41009659cea6e30be8a52f7",
+   "date": "2025-06-16T09:57:07.000Z",
+   "title": "Delete log.txt",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5874,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "c56989ce9c5f53d9c390d8e93095c85dcbd0826b",
+   "date": "2025-06-16T09:49:52.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5874,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "c7b020cd1c9c19c8bdba01255a918056b920fa1e",
+   "date": "2025-06-16T09:48:04.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5863,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "4ae75562bebaee99813e2a9ca7b1cb8da165008f",
+   "date": "2025-06-16T09:46:51.000Z",
+   "title": "Update README.md",
+   "authors": [
+    "Splend1dchan"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 6447,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "a55574d64ac23aa8e71e7513890997a5fa482828",
+   "date": "2025-06-09T16:57:30.000Z",
+   "title": "update",
+   "authors": [
+    "FengTing"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 5216,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "49abd9e055fa0259d723983fc0fea0c377698c9e",
+   "date": "2025-06-09T16:28:37.000Z",
+   "title": "readme",
+   "authors": [
+    "FengTing"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "README.md",
+     "size": 4044,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "7eab13e584f542f9ea7a96995bbffd90b6f33c29",
+   "date": "2025-06-06T02:15:46.000Z",
+   "title": "Initial commit of model files.",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    },
+    {
+     "path": "added_tokens.json",
+     "size": 34604,
+     "lfs_sha256": null
+    },
+    {
+     "path": "config.json",
+     "size": 2281,
+     "lfs_sha256": null
+    },
+    {
+     "path": "generation_config.json",
+     "size": 4289,
+     "lfs_sha256": null
+    },
+    {
+     "path": "log.txt",
+     "size": 36358,
+     "lfs_sha256": null
+    },
+    {
+     "path": "merges.txt",
+     "size": 493869,
+     "lfs_sha256": null
+    },
+    {
+     "path": "model.safetensors",
+     "size": 3086761032,
+     "lfs_sha256": "c5d952b3bc03ea277209aff0ef5b5c4c055d74449ff794c02d8f4e315fdef6b6"
+    },
+    {
+     "path": "normalizer.json",
+     "size": 52666,
+     "lfs_sha256": null
+    },
+    {
+     "path": "optimizer.bin",
+     "size": 3624447515,
+     "lfs_sha256": "7caa92139b73ab62c00c9fbea93ae8b40593da681f4b85cb1a101234c14b6712"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 339,
+     "lfs_sha256": null
+    },
+    {
+     "path": "random_states_0.pkl",
+     "size": 16100,
+     "lfs_sha256": "ca0bd54f019f0d5bf91b6fb095c13d2899e4e2e95f27b86d1dd7930b6a953faa"
+    },
+    {
+     "path": "random_states_1.pkl",
+     "size": 16100,
+     "lfs_sha256": "9a664df1fd6d03e93352bf01dc87b1a2c98abfe411804839a4aaef4f52fc77e6"
+    },
+    {
+     "path": "random_states_2.pkl",
+     "size": 16100,
+     "lfs_sha256": "afe4b76c7fb9d603633773533835bc8e83a6686ba9dada4c42b9559c4e3bab02"
+    },
+    {
+     "path": "random_states_3.pkl",
+     "size": 16100,
+     "lfs_sha256": "60cc7c596d849dcd228269ff43ed56c05523b9efa039185e26279df49e21f4de"
+    },
+    {
+     "path": "random_states_4.pkl",
+     "size": 16100,
+     "lfs_sha256": "bd791d250fbcce1200d6689a918f14b2fa0a3cd5a4e2a41c1f81e5bec95d7b35"
+    },
+    {
+     "path": "random_states_5.pkl",
+     "size": 16100,
+     "lfs_sha256": "c7e3c7f93a2bf131e69bf5b92ca5ce5ea78905be977fb66f4b7d748669c5731e"
+    },
+    {
+     "path": "random_states_6.pkl",
+     "size": 16100,
+     "lfs_sha256": "bb06b020fc3b032a835b0f5fd885a289f907e017b309c55a6eae6f26c073a3ea"
+    },
+    {
+     "path": "random_states_7.pkl",
+     "size": 16100,
+     "lfs_sha256": "a6290c1a78c5cd3a6d2d5ce7b44cb3dca4869d795cc7b09fb8750c57d46ed4f2"
+    },
+    {
+     "path": "scheduler.bin",
+     "size": 1064,
+     "lfs_sha256": "70608a220221fe326b11f9beb3e4d3f346c0f5f4e10df3e0010e3b73be643267"
+    },
+    {
+     "path": "special_tokens_map.json",
+     "size": 2194,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 3930832,
+     "lfs_sha256": null
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 282733,
+     "lfs_sha256": null
+    },
+    {
+     "path": "vocab.json",
+     "size": 835550,
+     "lfs_sha256": null
+    }
+   ]
+  },
+  {
+   "id": "a6bd8767ddb8b17c5e3aed6202bacc3793c1cb1b",
+   "date": "2025-06-06T02:13:02.000Z",
+   "title": "initial commit",
+   "authors": [
+    "WTForbes"
+   ],
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 1519,
+     "lfs_sha256": null
+    }
+   ]
+  }
+ ]
+}

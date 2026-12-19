@@ -1,0 +1,28 @@
+repo	url	filename_mentions	dims
+phate334/Breeze-ASR-26-float16-CT2	https://huggingface.co/phate334/Breeze-ASR-26-float16-CT2/commit/cd241b7f47f4a9c731dc65ca60e3a031d80eb95c	model.bin	////
+ILRDF/whisper-large-v2-formosan-all	https://huggingface.co/ILRDF/whisper-large-v2-formosan-all/commit/8384dadba7c07ee775f942c714b67b2b965de193		1280/32/32/80/51865
+jonatasgrosman/whisper-large-zh-cv11	https://huggingface.co/jonatasgrosman/whisper-large-zh-cv11/tree/005e30561e6066e639e2639906329db0b9779fec	pytorch_model.bin	////
+ivrit-ai/whisper-v2-d4	https://huggingface.co/ivrit-ai/whisper-v2-d4/blob/main/config.json		1280/32/32/80/51865
+ivrit-ai/whisper-v2-d4	https://huggingface.co/ivrit-ai/whisper-v2-d4/tree/f0e1ec937dd3a8b11bca28496684d9374b44d6f6	model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors	////
+ivrit-ai/whisper-v2-d4	https://huggingface.co/ivrit-ai/whisper-v2-d4/commit/4a6ed33da26519ba175cb2fa54bd3a7a408cfabb	model-00001-of-00002.safetensors|model-00002-of-00002.safetensors	////
+AImpower/StutteredSpeechASR	https://huggingface.co/AImpower/StutteredSpeechASR/tree/main	model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors	////
+AImpower/StutteredSpeechASR	https://huggingface.co/AImpower/StutteredSpeechASR/tree/037c4fceb1b2c2424adadbba4929810e6633c848	model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors	////
+AImpower/StutteredSpeechASR	https://huggingface.co/AImpower/StutteredSpeechASR/commit/61e329655c494a85bfa69d4a33fc9888a6a34618	model-00001-of-00002.safetensors|model-00002-of-00002.safetensors	1280/32/32/80/51865
+ILRDF/whisper-large-v2-formosan-all	https://huggingface.co/ILRDF/whisper-large-v2-formosan-all/commit/8384dadba7c07ee775f942c714b67b2b965de193		1280/32/32/80/51865
+Jobaula/whisper-medium-nan-tw-common-voice	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/tree/main	pytorch_model.bin|model.safetensors	////
+Jobaula/whisper-medium-nan-tw-common-voice	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/tree/53d80d315104b0a502e44f881e384cfad3470b43	pytorch_model.bin|model.safetensors	////
+Jobaula/whisper-medium-nan-tw-common-voice	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/commit/b0fb6ae0d11ec01c7edae6660d50744bf61b1921	model.safetensors	////
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/blob/a203a0643130bda36337f86f7f3260506de5373d/pytorch_model.bin	pytorch_model.bin	////
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/tree/main	pytorch_model.bin	////
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/tree/a203a0643130bda36337f86f7f3260506de5373d	pytorch_model.bin	////
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/commit/403e022d3bd95bf952aea779248a1f098cf280fc	pytorch_model.bin	////
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/blob/a203a0643130bda36337f86f7f3260506de5373d/config.json		512/6/6/80/51865
+ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/commit/0033e5096748dad4863f6ca6bb9d526e90989b60	pytorch_model.bin	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/main/model.safetensors	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/936afb1b5636c6ef2c8dddd409f971bc21c7a2e8/model.safetensors	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/tree/db439a00c92a048c9b218e6959926ce56e8a7e7e	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/tree/936afb1b5636c6ef2c8dddd409f971bc21c7a2e8	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/tree/73d1593e7abe4b107eaf6f462abc3292e3a2f6ee	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/936afb1b5636c6ef2c8dddd409f971bc21c7a2e8/config.json		1280/32/4/128/51866
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/tree/e7f1dc135d59574a05fd544a65641da684b7b5fc	model.safetensors	////
+NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/e7f1dc135d59574a05fd544a65641da684b7b5fc/config.json		1280/32/4/128/51866

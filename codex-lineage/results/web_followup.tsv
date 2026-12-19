@@ -1,0 +1,149 @@
+row	repo	url	status	visible_files	display_size	config_dims	gated_notice	short_ref
+12	thomas0104/large_v2_nan_tw_so_short_30s	https://huggingface.co/thomas0104/large_v2_nan_tw_so_short_30s/tree/main	unavailable			////		
+13	formospeech/whisper-large-v2-taiwanese-hakka-v1	https://huggingface.co/formospeech/whisper-large-v2-taiwanese-hakka-v1/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors.index.json|normalizer.json|preprocessor_config.json|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	6.18 GB	////		cacd025
+16	WANGTINGTING/whisper-large-v2-zh-TW	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW/tree/main	unavailable			////		
+17	WANGTINGTING/whisper-large-v2-zh-TW-vol2	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2/tree/main	unavailable			////		
+18	XA9/faster-whisper-large-v2-zh-TW-int8	https://huggingface.co/XA9/faster-whisper-large-v2-zh-TW-int8/tree/main	unavailable			////		
+20	JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1	https://huggingface.co/JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1/tree/main	unavailable			////		
+21	EricChang/openai-whisper-large-v2-Lora	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora/tree/main	unavailable			////		
+22	EricChang/Taiwanese-Whisper	https://huggingface.co/EricChang/Taiwanese-Whisper/tree/main	unavailable			////		
+23	EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-epoch2-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-epoch2-total5epoch/tree/main	unavailable			////		
+24	EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-epoch3-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-epoch3-total5epoch/tree/main	unavailable			////		
+25	EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-testLR-epoch1-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-testLR-epoch1-total5epoch/tree/main	unavailable			////		
+26	EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-testLR-epoch2-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-ContinualTraining-testLR-epoch2-total5epoch/tree/main	unavailable			////		
+27	EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch1-total5epoch/tree/main	unavailable			////		
+28	EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch2-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch2-total5epoch/tree/main	unavailable			////		
+29	EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch3-total5epoch	https://huggingface.co/EricChang/TAT-TD-openai-whisper-large-v2-Lora-epoch3-total5epoch/tree/main	unavailable			////		
+30	EricChang/TD500-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/EricChang/TD500-openai-whisper-large-v2-Lora-epoch1-total5epoch/tree/main	unavailable			////		
+31	EricChang/TD500-openai-whisper-large-v2-Lora-epoch2-total5epoch	https://huggingface.co/EricChang/TD500-openai-whisper-large-v2-Lora-epoch2-total5epoch/tree/main	unavailable			////		
+32	Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch	https://huggingface.co/Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch/tree/main	unavailable			////		
+33	Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch5-total5epoch	https://huggingface.co/Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch5-total5epoch/tree/main	unavailable			////		
+34	Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch5-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch5-total5epoch/tree/main	unavailable			////		
+35	Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch1-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch1-total5epoch/tree/main	unavailable			////		
+36	Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch2-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch2-total5epoch/tree/main	unavailable			////		
+37	Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch3-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch3-total5epoch/tree/main	unavailable			////		
+38	Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch4-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch4-total5epoch/tree/main	unavailable			////		
+39	Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch5-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-with-zh-TAT-epoch5-total5epoch/tree/main	unavailable			////		
+40	Gordon119/TAT_TD-openai-whisper-large-v2-reproduce-mix-epoch1-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-reproduce-mix-epoch1-total5epoch/tree/main	unavailable			////		
+41	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch1-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch1-total5epoch/tree/main	unavailable			////		
+42	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch2-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch2-total5epoch/tree/main	unavailable			////		
+43	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch3-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch3-total5epoch/tree/main	unavailable			////		
+44	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch4-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch4-total5epoch/tree/main	unavailable			////		
+45	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch5-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch5-total5epoch/tree/main	unavailable			////		
+46	cathyi/openai-whisper-large-v2-Lora	https://huggingface.co/cathyi/openai-whisper-large-v2-Lora/tree/main	unavailable			////		
+47	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch1-total5epoch/tree/main	unavailable			////		
+48	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch2-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch2-total5epoch/tree/main	unavailable			////		
+49	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch3-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch3-total5epoch/tree/main	unavailable			////		
+50	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch4-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch4-total5epoch/tree/main	unavailable			////		
+51	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch5-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch5-total5epoch/tree/main	unavailable			////		
+52	cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch1-total5epoch/tree/main	unavailable			////		
+53	cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch2-total5epoch	https://huggingface.co/cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch2-total5epoch/tree/main	unavailable			////		
+54	cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch3-total5epoch	https://huggingface.co/cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch3-total5epoch/tree/main	unavailable			////		
+55	cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch4-total5epoch	https://huggingface.co/cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch4-total5epoch/tree/main	unavailable			////		
+56	cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch5-total5epoch	https://huggingface.co/cathyi/tw-zh-openai-whisper-large-v2-Lora-epoch5-total5epoch/tree/main	unavailable			////		
+57	cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch1-total5epoch/tree/main	unavailable			////		
+58	cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch2-total5epoch	https://huggingface.co/cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch2-total5epoch/tree/main	unavailable			////		
+59	cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch3-total5epoch	https://huggingface.co/cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch3-total5epoch/tree/main	unavailable			////		
+60	cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch4-total5epoch	https://huggingface.co/cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch4-total5epoch/tree/main	unavailable			////		
+61	cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch5-total5epoch	https://huggingface.co/cathyi/tw-zh2.6-openai-whisper-large-v2-Lora-epoch5-total5epoch/tree/main	unavailable			////		
+62	shaobai880824/breeze-asr-25-zh-t4	https://huggingface.co/shaobai880824/breeze-asr-25-zh-t4/tree/main	unavailable			////		
+63	shaobai880824/breeze-asr-25-final-chinese	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/tree/main	ok	README.md|config.json|generation_config.json|model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors.index.json|preprocessor_config.json|special_tokens_map.json|tokenizer_config.json|training_args.bin|vocab.json	6.18 GB	////		61d6299
+64	shaobai880824/breeze-asr-25-final-corrected	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected/tree/main	unavailable			////		
+65	SoybeanMilk/faster-whisper-Breeze-ASR-25	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-25/tree/main	ok	README.md|README_ZH.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	3.09 GB	////		85be11d
+66	phate334/Breeze-ASR-25-ct2	https://huggingface.co/phate334/Breeze-ASR-25-ct2/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	3.09 GB	////		ac4ec98
+67	shdennlin/breeze-asr-25-ct2	https://huggingface.co/shdennlin/breeze-asr-25-ct2/tree/main	ok	README.md	6.22 GB	////		7066021
+68	phate334/Breeze-ASR-25-int8-CT2	https://huggingface.co/phate334/Breeze-ASR-25-int8-CT2/tree/main	unavailable			////		
+69	thuniverse-ai/Breeze-ASR-25-ct2	https://huggingface.co/thuniverse-ai/Breeze-ASR-25-ct2/tree/main	unavailable			////		
+70	WizardForest/faster-whisper-Breeze-ASR-25-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-25-int8/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	1.56 GB	////		73c5054
+71	jfiekdjdk/Breeze-ASR-25-ct2-int8	https://huggingface.co/jfiekdjdk/Breeze-ASR-25-ct2-int8/tree/main	unavailable			////		
+72	Vonernue/WhisperLiveKit-Breeze-ASR-25	https://huggingface.co/Vonernue/WhisperLiveKit-Breeze-ASR-25/tree/main	unavailable			////		
+73	168express/Breeze-ASR-25	https://huggingface.co/168express/Breeze-ASR-25/tree/main	unavailable			////		
+74	c1ayvveng/Breeze-ASR-25-faster-whisper	https://huggingface.co/c1ayvveng/Breeze-ASR-25-faster-whisper/tree/main	unavailable			////		
+75	SoybeanMilk/faster-whisper-Breeze-ASR-26	https://huggingface.co/SoybeanMilk/faster-whisper-Breeze-ASR-26/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer_config.json|vocabulary.json	3.09 GB	////		7dd82ac
+76	paulpengtw/faster-whisper-Breeze-ASR-26	https://huggingface.co/paulpengtw/faster-whisper-Breeze-ASR-26/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer_config.json|vocabulary.json	3.09 GB	////		7bf9dad
+77	weemed/Breeze-ASR-26-ct2	https://huggingface.co/weemed/Breeze-ASR-26-ct2/tree/main	unavailable			////		
+78	dseditor/Breeze-ASR-26-ct2	https://huggingface.co/dseditor/Breeze-ASR-26-ct2/tree/main	ok	config.json|model.bin|vocabulary.json	3.09 GB	////		cb13b2c
+79	phate334/Breeze-ASR-26-int8_float16-CT2	https://huggingface.co/phate334/Breeze-ASR-26-int8_float16-CT2/tree/main	unavailable			////		
+80	WizardForest/faster-whisper-Breeze-ASR-26-int8	https://huggingface.co/WizardForest/faster-whisper-Breeze-ASR-26-int8/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer_config.json|vocabulary.json	1.56 GB	////		5e78fb5
+81	Ryanjelly/gua-hang-taigi-asr	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr/tree/main	unavailable			////		
+82	shooding/taiwan-breeze-asr-26	https://huggingface.co/shooding/taiwan-breeze-asr-26/tree/main	unavailable			////		
+83	rhap-llm-audio/faster-Taiwan-Tongues-ASR-CE-pretrained	https://huggingface.co/rhap-llm-audio/faster-Taiwan-Tongues-ASR-CE-pretrained/tree/main	unavailable			////		
+84	rhap-llm-audio/Taiwan-Tongues-ASR-CE-pretrained	https://huggingface.co/rhap-llm-audio/Taiwan-Tongues-ASR-CE-pretrained/tree/main	unavailable			////		
+85	BELLE-2/Belle-whisper-large-v2-zh	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json|pytorch_model.bin|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	12.4 GB	////		acb256e
+86	simonl0909/whisper-large-v2-cantonese	https://huggingface.co/simonl0909/whisper-large-v2-cantonese/tree/main	ok	README.md|added_tokens.json|all_results.json|config.json|eval_results.json|model.safetensors|preprocessor_config.json|pytorch_model.bin|special_tokens_map.json|tokenizer_config.json|train_results.json|trainer_state.json|training_args.bin|vocab.json		////		c3f0671
+87	EdwardTaiwan/whisper-large-v2-dharmazen	https://huggingface.co/EdwardTaiwan/whisper-large-v2-dharmazen/tree/main	unavailable			////		
+88	XA9/faster-whisper-large-v2-cantonese-1	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-1/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|vocabulary.json	3.09 GB	////		f12376b
+89	XA9/faster-whisper-large-v2-cantonese-1-int8	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-1-int8/tree/main	unavailable			////		
+90	XA9/faster-whisper-large-v2-cantonese-2	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-2/tree/main	unavailable			////		
+91	XA9/faster-whisper-large-v2-cantonese-2-int8	https://huggingface.co/XA9/faster-whisper-large-v2-cantonese-2-int8/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|vocabulary.json	1.56 GB	////		99c91b7
+92	blackmount8/Belle-whisper-large-v2-zh-ct2-float16	https://huggingface.co/blackmount8/Belle-whisper-large-v2-zh-ct2-float16/tree/main	unavailable			////		
+93	chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	3.22 GB	////		5774be1
+94	chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt-ct2	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt-ct2/tree/main	unavailable			////		
+95	chickenrice0721/whisper-large-v2-translate-zh-v0.2-st	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.2-st/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	3.22 GB	////		cc6f017
+96	chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.2-st-ct2/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	3.09 GB	////		2a89658
+97	ippersky/whisper-large-v2-accented-zh	https://huggingface.co/ippersky/whisper-large-v2-accented-zh/tree/main	unavailable			////		
+98	wanghp/Belle-whisper-large-v2-zh	https://huggingface.co/wanghp/Belle-whisper-large-v2-zh/tree/main	unavailable			////		
+99	ILRDF/whisper-large-v2-formosan-all	https://huggingface.co/ILRDF/whisper-large-v2-formosan-all/tree/main	unavailable			////		
+100	faur-ai/whisper-large-v2-bg	https://huggingface.co/faur-ai/whisper-large-v2-bg/tree/main	unavailable			////		
+101	collabora/whisper-large-v2-hindi	https://huggingface.co/collabora/whisper-large-v2-hindi/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model-00001-of-00002.safetensors|model-00002-of-00002.safetensors|model.safetensors.index.json|normalizer.json|preprocessor_config.json|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	6.18 GB	////		97d1656
+102	collabora/faster-whisper-large-v2-hindi	https://huggingface.co/collabora/faster-whisper-large-v2-hindi/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	3.09 GB	////		94b27e5
+103	zh-plus/faster-whisper-large-v2-japanese-5k-steps	https://huggingface.co/zh-plus/faster-whisper-large-v2-japanese-5k-steps/tree/main	ok	README.md|config.json|model.bin|vocabulary.json		////		4063039
+104	Systran/faster-distil-whisper-large-v2	https://huggingface.co/Systran/faster-distil-whisper-large-v2/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|vocabulary.json	1.52 GB	////		fe9b404
+105	Sagicc/whisper-large-v2-sr-combined	https://huggingface.co/Sagicc/whisper-large-v2-sr-combined/tree/main	unavailable			////		
+106	jlondonobo/whisper-large-v2-pt-v3	https://huggingface.co/jlondonobo/whisper-large-v2-pt-v3/tree/main	unavailable			////		
+107	bardsai/whisper-large-v2-pl	https://huggingface.co/bardsai/whisper-large-v2-pl/tree/main	ok	README.md|added_tokens.json|config.json|normalizer.json|preprocessor_config.json|pytorch_model.bin|special_tokens_map.json|tokenizer_config.json|training_args.bin|vocab.json	6.18 GB	////		e9ec6ca
+108	Jobaula/whisper-medium-nan-tw-common-voice	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/tree/main	ok	README.md|added_tokens.json|all_results.json|config.json|eval_results.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json|pytorch_model.bin|special_tokens_map.json|tokenizer.json|tokenizer_config.json|train_results.json|trainer_state.json|training_args.bin|vocab.json		////		2f8b2e3
+109	ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|normalizer.json|preprocessor_config.json|pytorch_model.bin|special_tokens_map.json|tokenizer_config.json|training_args.bin|vocab.json	292 MB	////		0033e50
+110	formospeech/whisper-large-v3-taiwanese-hakka	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model-00001-of-00002.safetensors|model-00002-of-00002.safetensors		////	notice	
+111	NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/tree/main	ok	README.md|README_EN.md|added_tokens.json|config.json|generation_config.json	3.24 GB	////		9dcaf21
+112	NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/tree/main	ok	README.md|README_EN.md|added_tokens.json|config.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json	3.24 GB	////		5e4d882
+113	distil-whisper/distil-large-v2	https://huggingface.co/distil-whisper/distil-large-v2/tree/main	ok	README.md|added_tokens.json	26.1 GB	////		97d2c8f
+114	NbAiLab/nb-whisper-large	https://huggingface.co/NbAiLab/nb-whisper-large/tree/main	ok	README.md|added_tokens.json|config.json|config_hf.json|generation_config.json	41.9 GB	////		8c6249f
+115	andybi7676/cool-whisper-hf	https://huggingface.co/andybi7676/cool-whisper-hf/tree/main	unavailable			////		
+116	tc3oliver/TingMix-Large	https://huggingface.co/tc3oliver/TingMix-Large/tree/main	unavailable			////		
+117	xamjiang/GongShaHui	https://huggingface.co/xamjiang/GongShaHui/tree/main	unavailable			////		
+118	formospeech/whisper-large-v2-formosan-lang-tokens	https://huggingface.co/formospeech/whisper-large-v2-formosan-lang-tokens/tree/main	unavailable			////		
+119	adi-gov-tw/Taiwan-Tongues-ASR-CE-v2.0	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v2.0/tree/main	ok	README.md|config.json|model.bin|preprocessor_config.json|tokenizer.json|tokenizer_config.json|vocabulary.json	3.09 GB	////		853363c
+120	adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v2.0	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v2.0/tree/main	ok	README.md|added_tokens.json|config.json|generation_config.json|model.safetensors|normalizer.json|preprocessor_config.json|special_tokens_map.json|tokenizer.json|tokenizer_config.json|vocab.json	3.22 GB	////		4f55254
+12	thomas0104/large_v2_nan_tw_so_short_30s	https://huggingface.co/thomas0104/large_v2_nan_tw_so_short_30s/blob/main/config.json	unavailable			////		
+16	WANGTINGTING/whisper-large-v2-zh-TW	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW/blob/main/config.json	unavailable			////		
+17	WANGTINGTING/whisper-large-v2-zh-TW-vol2	https://huggingface.co/WANGTINGTING/whisper-large-v2-zh-TW-vol2/blob/main/config.json	unavailable			////		
+20	JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1	https://huggingface.co/JacobLinCool/whisper-large-v2-common_voice_19_0-zh-TW-full-1/blob/main/config.json	unavailable			////		
+21	EricChang/openai-whisper-large-v2-Lora	https://huggingface.co/EricChang/openai-whisper-large-v2-Lora/blob/main/config.json	unavailable			////		
+22	EricChang/Taiwanese-Whisper	https://huggingface.co/EricChang/Taiwanese-Whisper/blob/main/config.json	unavailable			////		
+32	Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch	https://huggingface.co/Gordon119/TAT-openai-whisper-large-v2-reproduce-epoch4-total5epoch/blob/main/config.json	unavailable			////		
+34	Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch5-total5epoch	https://huggingface.co/Gordon119/TAT_TD-openai-whisper-large-v2-mix-tag_v1-epoch5-total5epoch/blob/main/config.json	unavailable			////		
+41	Gordon119/TD-openai-whisper-large-v2-reproduce-epoch1-total5epoch	https://huggingface.co/Gordon119/TD-openai-whisper-large-v2-reproduce-epoch1-total5epoch/blob/main/config.json	unavailable			////		
+46	cathyi/openai-whisper-large-v2-Lora	https://huggingface.co/cathyi/openai-whisper-large-v2-Lora/blob/main/config.json	unavailable			////		
+47	cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch1-total5epoch	https://huggingface.co/cathyi/tw-tw-openai-whisper-large-v2-Lora-epoch1-total5epoch/blob/main/config.json	unavailable			////		
+62	shaobai880824/breeze-asr-25-zh-t4	https://huggingface.co/shaobai880824/breeze-asr-25-zh-t4/blob/main/config.json	unavailable			////		
+63	shaobai880824/breeze-asr-25-final-chinese	https://huggingface.co/shaobai880824/breeze-asr-25-final-chinese/blob/main/config.json	unavailable			////		
+64	shaobai880824/breeze-asr-25-final-corrected	https://huggingface.co/shaobai880824/breeze-asr-25-final-corrected/blob/main/config.json	unavailable			////		
+81	Ryanjelly/gua-hang-taigi-asr	https://huggingface.co/Ryanjelly/gua-hang-taigi-asr/blob/main/config.json	unavailable			////		
+82	shooding/taiwan-breeze-asr-26	https://huggingface.co/shooding/taiwan-breeze-asr-26/blob/main/config.json	unavailable			////		
+84	rhap-llm-audio/Taiwan-Tongues-ASR-CE-pretrained	https://huggingface.co/rhap-llm-audio/Taiwan-Tongues-ASR-CE-pretrained/blob/main/config.json	unavailable			////		
+85	BELLE-2/Belle-whisper-large-v2-zh	https://huggingface.co/BELLE-2/Belle-whisper-large-v2-zh/blob/main/config.json	unavailable			////		
+86	simonl0909/whisper-large-v2-cantonese	https://huggingface.co/simonl0909/whisper-large-v2-cantonese/blob/main/config.json	unavailable			////		
+87	EdwardTaiwan/whisper-large-v2-dharmazen	https://huggingface.co/EdwardTaiwan/whisper-large-v2-dharmazen/blob/main/config.json	unavailable			////		
+93	chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.1-lt/blob/main/config.json	unavailable			////		
+95	chickenrice0721/whisper-large-v2-translate-zh-v0.2-st	https://huggingface.co/chickenrice0721/whisper-large-v2-translate-zh-v0.2-st/blob/main/config.json	ok		1.23 kB	1280/32/32/80/51865		cc6f017
+97	ippersky/whisper-large-v2-accented-zh	https://huggingface.co/ippersky/whisper-large-v2-accented-zh/blob/main/config.json	unavailable			////		
+98	wanghp/Belle-whisper-large-v2-zh	https://huggingface.co/wanghp/Belle-whisper-large-v2-zh/blob/main/config.json	unavailable			////		
+99	ILRDF/whisper-large-v2-formosan-all	https://huggingface.co/ILRDF/whisper-large-v2-formosan-all/blob/main/config.json	unavailable			////		
+100	faur-ai/whisper-large-v2-bg	https://huggingface.co/faur-ai/whisper-large-v2-bg/blob/main/config.json	unavailable			////		
+101	collabora/whisper-large-v2-hindi	https://huggingface.co/collabora/whisper-large-v2-hindi/blob/main/config.json	ok		1.28 kB	1280/32/32/80/51865		fb69909
+105	Sagicc/whisper-large-v2-sr-combined	https://huggingface.co/Sagicc/whisper-large-v2-sr-combined/blob/main/config.json	unavailable			////		
+106	jlondonobo/whisper-large-v2-pt-v3	https://huggingface.co/jlondonobo/whisper-large-v2-pt-v3/blob/main/config.json	unavailable			////		
+107	bardsai/whisper-large-v2-pl	https://huggingface.co/bardsai/whisper-large-v2-pl/blob/main/config.json	unavailable			////		
+108	Jobaula/whisper-medium-nan-tw-common-voice	https://huggingface.co/Jobaula/whisper-medium-nan-tw-common-voice/blob/main/config.json	unavailable			////		
+109	ouob/whisper-hakka-t1	https://huggingface.co/ouob/whisper-hakka-t1/blob/main/config.json	unavailable			////		
+110	formospeech/whisper-large-v3-taiwanese-hakka	https://huggingface.co/formospeech/whisper-large-v3-taiwanese-hakka/blob/main/config.json	unavailable			////		
+111	NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-Hakka-model-v0.2.6/blob/main/config.json	ok		1.25 kB	1280/32/4/128/51866		1694f6d
+112	NUTN-KWS/Whisper-Taiwanese-model-v0.5	https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5/blob/main/config.json	unavailable			////		
+113	distil-whisper/distil-large-v2	https://huggingface.co/distil-whisper/distil-large-v2/blob/main/config.json	unavailable			////		
+114	NbAiLab/nb-whisper-large	https://huggingface.co/NbAiLab/nb-whisper-large/blob/main/config.json	unavailable			////		
+115	andybi7676/cool-whisper-hf	https://huggingface.co/andybi7676/cool-whisper-hf/blob/main/config.json	unavailable			////		
+116	tc3oliver/TingMix-Large	https://huggingface.co/tc3oliver/TingMix-Large/blob/main/config.json	unavailable			////		
+117	xamjiang/GongShaHui	https://huggingface.co/xamjiang/GongShaHui/blob/main/config.json	unavailable			////		
+118	formospeech/whisper-large-v2-formosan-lang-tokens	https://huggingface.co/formospeech/whisper-large-v2-formosan-lang-tokens/blob/main/config.json	unavailable			////		
+120	adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v2.0	https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v2.0/blob/main/config.json	unavailable			////		

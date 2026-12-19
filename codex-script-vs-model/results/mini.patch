@@ -1,0 +1,19 @@
+--- HEAD/train_asr.py
++++ mini/mini_train.py
+@@ -698,6 +698,7 @@
+             )
+ 
+         batch["labels"] = tokenizer(input_str).input_ids
++        print("PREFIX", type(batch).__name__, batch.get("lang"), sample_lang, batch["labels"][:4], len(batch["labels"])-1, flush=True)
+ 
+         return batch
+ 
+@@ -731,7 +732,7 @@
+         return
+ 
+     # 8. Load Metric
+-    metric = evaluate.load("cer")
++    metric = None  # offline, loss-only eval
+ 
+     def compute_metrics(pred):
+         pred_ids = pred.predictions

@@ -1,0 +1,4 @@
+cohort	repos	layer_pairs	near	near_after_fp16	numeric_identical	same_bits_native	min_rel_adi	max_cos
+Taiwan	8	512	0	0	0	0	0.03993230658095576	0.09076675296634172
+external	11	704	0	0	0	0	0.03993199281388497	0.09076675296634172
+same_release	1	64	64	64	64	64	0.0	1.0

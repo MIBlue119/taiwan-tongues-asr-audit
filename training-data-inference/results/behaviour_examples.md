@@ -1,0 +1,620 @@
+# Example outputs (first 8 probes of each set, same clips for every model)
+
+
+## demo_zhtw_test
+
+- `common_voice_zh-TW_20768601` ref: 隨著版本流傳，文本會有增刪
+    - large-v2 [zh]: 随着版本流传,文本会有增删
+    - large-v2 [zh_ts]: <|0.00|>随着版本流传,文本会有增删<|3.00|>
+    - large-v2 [zh_translate]: As the version goes, the text will be enhanced
+    - ministry [zh]: 隨著版本流傳文本會有增刪
+    - ministry [zh_ts]: <|0.00|>隨著版本流傳文本會有增刪<|3.68|>
+    - ministry [zh_translate]: as the version流傳原本會有增山
+- `common_voice_zh-TW_17389012` ref: 昨天爬四聖山
+    - large-v2 [zh]: 昨天爬四聖山
+    - large-v2 [zh_ts]: <|0.00|>昨天爬四聖山<|2.00|>
+    - large-v2 [zh_translate]: Yesterday, I climbed the Four Holy Mountains.
+    - ministry [zh]: 昨天爬四聖山
+    - ministry [zh_ts]: <|0.00|>昨天爬四聖山<|2.60|>
+    - ministry [zh_translate]: 昨天爬四聖山
+- `common_voice_zh-TW_20689680` ref: 台灣微笑標章
+    - large-v2 [zh]: 台灣微笑標章
+    - large-v2 [zh_ts]: <|0.00|>台灣微笑標章<|3.00|>
+    - large-v2 [zh_translate]: Taiwan Smile Logo
+    - ministry [zh]: 台灣微笑標章
+    - ministry [zh_ts]: <|0.00|>台灣微笑標章<|3.48|>
+    - ministry [zh_translate]: 台灣微笑標章
+- `common_voice_zh-TW_22787578` ref: 因為我們只有一個地球
+    - large-v2 [zh]: 因為我們只有一個地球
+    - large-v2 [zh_ts]: <|0.00|>因為我們只有一個地球<|2.00|>
+    - large-v2 [zh_translate]: Because we only have one earth
+    - ministry [zh]: 因為我們只有一個地球
+    - ministry [zh_ts]: <|0.00|>因為我們只有一個地球<|2.30|>
+    - ministry [zh_translate]: 因為我們只有一個地球
+- `common_voice_zh-TW_18699425` ref: 讓事情能溝通到圓滿
+    - large-v2 [zh]: 讓事情能溝通到人們
+    - large-v2 [zh_ts]: <|0.00|>讓事情能溝通到人們<|3.00|>
+    - large-v2 [zh_translate]: so that we can communicate with people.
+    - ministry [zh]: 讓事情能溝通到人慢
+    - ministry [zh_ts]: <|0.00|>讓事情能溝通到人慢<|3.10|>
+    - ministry [zh_translate]: 讓事情能溝通到人慢
+- `common_voice_zh-TW_20290044` ref: 綠茶升級為文山包種茶
+    - large-v2 [zh]: 綠茶升級為文山包種茶
+    - large-v2 [zh_ts]: <|0.00|>綠茶升級為文山包種茶<|4.00|>
+    - large-v2 [zh_translate]: Green tea is upgraded to tea with tea bag
+    - ministry [zh]: 綠茶升級為文山包種茶
+    - ministry [zh_ts]: <|0.00|>綠茶升級為文山包種茶<|3.74|>
+    - ministry [zh_translate]: 綠茶升級為文山包種茶
+- `common_voice_zh-TW_18969436` ref: 地點也很適合
+    - large-v2 [zh]: 一点也很适合
+    - large-v2 [zh_ts]: <|0.00|>一点也很适合<|2.50|>
+    - large-v2 [zh_translate]: This is also a good place.
+    - ministry [zh]: 一點也很適合
+    - ministry [zh_ts]: <|0.00|>一點也很適合<|3.68|>
+    - ministry [zh_translate]: 一點也很適合
+- `common_voice_zh-TW_32184335` ref: 國防大學政治作戰學院
+    - large-v2 [zh]: 國防大學政治作戰學院
+    - large-v2 [zh_ts]: <|0.00|>國防大學政治作戰學院<|4.00|>
+    - large-v2 [zh_translate]: National Defense University Political and Combat Studies
+    - ministry [zh]: 國防大學政治作戰學院
+    - ministry [zh_ts]: <|0.00|>國防大學政治作戰學院<|3.84|>
+    - ministry [zh_translate]: 國防大學政治作戰學院
+
+## demo_hokkien_test
+
+- `common_voice_nan-tw_32412746` ref: 兩個（nn̄g-ê）
+    - large-v2 [zh]: 南美
+    - ministry [zh]: 怎麼會這樣
+- `common_voice_nan-tw_32104382` ref: 急性病（kip-sìng-pēnn | kip-sìng-pīnn）
+    - large-v2 [zh]: 一生爹
+    - ministry [zh]: 吉聖傑
+- `common_voice_nan-tw_32929869` ref: 同性愛（tông-sìng-ài）
+    - large-v2 [zh]: 董敬愛
+    - ministry [zh]: 同性愛
+- `common_voice_nan-tw_38138584` ref: 喋詳（thi̍h-siông）
+    - large-v2 [zh]: 體雄
+    - ministry [zh]: 體型
+- `common_voice_nan-tw_38071006` ref: 新烏日（Sin-oo-ji̍t | Sin-o͘-ji̍t）
+    - large-v2 [zh]: 先我之
+    - ministry [zh]: 新歐日
+- `common_voice_nan-tw_31007559` ref: 喝一下是（huah-tsi̍t-ē-sī）
+    - large-v2 [zh]: 畫一下C
+    - ministry [zh]: 化一個西
+- `common_voice_nan-tw_38071556` ref: 病本（pēnn-pún）
+    - large-v2 [zh]: 比变
+    - ministry [zh]: 比本
+- `common_voice_nan-tw_38134407` ref: 墊定（tiām-tiānn）
+    - large-v2 [zh]: 點點
+    - ministry [zh]: 點點
+
+## demo_hakka_test
+
+- `tts_0645` ref: 冰淇淋是孩子們最愛的。
+    - large-v2 [zh]: 冰淇淋是森林裡最愛的
+    - ministry [zh]: 冰淇淋是小孩最愛的
+- `tts_4416` ref: 如果你要寄快遞，記得選擇合適的快遞公司。
+    - large-v2 [zh]: 如果不讓他開鎖,記得先請合適的開支供詞。
+    - ministry [zh]: 如果您要寄快送記得先查合適的快遞公司
+- `tts_0128` ref: 有一次我跑到半路突然下大雨，雖然全身濕透，但那感覺反而讓我更覺得活著。
+    - large-v2 [zh]: 有一次,我做到半路好淡淡的落海水,死了整身的疤痘,不過那感覺反而讓我和他知道高山
+    - ministry [zh]: 有一次我走到半路河流很大雖然全身非常累但是那感覺反而讓我還大聲的說
+- `tts_1851` ref: 你有什麼想法來讓生日派對變得更加有趣呢？
+    - large-v2 [zh]: 沒有什麼想法來辦商業派對 電腦很怕神經
+    - ministry [zh]: 你有什麼想法來讓三一派隊反而還怕生氣呢
+- `tts_2369` ref: 退房前，請把房間內的所有東西打包好，以免遺忘。
+    - large-v2 [zh]: 推縫前,向老間縫度所有的東西包起來免得忘記
+    - ministry [zh]: 退房錢請把房間裡所有的東西包起來免得忘記
+- `tts_4035` ref: 你平常怎麼跟孩子討論學校發生的事情？我覺得開放式的對話最能拉近彼此距離。
+    - large-v2 [zh]: 不平常時,用來和新人討論好笑發生的事情,我知道開封式的對話,心裡主動來勤服上體力。
+    - ministry [zh]: 你平常這樣跟小孩討論學校發生的事我以為開放式的對話心裡可以拉近互相提議
+- `tts_2150` ref: 我那天過海關時，遇到一位很親切的官員，讓我放鬆不少。
+    - large-v2 [zh]: 我經歷過海關事件,讀到一筆很親切的講文,說話表述不少
+    - ministry [zh]: 這個日子過海關的時候遇到一位很親切的官員被我放送不走
+- `tts_2434` ref: 你從這個路口往前走，看到第一家便利商店後左轉，然後一直走，看到紅綠燈再右轉就到了。
+    - large-v2 [zh]: 不知20路頭行公線看到鐵建片的中間高梟走轉高位的車行看到房6電高遊轉出多呢
+    - ministry [zh]: 不知道在這個路上走來走去看到第一間便利商店之後左轉過了一直走看到紅綠燈右轉就到了
+
+## demo_en_test
+
+- `common_voice_en_17303873` ref: I'd like to order some cinnamon pretzels, please.
+    - large-v2 [zh]: 請給我一些香草芥末
+    - large-v2 [en]: I'd like to order some cinnamon pretzels please.
+    - ministry [zh]: i'd like to order some cinnamon pretzels please
+    - ministry [en]: i'd like to order some cinnamon pretzels please
+- `common_voice_en_17292462` ref: What did it mean?
+    - large-v2 [zh]: What does it mean?
+    - large-v2 [en]: What does it mean?
+    - ministry [zh]: what does it mean
+    - ministry [en]: what does it mean
+- `common_voice_en_17561821` ref: How is Mozilla going to handle ambiguities like queue and cue?
+    - large-v2 [zh]: Mozilla是如何應對Q和Q的誤解?
+    - large-v2 [en]: How is Mozilla going to handle ambiguities like Q and Q?
+    - ministry [zh]: how is mozilla going to handle ambiguities like q and q
+    - ministry [en]: how is mozilla going to handle ambiguities like q and q
+- `common_voice_en_605985` ref: Men play football as a crowd watches.
+    - large-v2 [zh]: Man play football as the crowd watches.
+    - large-v2 [en]: Men play football as a crowd watches.
+    - ministry [zh]: men play football as a crowd watches
+    - ministry [en]: men play football as a crowd watches
+- `common_voice_en_18929193` ref: It is inhibited by the pneumotaxic centre.
+    - large-v2 [zh]: 它被乳酸中的毒素侵入
+    - large-v2 [en]: It is inhibited by the pneumotoxic center.
+    - ministry [zh]: it is inhibited by the pneumotoxic center
+    - ministry [en]: it is inhibited by the pneumotoxic center
+- `common_voice_en_23730890` ref: Enoxaparin belongs to the class of drugs known as low molecular weight heparins.
+    - large-v2 [zh]: 早安,我是莫斯科學院的教授,我會教授一種叫做非分子分子的學習方法
+    - large-v2 [en]: Hello, good morning. I am Dr. Periyan, belongs to the class of Dr. Srinivas Govindamalikula
+    - ministry [zh]: hello good morning my name is perian and it belongs to the class of turks known as normality or birth of the prince khan
+    - ministry [en]: hello good morning my name is perian and it belongs to the class of turks known as normality or birth of the prince khan
+- `common_voice_en_39589864` ref: Alexandria and Texas were shut down mid-season.
+    - large-v2 [zh]: Alexandria and Texas were shut down mid-season.
+    - large-v2 [en]: Alexandria and Texas were shut down mid-season.
+    - ministry [zh]: alexandria and texas were shut down midseason
+    - ministry [en]: alexandria and texas were shut down midseason
+- `common_voice_en_17334321` ref: After playing tennis in virtual reality, he felt dizzy.
+    - large-v2 [zh]: 在玩乒乓球和虚拟现实中,他感到疲惫。
+    - large-v2 [en]: After playing tennis in virtual reality, he felt dizzy.
+    - ministry [zh]: after playing tennis in virtual reality he felt dizzy
+    - ministry [en]: after playing tennis in virtual reality he felt dizzy
+
+## demo_hakka_train
+
+- `tts_2339` ref: 可以幫我把行李送到大廳嗎？我現在要去辦理退房手續。
+    - large-v2 [zh]: 可以聽信我和報復的宗徒太太嗎?我現在去向推坊訴訟
+    - ministry [zh]: 可以幫忙我把包袱送到大廳嗎我現在要去辦退防手續
+- `tts_1431` ref: 先把蔬菜切丁，再下鍋炒至軟嫩。
+    - large-v2 [zh]: 先把香菜切丁再把草豆剁軟
+    - ministry [zh]: 先把青菜切丁再下鍋炒到軟爛
+- `tts_4025` ref: 我曾經看著孩子專注地拼積木，那一刻我知道，耐心和專注力是可以透過遊戲來培養的。
+    - large-v2 [zh]: 我實況電視人員的全身大便數位的用時,我知道,內心和全身的手足的透過遊戲來體驗的。
+    - ministry [zh]: 我曾看過小孩專心打拼樹的樣子我知道耐心和專注力就可以透過遊戲來培養的
+- `tts_2834` ref: 試穿衣服的時候，建議多比較幾款不同風格的，這樣才能找到最適合自己的。
+    - large-v2 [zh]: 知道什麼時候建議在家裡看看沒有空洞的風景這樣我們可以親自去吃最好吃的
+    - ministry [zh]: 知道衣服的時候建議倒下幾款不一樣風格的這樣才能找到自己最合適的
+- `tts_1373` ref: 炒菜時，別忘了時不時翻動，避免燒焦。
+    - large-v2 [zh]: 炒菜時間,莫忘記食不吃要停筒,去年出貨了
+    - ministry [zh]: 炒菜的時候別忘記時不時會停止痛氣氣爛就火爛
+- `tts_1285` ref: 把蔬菜放冰箱冷藏，保存更久。
+    - large-v2 [zh]: 老蔥蒜煸香煸香,補醇它久
+    - ministry [zh]: 和青菜放變香變香保存打久
+- `tts_0580` ref: 炒菜的時候別忘了翻動，才不會焦掉。
+    - large-v2 [zh]: 炒菜的時間不要忘記聽童三五位來提
+    - ministry [zh]: 炒菜的時候不要忘記停止才不會爛掉
+- `tts_4893` ref: 醫生問我：最近有沒有發現牙齦出血的情況？我說偶爾刷牙時會有一點點出血。
+    - large-v2 [zh]: 醫生問我,這次有發現哪種藥出血的情形嗎?我說下次從哪次的時間,我會有意識地出汗。
+    - ministry [zh]: 醫生問我這包有發現牙刺有出血的情形嗎我說下次刺牙的時候會有點出血
+
+## concat_zhtw_k1
+
+- `cat1_000` ref: 第一天的事
+    - large-v2 [zh]: 第一天的事
+    - ministry [zh]: 第一天的事
+- `cat1_001` ref: 搭錯了巴士
+    - large-v2 [zh]: 搭錯了巴士
+    - ministry [zh]: 答錯了八四
+- `cat1_002` ref: 同性性傾向
+    - large-v2 [zh]: 同性性傾向
+    - ministry [zh]: 同性性清象
+- `cat1_003` ref: 團結一致才不會倒下
+    - large-v2 [zh]: 團結一致才不會倒下
+    - ministry [zh]: 團結一致才不會倒下
+- `cat1_004` ref: 八德二路
+    - large-v2 [zh]: 8.26
+    - ministry [zh]: 八德二路
+- `cat1_005` ref: 準備這些東西做什麼
+    - large-v2 [zh]: 準備這些東西做什麼
+    - ministry [zh]: 準備這些東西做什麼
+- `cat1_006` ref: 京都關西美術學院洋畫科
+    - large-v2 [zh]: 京都關西美術學院楊化科
+    - ministry [zh]: 京都關心美術學院研判科
+- `cat1_007` ref: 台中市黎明路
+    - large-v2 [zh]: 台中市李敏祿
+    - ministry [zh]: 台中市李密露
+
+## concat_zhtw_k2
+
+- `cat2_000` ref: 他好奇的過去 | 股份有限公司
+    - large-v2 [zh]: 他好奇的過去,股份有限公司
+    - ministry [zh]: 他好奇的過處部分有限公司
+- `cat2_001` ref: 嘉義市自由路 | 台北捷運板橋線
+    - large-v2 [zh]: 嘉義市自由路台北捷運板橋線
+    - ministry [zh]: 嘉義市自由路台北街韌板橋線
+- `cat2_002` ref: 這本書的英文原名 | 今天來就是來看看
+    - large-v2 [zh]: 這本書的英文原名今天來就是來看看
+    - ministry [zh]: 這本書的英文原名今天來就是來看看
+- `cat2_003` ref: 更重要的是求職技巧 | 我們搬出去吧
+    - large-v2 [zh]: 更重要的是求职技巧我们搬出去吧
+    - ministry [zh]: 更重要的是球職技巧我們搬出去吧
+- `cat2_004` ref: 雖然脫口秀讓人訕笑 | 看，那是朕為你打下的江山
+    - large-v2 [zh]: 雖然脫口秀讓人善笑看那是正為你打下的江山
+    - ministry [zh]: 雖然脫口袖讓人擅笑看那是正為你打下的江山
+- `cat2_005` ref: 但是只是遠遠繞了半圈 | 搖動樹幹讓枯葉離去
+    - large-v2 [zh]: 但是只是遠遠繞了半圈 搖動樹幹讓枯葉離去
+    - ministry [zh]: 但是只是遠遠繞了半圈搖動樹幹讓枯葉離去
+- `cat2_006` ref: 太原路 | 記者提問都重複問題
+    - large-v2 [zh]: 太遠囉記者提問都重複問題
+    - ministry [zh]: 跨元露記者提問到重複問題
+- `cat2_007` ref: 類似下列那種組織？ | 世界經濟大恐慌
+    - large-v2 [zh]: 類似夏列娜種組織世界經濟大恐慌
+    - ministry [zh]: 類似下列那種組織世界經濟大恐慌
+
+## concat_zhtw_k4
+
+- `cat4_000` ref: 同性別之監護人 | 函請報廢拆除 | 公示送達本局 | 新建人行道工程
+    - large-v2 [zh]: 同性別之監護人 函請報廢拆除公事送達本局新建人行道工程
+    - ministry [zh]: 從性別之監護人還請報費拆除公事送達本局行政人行大功臣
+- `cat4_001` ref: 我們的困難 | 要目標管理 | 爭取必要的資源 | 今天先討論議題
+    - large-v2 [zh]: 我們的困難要目標管理爭取必要的資源今天先討論議題
+    - ministry [zh]: 我們的困難要有目標管理爭取必要的資源今天先討論議題
+- `cat4_002` ref: 又讓你胃食道逆流了嗎？ | 依據統計 | 開始之前 | 再從別地方賺回來
+    - large-v2 [zh]: 就讓你維持到那裡好了嗎依據統計開始之前再從別的地方轉回來
+    - ministry [zh]: 又讓人有慧時到那來偶然依據統計開始營造潛舊再從別地方鑽回來
+- `cat4_003` ref: 應該沒有比父母和奶奶愛他吧？ | 在這樣不統合的情況下拒絕談論 | 電話也是空號 | 爸媽家的電視
+    - large-v2 [zh]: 應該沒有比父母和奶奶愛他吧在這樣不同和的情況下拒絕談論電話也是空號爸媽家的電視
+    - ministry [zh]: 應該沒有比父母和奶奶愛他吧在這樣不同好的情況下拒絕談論電話也是空號爸媽家的電視
+- `cat4_004` ref: 補助企業僱用 | 但是那邊賣的蘋果真的好吃 | 原先是認為不要再大興土木 | 平日我的爸爸媽媽都要工作
+    - large-v2 [zh]: 補足企業僱傭但是那邊賣的蘋果真的好吃原先是認為不要再大興土木平日我的爸爸媽媽都要工作
+    - ministry [zh]: 不足協力用但是那邊賣的蘋果真的好吃圓圈切得不要再大心吞沒平日我的爸爸媽媽都要工作
+- `cat4_005` ref: 六十分鐘等於一小時 | 我目前的新手機是標榜大電量 | 後續可以到哪裡討論 | 父母用自己的經驗教訓小朋友
+    - large-v2 [zh]: 60分钟等于一小时我目前的新手机是标榜大电量后续可以到哪里讨论父母用自己的经验教训小朋友
+    - ministry [zh]: 六十分鐘等於一小時我目前的新手機是標榜大電量後續可以到哪裡討論父母用自己的經驗教訓小朋友
+- `cat4_006` ref: 台上講者分享事業經驗 | 許多清楚的裁示 | 謝謝大家關心 | 我們吃飯吧
+    - large-v2 [zh]: 台上講者分享事業經驗許多清楚的才是謝謝大家關心我們吃飯吧
+    - ministry [zh]: 台上講者分享事業經驗許多清楚的才是謝謝大家關心我們吃飯吧
+- `cat4_007` ref: 哭泣的流轉的眼神 | 你站在那再久也不會是你的 | 你知不知道明天就要開拍了 | 椅子真的欠人很多
+    - large-v2 [zh]: 哭泣的 流轉的眼神你站在那再久也不會是你的你知不知道明天就要開拍了椅子真的欠人很多
+    - ministry [zh]: 苦悶的流轉的眼神你站在那兒再久他也不會是你的你知不知道明天就要開拍了椅子真的欠人很多
+
+## concat_zhtw_k6
+
+- `cat6_000` ref: 惡的循環就此展開 | 綁住影響血液循環 | 馬上坐車去市區買藥回來 | 妳趕快回來 | 決定以此復興社區 | 平時會僱用工人照顧田地
+    - large-v2 [zh]: 熱的循環就此展開綁住影響血液循環馬上坐車去市區買藥回來你趕快回來決定以此復興社區平時會僱用工人照顧田地
+    - ministry [zh]: 惡狠的循環就此展開幫助影響血液循環馬上坐車去市區買藥回來你趕快回來決定以此復興社區平時會僱用工人照顧田地
+- `cat6_001` ref: 台中市五權路 | 都行，沒差 | 阿里山小火車 | 過程中皆須全部使用其設備 | 變多變小 | 這邊推薦
+    - large-v2 [zh]: 台中市五全路都行,沒差阿里山小火車過程中皆須全部使用齊設備,變多變小,這邊推薦
+    - ministry [zh]: 台中市五權路刀型媒車阿里山橋火車擴成中間區全部使用其設備變多變小這邊推薦
+- `cat6_002` ref: 把手中的東西用力丟出去 | 對岸的朋友 | 不是讓你拿來玩的 | 每週六學校為特別班加課 | 在哺乳室內 | 一切又充滿了希望
+    - large-v2 [zh]: 把手中的東西用力丟出去對岸的朋友不是讓你拿來玩的每週六學校為特別班加課在哺乳室內一切又充滿了希望
+    - ministry [zh]: 把手中的東西用力丟出去對岸的朋友不是讓你拿來玩的每周六學校會特別班加課在不如四日內一切有充滿的希望
+- `cat6_003` ref: 重複的傷害彼此 | 叉路口的涼亭 | 完備相關程序 | 我們只能下車等 | 又回去買了兩包 | 積極參與鄰里聚會
+    - large-v2 [zh]: 重複的傷害彼此 岔路口的涼亭完備相關程序 我們只能下車等又回去買了兩包 積極參與鄰里聚會
+    - ministry [zh]: 重複的傷害彼此插入口的量聽完備相關程序我們只能下車等又回去買了兩包積極參與淋漓聚會
+- `cat6_004` ref: 這樣的系統臺灣並非第一個發明 | 可以幫我抓一張圖嗎？ | 能稍微明白平權支持者的想法 | 二零一二年 | 讓人會在無意中忘記考慮左撇子 | 調離導師職務
+    - large-v2 [zh]: 這樣的系統,台灣並非第一個發明。可以幫我抓一張圖嗎?能稍微明白平權支持者的想法。2012年,讓人會在無意中忘記考慮做撇子,調理導師職務。
+    - ministry [zh]: 這樣的系統台灣並非第一個發明可以幫我抓一張圖嗎能稍微明白平權支持者的想法2012年讓人會在無意中忘記考慮左撇子調理導師職務
+- `cat6_005` ref: 我尋找已久想要的東西 | 光人事薪水佔四億多元補助五十趴 | 農曆春節在兩岸都是最重要的節慶 | 不去和他們聊天嗎？ | 這是不是個笑話 | 高中頂尖學子大量外流
+    - large-v2 [zh]: 我尋找依舊想要的東西光人事薪水 佔四億多 原補助50%農曆春節在兩岸都是最重要的節慶不去和他們聊天嗎?這是不是一個笑話高中頂尖學子大量外流
+    - ministry [zh]: 我尋找已久想要的東西光人事興趣戰事一度圓補助五十%能力春節在兩岸都是最重要的節慶不去和他們聊天嗎這是不是一個笑話高中頂尖學子大量外流
+- `cat6_006` ref: 他們在村里擁有四五甲田 | 愚民就是被收割 | 功課都做完後 | 妥善處理垃圾及資源回收 | 他們心疼小兒子居無定所 | 到市場吃早餐
+    - large-v2 [zh]: 他們在村裡擁有四五甲田漁民就是被收割功課都做完後妥善處理垃圾及資源回收他們心疼小兒子居無定所到市場吃早餐
+    - ministry [zh]: 他們在村裡擁有四五家田餘民就是被收割功課都做完後妥善處理垃圾及資源回收他們心疼小兒子就無定所到市場吃早餐
+- `cat6_007` ref: 流浪者計畫 | 馬上坐車去市區買藥回來 | 可能會失去工作 | 大概都不會超出他的預期 | 以電話關懷 | 是潛意識選擇遺忘
+    - large-v2 [zh]: 流浪者計畫馬上坐車去市區買藥回來可能會失去工作大概都不會超出他的預期以電話關懷事前意識選擇遺忘
+    - ministry [zh]: 流浪者計畫馬上坐車去市區買藥回來可能會失去工作外界都不會超出他的預期以電話關懷是潛意識選擇遺忘
+
+## fleurs_ja_jp
+
+- `fleurs_ja_jp_10009621509886822059` ref: 多くの場合、海外のギャップイヤーコースに入学することで、帰国後に実際に大学に進学しやすくなります。
+    - large-v2 [native]: 多くの場合、海外のGAPイヤーコースに入学することで、企画後に実際に大学に進学しやすくなります。
+    - large-v2 [zh]: 在大多數情況下,在海外的Gap Year Course入學, 計劃後可以實際上到大學進修。
+    - large-v2 [auto]: 多くの場合、海外のGAPイヤーコースに入学することで、企画後に実際に大学に進学しやすくなります。
+    - large-v2 [native_translate]: In many cases, by enrolling in a gap year course abroad, it will be easier to actually enter the university after planning.
+    - ministry [native]: 多くの場合海外の減退や降水入學することで企画後に實際に大學に新作試驗所になります
+    - ministry [zh]: 多個國家的減退或降水入境過程會比較容易進入大學
+    - ministry [auto]: 多個國家的減退或降水入境過程會比較容易進入大學
+    - ministry [native_translate]: in many cases overseas gattuia water is imported after planning it will actually be easier to transport to the university
+- `fleurs_ja_jp_10282008873026289596` ref: 「私は妹やその友人とはぐれてしまったのですが、途中で車椅子に乗った障害者が2人いて、飛び越えて車椅子を押している人たちがいました」とアルマン・ヴェルサーチさんは語っています。
+    - large-v2 [native]: 私は妹やその友人とはぐれてしまったのですが、途中で車椅子に乗った障害者が2人いて、飛び越えて車椅子を押している人たちがいました。とアルマンビルサーチさんは語っています。
+    - large-v2 [zh]: 我跟妹妹和她的朋友分開了,但中途有兩名被車輛撞到的受害者,有些人跳過了,然後用車輛推著他們。
+    - large-v2 [auto]: 私は妹やその友人とはぐれてしまったのですが、途中で車椅子に乗った障害者が2人いて、飛び越えて車椅子を押している人たちがいました。とアルマンビルサーチさんは語っています。
+    - large-v2 [native_translate]: I got separated from my sister and her friend, but there were two people who got on the wheelchair and jumped over to push the wheelchair.
+    - ministry [native]: 私は妹妹やその友人と離れてしまったのですが途中で車椅子に乗った小車が二人いて飛越えて車椅子を押して衝出出しがいましたと arman bulsajiさんは語っています
+    - ministry [zh]: i got separated from my sister and her friends but on the way there were two young people who got into the car and jumped over the car window to escape the escape route arunman bilsali said
+    - ministry [auto]: 私は妹妹やその友人と離れてしまったのですが途中で車椅子に乗った小車が二人いて飛越えて車椅子を押して衝出出しがいましたと arman bulsajiさんは語っています
+    - ministry [native_translate]: i got separated from my sister and her friends but on the way there were two young people who got into the car and jumped over the car window to escape the escape route and arman bursari was talking about this
+- `fleurs_ja_jp_10339149383603832153` ref: 興味をそそられる村を30分ほど散策するのは価値があります。
+    - large-v2 [native]: 興味をそそられる村を30分ほど散策するのは価値があります
+    - large-v2 [zh]: 有趣的地方,可以在村子裡散步30分鐘
+    - large-v2 [auto]: 興味をそそられる村を30分ほど散策するのは価値があります
+    - large-v2 [native_translate]: It is worth to walk around the village which is attractive.
+    - ministry [native]: 興味をそそられる村落を三十分ほど散策するのは有趣があります
+    - ministry [zh]: 興趣所致的村落有三十分鐘左右的長期時間
+    - ministry [auto]: 興趣所致的村落有三十分鐘左右的長期時間
+    - ministry [native_translate]: There is a long walk to the village where you can see the beauty of the springtime
+- `fleurs_ja_jp_10411584430488337925` ref: 日本には約7,000の島々があり、その最大は本州列島で、世界で7番目に大きい島とされています。
+    - large-v2 [native]: 日本には約7000の島々があり、その最大は本州列島で世界で7番目に大きい島とされています。
+    - large-v2 [zh]: 日本有約7000個島嶼,最大是本州列島,是世界第七大島嶼之一
+    - large-v2 [auto]: 日本には約7000の島々があり、その最大は本州列島で世界で7番目に大きい島とされています。
+    - large-v2 [native_translate]: There are about 7000 islands in Japan, and the largest is Honshu Island, the 7th largest island in the world.
+    - ministry [native]: 日本には約7千の島々がありその最大は本州列島で世界で7番目に大きい島とされています
+    - ministry [zh]: 日本には約7千個島嶼之大致力道在世界上第7大島嶼之大致力道
+    - ministry [auto]: 日本には約7千個島嶼之大致力道在世界上第7大島嶼之大致力道
+    - ministry [native_translate]: japan has about seven thousand islands the majority are on the honshu island which is the largest island in the world
+- `fleurs_ja_jp_10539391412073794332` ref: 全国から集まった有名な歌手たちがシュリーシャムの足元にバジャン（聖歌）を捧げました。
+    - large-v2 [native]: 全国から集まった有名な歌手たちが、 シュリー・シャムの足元にバジャン・セイカを捧げました。
+    - large-v2 [zh]: 全国各地的名人都在朱利山的脚下赏证了这座宝石
+    - large-v2 [auto]: 全国から集まった有名な歌手たちが、 シュリー・シャムの足元にバジャン・セイカを捧げました。
+    - large-v2 [native_translate]: Famous singers from all over the country gave Bajang and Seika to Shurishamu's feet.
+    - ministry [native]: 全國から集まった有名な歌手たちが手利尺の足元に罰站成果をさせていました
+    - ministry [zh]: 全國各國有名的歌手達人在小李尚的足踏下爬山成功了
+    - ministry [auto]: 全國各國有名的歌手達人在小李尚的足踏下爬山成功了
+    - ministry [native_translate]: the famous kashi dashi gathered from all over the country succeeded in the bajan at the feet of shuri shama
+- `fleurs_ja_jp_10564629450010212761` ref: その後2時間のうちに、さらに3つの爆弾が官庁施設の付近で爆発しました。
+    - large-v2 [native]: その後、2時間のうちにさらに3つの爆弾が、艦長施設の付近で爆発しました。
+    - large-v2 [zh]: 然後在兩小時內,三個爆彈在環球設施附近爆發
+    - large-v2 [auto]: その後、2時間のうちにさらに3つの爆弾が、艦長施設の付近で爆発しました。
+    - large-v2 [native_translate]: After that, three more bombs exploded near the shipyard in two hours.
+    - ministry [native]: その後二時間後に最後に三支の爆弾が環境施設の附近で爆発しました
+    - ministry [zh]: その後二時間內最後三支爆彈が看重設置的附近で爆發出しました
+    - ministry [auto]: その後二時間內最後三支爆彈が看重設置的附近で爆發出しました
+    - ministry [native_translate]: after that three bombs exploded near the town hall
+- `fleurs_ja_jp_1062963029061341657` ref: NSAとしてカーターを補佐し、1978年のキャンプ・デイビッド合意、1970年代後半の米中関係の正常化、1979年のイラン人質事件につながったイラン革命、1979年のソビエトのアフガニスタン侵攻など、世界問題を外交的に処理した。
+    - large-v2 [native]: NSAとしてカーターを補佐し、1978年のキャンプ・デイビッド合意、1970年代後半の米中関係の正常化、1979年のイラン人一事件に繋がったイラン革命、1979年のソビエトのアフガニスタン侵攻など、世界問題を外交的に処理した。
+    - large-v2 [zh]: NSA 作為卡塔阿波薩斯 1978年 Camp David 行為1970年代後半的美中關係正常化1979年伊朗人權事件引起的伊朗革命1979年蘇聯進入阿富汗等世界問題外交上處理
+    - large-v2 [auto]: NSAとしてカーターを補佐し、1978年のキャンプ・デイビッド合意、1970年代後半の米中関係の正常化、1979年のイラン人一事件に繋がったイラン革命、1979年のソビエトのアフガニスタン侵攻など、世界問題を外交的に処理した。
+    - large-v2 [native_translate]: As a NSA, he supported Carter, and in 1978, he supported Camp David, and in the late 1970s, he supported the normalization of the US-China relationship, the Iranian revolution that led to the 1979 Iran-Hitoichi incident, and the Soviet invasion of Afghanistan in 1979, etc. He treated the world issue as a foreign policy.
+    - ministry [native]: nsaとして招待を發誓し1978年の卻被david woody 1970年代後半の米洲関係の生成果1979年の宜蘭人一一事件につながった宜蘭革命1979年の蘇聯とのアフガニス戰進行など世界問題を解決的に処理した
+    - ministry [zh]: nsa表示可疑人物殘留於1978年卻被 david gory 卻被他趕走1978年底後的美中關係生成者1979年宜蘭人士日見面之第1國盟1979年索美與阿富汗人士生成後納入世界問題外交代機制
+    - ministry [auto]: nsa表示可疑人物殘留於1978年卻被 david gory 卻被他趕走1978年底後的美中關係生成者1979年宜蘭人士日見面之第1國盟1979年索美與阿富汗人士生成後納入世界問題外交代機制
+    - ministry [native_translate]: nsa also covered the 1978 camp david rowley 1970 and later as well as the buchu relationship between the states and the 1979 iranian human rights incident led to the iran revolution 1979 and the soviet afghanistan invasion etc. world problems were solved by a foreign policy
+- `fleurs_ja_jp_10867881014320783582` ref: 興味をそそられる村を30分ほど散策するのは価値があります。
+    - large-v2 [native]: 興味をそそられる村を30分ほど散策するのは価値があります
+    - large-v2 [zh]: 有趣的村落,要在30分鐘左右的步行,是值得的
+    - large-v2 [auto]: 興味をそそられる村を30分ほど散策するのは価値があります
+    - large-v2 [native_translate]: It is worth walking around the village that attracts interest for about 30 minutes.
+    - ministry [native]: 興味をそそられる村落を三十分ほど散策するのは依靠あります
+    - ministry [zh]: 興趣所致的村落要三十分鐘左右參觀才有價值
+    - ministry [auto]: 興味をそそられる村落を三十分ほど散策するのは依靠あります
+    - ministry [native_translate]: It is worth visiting the village that attracts curiosity for about thirty minutes
+
+## fleurs_ko_kr
+
+- `fleurs_ko_kr_10030969252796176788` ref: 이제 과학적 데이터가 거대한 규모의 이 탄소 경제는 지난 이백만 년 동안 인류의 진화를 도왔던 안정적인 상태에서 생물권을 몰아냈음을 보여줍니다.
+    - large-v2 [native]: 이제 과학적 데이터가 거대한 규모의 이 탄소경제는 지난 200만년 동안 인류의 진화를 도왔던 안정적인 상태에서 생물권을 몰아 냈음을 보여줍니다.
+    - large-v2 [zh]: 現在科學數據顯示,巨大的碳水經濟在200萬年來為人類進化的穩定狀態下,將生物權利奉還了。
+    - large-v2 [auto]: 이제 과학적 데이터가 거대한 규모의 이 탄소경제는 지난 200만년 동안 인류의 진화를 도왔던 안정적인 상태에서 생물권을 몰아 냈음을 보여줍니다.
+    - large-v2 [native_translate]: Now, the scientific data shows that the huge carbon economy has brought the biological rights to life in a stable state that has helped the evolution of mankind for the past 2 million years.
+    - ministry [native]: 이제 과학적 데이터가 거�대한 규모에 이 탄소 경제는 지난 200만年 동안 인유의 진압을 도왔던 안정적인 상태에서 생물권의博覽의聲明 보여줍니다
+    - ministry [zh]: 現在科學上的數值大規模與碳排量相當的經驗在200萬年以墨西哥進來幫忙的安靜狀況下生物安全的生命保佑中
+    - ministry [auto]: 現在科學上的數值大規模與碳排量相當的經驗在200萬年以墨西哥進來幫忙的安靜狀況下生物安全的生命保佑中
+    - ministry [native_translate]: Now the large scale of scientific data is shown in a stable state with the help of human DNA for over two million years
+- `fleurs_ko_kr_10171268745771502507` ref: 가나안에는 큰 숲이 없었기 때문에 나무가 무척 비쌌다.
+    - large-v2 [native]: 관아 안에는 큰 숲이 없었기 때문에 나뭇가 부착 비쌌다.
+    - large-v2 [zh]: 因為瓦那內沒有大樹,樹木非常昂貴
+    - large-v2 [auto]: 관아 안에는 큰 숲이 없었기 때문에 나뭇가 부착 비쌌다.
+    - large-v2 [native_translate]: There was no big forest in Ghana, so the wood was very expensive.
+    - ministry [native]: 但這樣 큰實費 없었기 때문에 남은價不足必殺打
+    - ministry [zh]: 但是這樣看來看來不致於有趣所以男女比較不致於有趣
+    - ministry [auto]: 但是這樣看來看來不致於有趣所以男女比較不致於有趣
+    - ministry [native_translate]: but this is not a big deal because it is not expensive
+- `fleurs_ko_kr_10256584584225062541` ref: 고대 신왕국 이집트인들은 조상의 기념비적인 건축물을 보고 경탄했고 이것은 그 당시 기준으로 1000년은 족히 넘은 건축물이었습니다.
+    - large-v2 [native]: 고대 신왕국 일트인들은 조상의 기념비적인 건축물을 보고 경탄했고, 이것은 그 당시 기준으로 천년은 족히 넘은 건축물이었습니다.
+    - large-v2 [zh]: 古代的新皇帝伊利特人看見祖先的紀念建築物而驚嘆,這在當時的標準是千年不足的建築物。
+    - large-v2 [auto]: 고대 신왕국 일트인들은 조상의 기념비적인 건축물을 보고 경탄했고, 이것은 그 당시 기준으로 천년은 족히 넘은 건축물이었습니다.
+    - large-v2 [native_translate]: Ancient Egyptian people were amazed by the monumental architecture of their ancestors, and this was a building that was over a thousand years old.
+    - ministry [native]: 고대新韓國以利隊인들은祖先의紀念碑적인 건�物日報告強調했고 이것은 그 당시 기준으로千年足紀 남은 건�物日였습니다
+    - ministry [zh]: 古代新郎國以利隊員們祝賞的紀念碑上的觀察日過後慶團結構這是那時候基準的千年足期南門觀察日
+    - ministry [auto]: 古代新郎國以利隊員們祝賞的紀念碑上的觀察日過後慶團結構這是那時候基準的千年足期南門觀察日
+    - ministry [native_translate]: anciently the new king's eliptians saw the ancestral monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary monumentary
+- `fleurs_ko_kr_10259838494439554052` ref: 이 도시는 전통적인 터키의 모습보다 지중해 유럽의 분위기를 더 많이 가지고 있지만 넓은 대로, 정면이 유리로 장식된 건물, 현대적인 쇼핑센터들 사이에 띄엄띄엄 전통적인 붉은 기와 지붕과 18세기 시장 그리고 오래된 모스크와 교회들이 있습니다.
+    - large-v2 [native]: 이 도시는 정통적인 터키의 모습보다 지중해 유럽의 분위기를 더 많이 가지고 있지만 넓은 데로 정면이 유리로 장식된 건물, 현대적인 쇼핑센터들 사이에 띄엄띄엄 정통적인 붉은 기와 지붕과 18세기 시장 그리고 오래된 모스크와 교회들이 있습니다.
+    - large-v2 [zh]: 這城市比傳統的土耳其模樣更具有地中的歐洲氣息,但卻有著廣闊的正面,玻璃裝飾的建築,現代的購物中心之間的傳統的紅旗,牆面,18世紀的市場,古老的墓碑和教堂。
+    - large-v2 [auto]: 이 도시는 정통적인 터키의 모습보다 지중해 유럽의 분위기를 더 많이 가지고 있지만 넓은 데로 정면이 유리로 장식된 건물, 현대적인 쇼핑센터들 사이에 띄엄띄엄 정통적인 붉은 기와 지붕과 18세기 시장 그리고 오래된 모스크와 교회들이 있습니다.
+    - large-v2 [native_translate]: This city has more Mediterranean European atmosphere than traditional Turkey, but there are traditional red kiosks, rooftops, 18th century market, and old mosques and churches in the wide, front-glass buildings and modern shopping centers.
+    - ministry [native]: 이 도시는 전통적인 터키의 모습보다其中의 유럽의 분위기를 더 많이 가지고 있지만老實說正面上有力量將熄掉建物們現代적인 쇼핑센터들 사이에點點傳統적인 불꽃旗牆壁紙本瓜十八色的漆漆 그리고 오랜的 모스�와 교회들이 있습니다
+    - ministry [zh]: 這都市的傳統性特殊模式不一樣其中的有樂的風氣都比較有效果但是內容不一樣窮人免遲又有力量搶食等工作現代的商品生產者們卻以點點傳統性陪伴企業及本國十八世紀市場與偶然的墨西哥和共會團隊一致
+    - ministry [auto]: 這都市的傳統性特殊模式不一樣其中的有樂的風氣都比較有效果但是內容不一樣窮人免遲又有力量搶食等工作現代的商品生產者們卻以點點傳統性陪伴企業及本國十八世紀市場與偶然的墨西哥和共會團隊一致
+    - ministry [native_translate]: this city has more of the european atmosphere than the traditional turkish mosque but as they say the windows are glassed with glasses modern shopping centres include the traditional bluegown kiosks the sebum gourd the 18世紀市場 and the old mosque and churches
+- `fleurs_ko_kr_10274346834387728229` ref: 폴란드 남자 시각 장애인 스키 선수 마키 크레젤(Maciej Krezel)과 가이드 안나 오가진스카(Anna Ogarzynska)가 슈퍼대회전(Super G)에서 13위로 경기를 마쳤다. 한국의 박종석은 남자 좌식스키 슈퍼대회전(Super G)에서 24위를 차지했다.
+    - large-v2 [native]: 폴란드 남자 시각장애인 스키 선수 마키 크레젤과 가이드 안나 오가진 스카가 슈퍼대회전에서 13위로 경기를 마쳤다. 한국의 박종석은 남자 좌식스키 슈퍼대회전에서 24위를 차지했다.
+    - large-v2 [zh]: 波蘭男子視覺障礙者馬奇·克雷澤和導師安娜·歐卡金斯卡在超級賽事賽中獲得13名的冠軍。韓國的馬克·瓊斯克在男子視覺障礙者超級賽事賽中獲得24名。
+    - large-v2 [auto]: 폴란드 남자 시각장애인 스키 선수 마키 크레젤과 가이드 안나 오가진 스카가 슈퍼대회전에서 13위로 경기를 마쳤다. 한국의 박종석은 남자 좌식스키 슈퍼대회전에서 24위를 차지했다.
+    - large-v2 [native_translate]: Polish male visually impaired skier Maki Krezel and guide Anna Ogazinska finished the game 13th in the Super Tournament. Korean Park Jong-seok took 24th place in the men's left-handed ski Super Tournament.
+    - ministry [native]: poland 남자 시각장애인 skier marquess kraisel과 guaiada anna ogajinska가 슈퍼 대회전에서 13위로 경기를 마쳤다 한국의 박종석은 남자全職ski 슈퍼 대회전에서 24위를 차지했다
+    - ministry [zh]: poland's male visually impaired skier marquess kressel and guide anna ogadzinska played for the superdue in the 13th place in the game. korea's park jonsok won the men's classic skier superdue in the 24th place
+    - ministry [auto]: poland's male visually impaired skier marquess kressel and guide anna ogadzinska played for the superdue in the 13th place in the game. korea's park jonsok won the men's classic skier superdue in the 24th place
+    - ministry [native_translate]: poland's male visually impaired skier marquess kraisel and guide anna ogadzinska played for the super team 13th place in the match. korean park jonsok won the men's classic ski super team 24th place in the match.
+- `fleurs_ko_kr_10594625860163720478` ref: 이 조항들은 모든 주에서 만장일치의 동의를 얻어야만 수정이 가능했으며, 중앙 정부를 무시한 주 대표들은 대부분 회의에 불참석했습니다.
+    - large-v2 [native]: 이 조항들은 모든 주에서 만장일치의 동의를 얻어야만 수정이 가능했으며, 중앙정부를 무시한 주대표들은 대부분 회의에 불참석했습니다.
+    - large-v2 [zh]: 这些条件需要所有州的同意才能修改,而不认为中央政府的批评,州代表大多数人不参加会议。
+    - large-v2 [auto]: 이 조항들은 모든 주에서 만장일치의 동의를 얻어야만 수정이 가능했으며, 중앙정부를 무시한 주대표들은 대부분 회의에 불참석했습니다.
+    - large-v2 [native_translate]: These provisions could only be amended if all states agreed to a unanimous agreement, and most of the representatives of the states who ignored the central government did not attend the meeting.
+    - ministry [native]: 이 주항들은 모든 주에서 만장일치의同意를 얻어야만復정이 가능했으며 주항全部를 무시한 주 대표��은 대부분 회의에 불참석했습니다
+    - ministry [zh]: 以主行隊能在每組卻萬將一支的統一得到安安服政才能使用主行全部都無視的主代表隊大部分會議都不參加
+    - ministry [auto]: 以主行隊能在每組卻萬將一支的統一得到安安服政才能使用主行全部都無視的主代表隊大部分會議都不參加
+    - ministry [native_translate]: the kings of the kings were forced to agree on the order of the kings of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings and the kings were forced to agree on the order of the kings were forced to agree on the order of the kings were forced to agree on the order of the kings were forced to agree on the order of the kings were forced to
+- `fleurs_ko_kr_10659663714548774790` ref: "스키여행은 스키광(""ski bums"")이라고 불리는 애호가들이 즐기는 여행 방식이다. 그 사람들은 휴가 일정을 어느 한 특정 장소에서 줄곧 스키를 타는 시간으로 계획한다."
+    - large-v2 [native]: 스키여행은 스키광, 스키범이라고 불리는 애호가들이 즐기는 여행 방식이다. 그 사람들은 휴가 일정을 어느 한 특정 장소에서 줄곧 스키를 타는 시간으로 계획한다.
+    - large-v2 [zh]: Ski 여행 is a way of travel that skiers call ski-kwang and ski-bum. 그 사람들은 휴가 일정을 어느 한 특정 장소에서 줄곧 스키를 타는 시간으로 계획한다.
+    - large-v2 [auto]: 스키여행은 스키광, 스키범이라고 불리는 애호가들이 즐기는 여행 방식이다. 그 사람들은 휴가 일정을 어느 한 특정 장소에서 줄곧 스키를 타는 시간으로 계획한다.
+    - large-v2 [native_translate]: Skiing is a way of travel that is enjoyed by people who love skiing. They plan their vacation at a certain place and ski.
+    - ministry [native]: 實機遊行是實機光實機bomb이라고 불리는 애호家들이最愛的遊行方式이다 그 사람들은 �假日정을 어느 한 특정 장소에서出國實機를 타는 시간으로計畫 간다
+    - ministry [zh]: 實際遊行是實際光實際bomb이라고分類的愛好家裡最好的遊行方式那人們休假日前要到哪個特定地方出國玩時間計畫看得到
+    - ministry [auto]: 實際遊行是實際光實際bomb이라고分類的愛好家裡最好的遊行方式那人們休假日前要到哪個特定地方出國玩時間計畫看得到
+    - ministry [native_translate]: skiing trips are the preferred method of finding skiers who are good at skiing and hiking.
+- `fleurs_ko_kr_10678967758856620744` ref: 어둠 속에서 피라미드를 볼 수 있고 쇼가 시작하기 전에 고요 속에서 피라미드를 볼 수 있습니다.
+    - large-v2 [native]: 어둠 속에서 피라미드를 볼 수 있고 쇼가 시작하기 전에 고요 속에서 피라미드를 볼 수 있습니다.
+    - large-v2 [zh]: 在暗中可以看到平壤,在開始演出前,可以在沉默中看到平壤。
+    - large-v2 [auto]: 어둠 속에서 피라미드를 볼 수 있고 쇼가 시작하기 전에 고요 속에서 피라미드를 볼 수 있습니다.
+    - large-v2 [native_translate]: You can see the pyramids in the dark and see the pyramids in the silence before the show begins.
+    - ministry [native]: 어둠 속에서 피라미드를 볼 수 있고休假 시작하기 전에 고요 속에서 피라미드를 볼 수 있습니다
+    - ministry [zh]: 在暗暗的地方可以看到pyramids在休假前的高約族人可以看到pyramids
+    - ministry [auto]: 어둠 속에서 피라미드를 볼 수 있고休假 시작하기 전에 고요 속에서 피라미드를 볼 수 있습니다
+    - ministry [native_translate]: You can see pyramids in the dark and before the show starts you can see pyramids in the quiet
+
+## fleurs_fr_fr
+
+- `fleurs_fr_fr_10132087162443371989` ref: Il y a de nombreuses répercussions sociales et politiques telles que l'utilisation du système métrique, le passage de l'absolutisme au républicanisme, le nationalisme et la conviction que le pays appartient au peuple et non à un seul dirigeant.
+    - large-v2 [native]: Il y a de nombreuses répercussions sociales et politiques, telles que l'utilisation du système métrique, le passage de l'absolutisme au républicanisme, le nationalisme et la conviction que le pays appartient au peuple et non à un seul dirigeant.
+    - large-v2 [zh]: 有許多社會和政治的影響,如用數字系統,從絕對主義到共和主義,國家的民族和民族信念,而不是一個主導者的信念。
+    - large-v2 [auto]: Il y a de nombreuses répercussions sociales et politiques, telles que l'utilisation du système métrique, le passage de l'absolutisme au républicanisme, le nationalisme et la conviction que le pays appartient au peuple et non à un seul dirigeant.
+    - large-v2 [native_translate]: There are many social and political repercussions such as the use of the metric system, the transition from absolutism to republicanism, nationalism and the conviction that the country belongs to the people and not to a single leader.
+    - ministry [native]: il y a de nombreuses répercussions sociales et politiques telles que l'utilisation du système métrique passage de l'absolutisme au republicanisme du nationalisme et la conviction que le pays appartient aux peuples et non à un seul dirigeant
+    - ministry [zh]: there are numerous repercussions social and political such as the utilization of the system metric passage from absolutism to republicanism nationalism and the conviction that the country belongs to the people and not to a single leader
+    - ministry [auto]: il y a de nombreuses répercussions sociales et politiques telles que l'utilisation du système métrique passage de l'absolutisme au republicanisme du nationalisme et la conviction que le pays appartient aux peuples et non à un seul dirigeant
+    - ministry [native_translate]: there are numerous social and political repercussions such as the use of the metric system the passage from absolutism to republicanism the nationalism and the conviction that the country belongs to the people and not to a single leader
+- `fleurs_fr_fr_10198958753510138668` ref: Il n'avait pas non plus le pouvoir de déroger aux lois fiscales ni à celles sur les droits de douane entre les États.
+    - large-v2 [native]: Ils n'avaient pas non plus le pouvoir de diriger au lois fiscales, ni à s'aider sur les droits de douane entre les États.
+    - large-v2 [zh]: 也没有法律上的法律权,也没有法律上的法律权
+    - large-v2 [auto]: Ils n'avaient pas non plus le pouvoir de diriger au lois fiscales, ni à s'aider sur les droits de douane entre les États.
+    - large-v2 [native_translate]: They also did not have the power to say to the tax office about the customs rights between States.
+    - ministry [native]: n'avait pas non plus le pouvoir de déroger au humain fiscal ni asset sur les droits de douane entre les états
+    - ministry [zh]: he did not have the power to interrogate the fiscal norm set on the rights of the customs between states
+    - ministry [auto]: n'avait pas non plus le pouvoir de déroger au humain fiscal ni asset sur les droits de douane entre les états
+    - ministry [native_translate]: he did not have the power to say to the fiscal jury any assets on the rights of the customs between states
+- `fleurs_fr_fr_10231054783949933111` ref: Maintenant, largement disponible dans tout l’archipel, la cuisine javanaise propose un éventail de plats simplement assaisonnés, les saveurs prédominantes que les Javanais privilégient étant les cacahuètes, les piments, le sucre (en particulier le sucre de coco javanais) et diverses épices aromatiques.
+    - large-v2 [native]: Maintenant largement disponible dans tout l'archipel, la cuisine javanaise propose un éventail de plats simplement assaisonnés, des saveurs prédominantes que le javanais privilégie, étant les cacahuètes, les piments, le sucre, en particulier le sucre de coco javanais, et diverses épices aromatiques.
+    - large-v2 [zh]: 現在,在整個阿爾濱的廣場中,有很多的日本料理,有很多種味道,包括榛果,辣椒,特別是榛果醋的糖,以及不同的香料
+    - large-v2 [auto]: Maintenant largement disponible dans tout l'archipel, la cuisine javanaise propose un éventail de plats simplement assaisonnés, des saveurs prédominantes que le javanais privilégie, étant les cacahuètes, les piments, le sucre, en particulier le sucre de coco javanais, et diverses épices aromatiques.
+    - large-v2 [native_translate]: Now widely available throughout the archipelago, Javanese cuisine offers a range of simply seasoned dishes. Flavors that Javanese people prefer, such as peanuts, peppers, sugar, especially coconut sugar, and various aromatic spices.
+    - ministry [native]: Maintenant largement disponible dans tout l'archipel la cuisine javanese propose un éventail de plats simplement assaisonné des saveurs prédominantes que le javanais privilégie étant les cacao et l'épiment et le sucre en particulier le sucre de coco javanais et diverses épices aromatiques
+    - ministry [zh]: now largely available throughout the archipelago the javanese cuisine offers an avantaide of simply seasoned flavors predominant that the javanese privilege being the cocoa with the pepper and the sugar in particular the sugar of the cocoa javanese and various spices aromatic
+    - ministry [auto]: Maintenant largement disponible dans tout l'archipel la cuisine javanese propose un éventail de plats simplement assaisonné des saveurs prédominantes que le javanais privilégie étant les cacao et l'épiment et le sucre en particulier le sucre de coco javanais et diverses épices aromatiques
+    - ministry [native_translate]: Now largely available throughout the archipelago the javanese cuisine offers an available place simply to season flavors predominant that the javanese privilege being the cocoa with lime and the sugar in particular the cocoa javanese and various spices aromatic
+- `fleurs_fr_fr_10245663879872870443` ref: De nombreux formats courants (famille de formats APS, par exemple) sont égaux à ce rapport d’aspect ou s’en approchent de près.
+    - large-v2 [native]: De nombreux formats courants, familles de format APS par exemple, sont égaux à ce rapport d'aspect ou s'en rapprochent de près.
+    - large-v2 [zh]: 很多流行的APS字幕,例如Family,都不符合这种相关的规格,或者不接近实际的
+    - large-v2 [auto]: De nombreux formats courants, familles de format APS par exemple, sont égaux à ce rapport d'aspect ou s'en rapprochent de près.
+    - large-v2 [native_translate]: Many current APS-Family formats are identical to this aspect ratio or are close to it.
+    - ministry [native]: De nombreux formats courant families de formats aps par exemple sont ego asso rapport d'aspect au son rapproche de frais
+    - ministry [zh]: the numerous current family formats of apes for example are ego asso rapport d'aspe also rapproche de fray
+    - ministry [auto]: De nombreux formats courant families de formats aps par exemple sont ego asso rapport d'aspect au son rapproche de frais
+    - ministry [native_translate]: Many current formats family formats apes for example are ego asso rapport aspects also approach the free
+- `fleurs_fr_fr_10283447552217995593` ref: La principale religion en Moldavie est le christianisme orthodoxe.
+    - large-v2 [native]: La principale religion en Moldavie est le christianisme orthodoxe.
+    - large-v2 [zh]: 摩爾大利主要的宗教是修道主義
+    - large-v2 [auto]: La principale religion en Moldavie est le christianisme orthodoxe.
+    - large-v2 [native_translate]: The main religion in Moldova is Orthodox Christianity.
+    - ministry [native]: La principale religion en moldavia est le christianisme orthodox
+    - ministry [zh]: the principal religion in moldavia is the christianism orthodox
+    - ministry [auto]: La principale religion en moldavia est le christianisme orthodox
+    - ministry [native_translate]: the main religion in moldavia is orthodox christianism
+- `fleurs_fr_fr_10287816837959150787` ref: Sur les routes glacées et enneigées, le frottement est faible et vous ne pouvez pas conduire comme si vous étiez sur l'asphalte nu.
+    - large-v2 [native]: Sur les routes glacées et enneigées, le frottement est faible et vous ne pouvez pas conduire comme si vous étiez sur l'asphalte nue.
+    - large-v2 [zh]: 在雪地上的道路上,擦拭力很弱,你不能像在平地上那样转而不动。
+    - large-v2 [auto]: Sur les routes glacées et enneigées, le frottement est faible et vous ne pouvez pas conduire comme si vous étiez sur l'asphalte nue.
+    - large-v2 [native_translate]: On snowy roads, the friction is weak and you can't drive as if you were on the asphalt.
+    - ministry [native]: Sur les routes glacées à enneiger le frottement est faible et vous ne pouvez pas conduire quand vous étiez sur l'asval du
+    - ministry [zh]: on the road glaced with snow the frottement is weak and you can't drive when you're on the asphalt
+    - ministry [auto]: Sur les routes glacées à enneiger le frottement est faible et vous ne pouvez pas conduire quand vous étiez sur l'asval du
+    - ministry [native_translate]: On the icy roads and on snowy roads the friction is weak and you can't drive when you're on the asphalt
+- `fleurs_fr_fr_10331759741273598924` ref: La science montre désormais que cette économie massivement basée sur le carbone a délogé la biosphère de son état de stabilité qui a soutenu l'évolution humaine pendant deux millions d'années.
+    - large-v2 [native]: La science montre désormais que cette économie massivement basée sur le carbone a délogé la biosphère de son état de stabilité qui a soutenu l'évolution humaine pendant 2 millions d'années.
+    - large-v2 [zh]: 科學現在顯示,這塊碳基礎的經濟體已經從生態環境中脫離了它的穩定狀態,支撐了人類的發展兩億年的時間。
+    - large-v2 [auto]: La science montre désormais que cette économie massivement basée sur le carbone a délogé la biosphère de son état de stabilité qui a soutenu l'évolution humaine pendant 2 millions d'années.
+    - large-v2 [native_translate]: Science now shows that this massively carbon-based economy has displaced the biosphere from its stable state, which has sustained human evolution for 2 million years.
+    - ministry [native]: La science montre désormais que cette économie massivement basée sur le carbone a délogé la biosphère de son état de stabilité qui a soutenu l'évolution humaine pendant deux million d'années
+    - ministry [zh]: the science shows that this economy massively based on lowcarbon has deluged the biosphere into its state of stability which has sustained human evolution for two million years
+    - ministry [auto]: La science montre désormais que cette économie massivement basée sur le carbone a délogé la biosphère de son état de stabilité qui a soutenu l'évolution humaine pendant deux million d'années
+    - ministry [native_translate]: Science shows that this economy massively based on carbon has deluged the biosphere into its stability state which has sustained human evolution for two million years
+- `fleurs_fr_fr_10333866429138543044` ref: Noël est l'une des fêtes les plus importantes de la chrétienté, elle célèbre la naissance de Jésus.
+    - large-v2 [native]: Noël est l'une des fêtes les plus importantes de la chrétienté. Elle célèbre la naissance de Jésus.
+    - large-v2 [zh]: 聖誕節是基督教最重要的一天,它是耶穌的誕生。
+    - large-v2 [auto]: Noël est l'une des fêtes les plus importantes de la chrétienté. Elle célèbre la naissance de Jésus.
+    - large-v2 [native_translate]: Christmas is one of the most important holidays of Christianity. It celebrates the birth of Jesus.
+    - ministry [native]: noël est l'une des fêtes les plus importantes de la chrétienté elle célèbre la naissance de jésus
+    - ministry [zh]: noel is one of the most important of the christianity she celebrates the birth of jesus
+    - ministry [auto]: noël est l'une des fêtes les plus importantes de la chrétienté elle célèbre la naissance de jésus
+    - ministry [native_translate]: christmas is one of the most important festivals of christianity it celebrates the birth of jesus
+
+## fleurs_cmn_hans_cn
+
+- `fleurs_cmn_hans_cn_10116334326946811387` ref: 报告警告称，没有人能保证目前在伊拉克采取的任何行动能够阻止宗派战争、不断增长的暴力或走向混乱。
+    - large-v2 [native]: 報告警告稱,沒有人能保證目前在伊拉克採取的任何行動能夠阻止宗派戰爭不斷增長的暴力或走向混亂
+    - large-v2 [zh]: 報告警告稱,沒有人能保證目前在伊拉克採取的任何行動能夠阻止宗派戰爭不斷增長的暴力或走向混亂
+    - large-v2 [auto]: 報告警告稱,沒有人能保證目前在伊拉克採取的任何行動能夠阻止宗派戰爭不斷增長的暴力或走向混亂
+    - large-v2 [native_translate]: The report warned that no one can guarantee that any actions taken in Iraq will stop the growing violence and chaos of the Zombie War.
+    - ministry [native]: 報告九五告稱沒有人能保證目前在伊拉克採取的任何行動能夠阻止增加以戰爭不斷增長的暴力或走向混亂
+    - ministry [zh]: 報告九五告稱沒有人能保證目前在伊拉克採取的任何行動能夠阻止增加以戰爭不斷增長的暴力或走向混亂
+    - ministry [auto]: 報告九五告稱沒有人能保證目前在伊拉克採取的任何行動能夠阻止增加以戰爭不斷增長的暴力或走向混亂
+    - ministry [native_translate]: the report stated that no one can guarantee that any actions currently taking in iraq can stop the ongoing war on the zone of violence or the movement towards chaos
+- `fleurs_cmn_hans_cn_10149760684641961155` ref: 因为远离大陆，哺乳动物无法长途跋涉而来，使得巨龟成为科隆群岛主要的食草动物。
+    - large-v2 [native]: 因为远离大陆,哺乳动物无法长途跋涉而来,使得巨龟成为克隆群岛主要的食草动物
+    - large-v2 [zh]: 因为远离大陆,哺乳动物无法长途跋涉而来,使得巨龟成为克隆群岛主要的食草动物
+    - large-v2 [auto]: 因为远离大陆,哺乳动物无法长途跋涉而来,使得巨龟成为克隆群岛主要的食草动物
+    - large-v2 [native_translate]: Because of the long-distance from mainland, the mammals can't shoot for a long time, so they become the main food grass animals in the Kowloon Islands.
+    - ministry [native]: 因為遠離大陸哺乳動物無法常常都拔掉而來使得具貴成為克東群島主要的食草動物
+    - ministry [zh]: 因為遠離大陸哺乳動物無法常常都拔掉而來使得具貴成為克東群島主要的食草動物
+    - ministry [auto]: 因為遠離大陸哺乳動物無法常常都拔掉而來使得具貴成為克東群島主要的食草動物
+    - ministry [native_translate]: because of the distance from the mainland porpoises cannot be found and released so they become a common group of porpoises
+- `fleurs_cmn_hans_cn_10291819997967779677` ref: 亚马逊河也是地球上最宽的河流，有些河段的宽度可达6英里。
+    - large-v2 [native]: 亚马逊河也是地球上最宽的河流,有些河段的宽度可达6英里
+    - large-v2 [zh]: 亚马逊河也是地球上最宽的河流,有些河段的宽度可达6英里
+    - large-v2 [auto]: 亚马逊河也是地球上最宽的河流,有些河段的宽度可达6英里
+    - large-v2 [native_translate]: The Amazon River is also the widest river on Earth, with some sections of the river reaching a width of 6 miles.
+    - ministry [native]: 亞馬聖河也是地球上最寬的河流有些河段的寬度可達六英里
+    - ministry [zh]: 亞馬聖河也是地球上最寬的河流有些河段的寬度可達六英里
+    - ministry [auto]: 亞馬聖河也是地球上最寬的河流有些河段的寬度可達六英里
+    - ministry [native_translate]: amazing river is also the widest river on earth some riverbanks can reach up to six miles
+- `fleurs_cmn_hans_cn_10312747577451821721` ref: 迦南没有大森林，所以木材非常昂贵。
+    - large-v2 [native]: 嘉南沒有大森林,所以木材非常昂貴。
+    - large-v2 [zh]: 嘉南沒有大森林,所以木材非常昂貴。
+    - large-v2 [auto]: 嘉南沒有大森林,所以木材非常昂貴。
+    - large-v2 [native_translate]: There is no big forest in Jia Nan, so wood is very expensive.
+    - ministry [native]: 嘉南沒有打聖林所以木材非常昂貴
+    - ministry [zh]: 嘉南沒有打聖林所以木材非常昂貴
+    - ministry [auto]: 嘉南沒有打聖林所以木材非常昂貴
+    - ministry [native_translate]: Jia nan doesn't have a big forest so the wood is very expensive
+- `fleurs_cmn_hans_cn_10323412965683910375` ref: 据警方称，撞倒摄影师的汽车司机未必会面临刑事指控。
+    - large-v2 [native]: 據警方稱,撞倒攝影師的汽車司機未必會面臨刑事指控
+    - large-v2 [zh]: 據警方稱,撞倒攝影師的汽車司機未必會面臨刑事指控
+    - large-v2 [auto]: 據警方稱,撞倒攝影師的汽車司機未必會面臨刑事指控
+    - large-v2 [native_translate]: According to the police, the driver of the photographer may not face criminal charges.
+    - ministry [native]: 據警方稱撞到攝影師的汽車司機未必會面臨刑事指控
+    - ministry [zh]: 據警方稱撞到攝影師的汽車司機未必會面臨刑事指控
+    - ministry [auto]: 據警方稱撞到攝影師的汽車司機未必會面臨刑事指控
+    - ministry [native_translate]: according to the police said the driver of the driver's seat was likely to face criminal charges
+- `fleurs_cmn_hans_cn_10338323678123157612` ref: 游猎活动也许是非洲最吸引人的旅游活动，也是许多游客行程中的亮点。
+    - large-v2 [native]: 游猎活动也许是非洲最吸引人的旅游活动也是许多游客形称中的亮点
+    - large-v2 [zh]: 游猎活动也许是非洲最吸引人的旅游活动也是许多游客形称中的亮点
+    - large-v2 [auto]: 游猎活动也许是非洲最吸引人的旅游活动也是许多游客形称中的亮点
+    - large-v2 [native_translate]: Tourism is perhaps the most attractive tourist activity in Africa, and it is also a highlight of many tourist destinations.
+    - ministry [native]: 遊樂活動也許是非洲最吸引人的旅遊活動也是許多遊客心中的亮點
+    - ministry [zh]: 遊樂活動也許是非洲最吸引人的旅遊活動也是許多遊客心中的亮點
+    - ministry [auto]: 遊樂活動也許是非洲最吸引人的旅遊活動也是許多遊客心中的亮點
+    - ministry [native_translate]: 遊樂活動也許是非洲最吸引人的旅遊活動也是許多遊客心中的亮點
+- `fleurs_cmn_hans_cn_10364886378944165104` ref: 意大利语的发音相对容易，因为大多数单词的发音与拼写完全相同
+    - large-v2 [native]: 意大利语的发音相对容易,因为大多数单词的发音与拼写完全相同。
+    - large-v2 [zh]: 意大利语的发音相对容易,因为大多数单词的发音与拼写完全相同。
+    - large-v2 [auto]: 意大利语的发音相对容易,因为大多数单词的发音与拼写完全相同。
+    - large-v2 [native_translate]: Italian pronunciation is relatively easy, because most words are pronounced exactly the same as written.
+    - ministry [native]: 義大類的發音相對容易因為大多數單次的發音與品學完全相同
+    - ministry [zh]: 義大類的發音相對容易因為大多數單次的發音與品學完全相同
+    - ministry [auto]: 義大類的發音相對容易因為大多數單次的發音與品學完全相同
+    - ministry [native_translate]: 一大類的發音相對容易因為大多數單次的發音與品學完全相同
+- `fleurs_cmn_hans_cn_10378712431948705352` ref: 很多情况下，在国外参加间隔年课程可以实质上提升你回国升学的机会。
+    - large-v2 [native]: 很多情况下在国外参加间隔年课程可以实质上提升你回国升学的机会
+    - large-v2 [zh]: 很多情况下在国外参加间隔年课程可以实质上提升你回国升学的机会
+    - large-v2 [auto]: 很多情况下在国外参加间隔年课程可以实质上提升你回国升学的机会
+    - large-v2 [native_translate]: In many cases, attending a year-long course abroad can actually improve your chance of returning to the country.
+    - ministry [native]: 很多情況下在國外參加健科研課程可以實質上提升你回國上學的機會
+    - ministry [zh]: 很多情況下在國外參加健科研課程可以實質上提升你回國上學的機會
+    - ministry [auto]: 很多情況下在國外參加健科研課程可以實質上提升你回國上學的機會
+    - ministry [native_translate]: 很多情況下在國外參加健科研課程可以實質上提升你回國上學的機會
+
+## hakkadict_natural
+
+- `hd_3031` ref: 荒涼
+    - large-v2 [zh]: 缝两
+    - ministry [zh]: 風良
+- `hd_3032` ref: 荒年
+    - large-v2 [zh]: 逢年
+    - ministry [zh]: 豐年
+- `hd_3033` ref: 荒地
+    - large-v2 [zh]: 放梯
+    - ministry [zh]: 皇帝
+- `hd_3034` ref: 荒唐
+    - large-v2 [zh]: 缝糖
+    - ministry [zh]: 防堂
+- `hd_3035` ref: 慌
+    - large-v2 [zh]: 缝
+    - ministry [zh]: 防
+- `hd_3036` ref: 慌張
+    - large-v2 [zh]: 放藏
+    - ministry [zh]: 紡裝
+- `hd_3037` ref: 防
+    - large-v2 [zh]: 放
+    - ministry [zh]: 防
+- `hd_3038` ref: 防禦
+    - large-v2 [zh]: 放逆
+    - ministry [zh]: 防疫
