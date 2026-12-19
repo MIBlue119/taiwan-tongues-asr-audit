@@ -57,11 +57,15 @@ cd site
 uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 export EVAL_CACHE_DIR=/path/to/cache        # 與實測相同。或直接用 EVAL_DATA_DIR 指到解開的資料集
 .venv/bin/python build.py                   # 產生 dist/：頁面、音檔、頻譜圖、回復函影像
+.venv/bin/python build.py --results ../eval/results   # 預設就是這個目錄；指到別的目錄可用另一份計分結果建置
 .venv/bin/python build.py --no-media        # 只重建頁面
-python verify.py dist                       # 需要 playwright。檢查表格與 summary.json 一致、音檔與圖片可載入
+python verify.py dist --results ../eval/results   # 需要 playwright。檢查表格與 summary.json 一致、音檔與圖片可載入
 ```
 
-- 實測表格與圖：建置時從 `eval/results/summary.json` 讀出。
+- 實測表格與圖：建置時從 `eval/results/summary.json` 讀出。`eval/EVAL.md` 存在時視為定稿，頁面上的期中提示會自動移除。某個模型與語言的逐句輸出筆數不足時，對應的格子留空並列出，不會用跑到一半的結果計分。
+- 第 2.1 至 2.6 節與第 7.2、7.3 節的判讀數字：由 `site/findings.py` 在建置時從 `eval/results/`（`summary.json`、`leakage.json`、`verification.json`、`expected_claim.txt`、語言切換查證檔）、示範資料集的 manifest 與 `training-data-inference/results/` 讀出。重跑計分後重新建置，這些數字會跟著更新。
+- 第 5 節串流模組的檔案數：從 `research/scripts/similarity_results.txt` 計數。
+- 逐句瀏覽：建置時從 `eval/results/hyp/common/test/*.jsonl` 重新計算每一句的錯誤，寫成 `dist/data/<語言>.json`（給瀏覽頁用）、`.csv` 與 `.jsonl`（下載用），索引在 `dist/data/index.json`。每一句的音檔在 `dist/audio/`。
 - 聽聽看的片段：`site/gallery.py` 以固定種子分層抽樣，逐句錯誤率用 `eval/textnorm.py` 計算。抽到的清單寫在 `dist/gallery.json`。
 - 第 9 節的經費合計：從 `site/data/speech_contracts.csv` 加總。這個檔案是[台灣語音語料調查](https://taiwan-speech-data.weiren.chatgpt.site/)匯出的逐案表，下載於 2026-12-19。
-- 報告本文在 `site/content/*.md`。其中的數字抄自上表各份報告，出處寫在每一節開頭。
+- 報告本文在 `site/content/*.md`。上面列出的以外，其餘段落的數字抄自上表各份報告，出處寫在每一節開頭。

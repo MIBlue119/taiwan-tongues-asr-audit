@@ -36,6 +36,7 @@ import analysis as A  # noqa: E402
 import common as C  # noqa: E402
 import gallery as G  # noqa: E402
 import charts as V  # noqa: E402
+import findings as F  # noqa: E402
 
 REPO_URL = "https://github.com/MIBlue119/taiwan-tongues-asr-audit"
 SITE_TITLE = "Taiwan Tongues ASR CE 獨立查核"
@@ -495,7 +496,8 @@ def illustration(out: Path, name: str, width: int, height: int, crop: bool = Fal
 
 
 # --------------------------------------------------------------------------- page assembly
-GRADES = {"確定": "g1", "強": "g2", "提示": "g3", "未發現證據": "g4", "無法判定": "g5"}
+GRADES = {"確定": "g1", "強": "g2", "提示性": "g3", "提示": "g3", "未發現證據": "g4", "無法判定": "g5"}
+GRADE_RE = "確定|強|提示性|提示|未發現證據|無法判定"
 
 
 def chip(word: str) -> str:
@@ -519,9 +521,9 @@ def postprocess(body: str, stem: str) -> str:
     if m:
         v = m.group(0)
         v = v.replace("<table>", '<table class="qa">', 1)
-        v = re.sub(r"<strong>(確定|強|提示|未發現證據|無法判定)</strong>", lambda x: chip(x.group(1)), v)
+        v = re.sub(rf"<strong>({GRADE_RE})</strong>", lambda x: chip(x.group(1)), v)
         qa = re.search(r'<table class="qa">.*?</table>', v, re.S).group(0)
-        v = v.replace(qa, re.sub(r"：(確定|強|提示|未發現證據|無法判定)(?=[。，])", lambda x: "：" + chip(x.group(1)), qa))
+        v = v.replace(qa, re.sub(rf"：({GRADE_RE})(?=[。，])", lambda x: "：" + chip(x.group(1)), qa))
         v = v.replace("<ul>", '<ul class="answers">', 1)
         body = body.replace(m.group(0), v)
         body = body.replace(v + "<ul>", v + '<ul class="dossier">', 1)
@@ -557,8 +559,9 @@ def render(stem: str, blocks: dict[str, str], built: str, interim: bool) -> str:
             raise KeyError(f"{stem}.md uses unknown placeholder {{{{{name}}}}}")
         return blocks[name]
 
-    body = re.sub(r"<p>\{\{([a-z_0-9:]+)\}\}</p>", sub, body)
-    body = re.sub(r"\{\{([a-z_0-9:]+)\}\}", sub, body)
+    for _ in range(3):  # sections inserted by a placeholder may carry placeholders of their own
+        body = re.sub(r"<p>\{\{([a-z_0-9:]+)\}\}</p>", sub, body)
+        body = re.sub(r"\{\{([a-z_0-9:]+)\}\}", sub, body)
     body = postprocess(body, stem)
     contents = toc(body, skip_first=(stem == "index")) if stem in ("index", "benchmark") else ""
     if contents and stem == "index":
@@ -598,7 +601,9 @@ def optional_section(name: str) -> str:
     sec = SITE / "content" / f"sec_{name}.md"
     if not src.exists() or not sec.exists():
         return PENDING
-    return markdown.markdown(sec.read_text(encoding="utf-8"), extensions=["tables", "fenced_code", "attr_list", "md_in_html"])
+    out = markdown.markdown(sec.read_text(encoding="utf-8"), extensions=["tables", "fenced_code", "attr_list", "md_in_html"])
+    # Evidence grades written as **強** etc. become the same chips as in the verdict block.
+    return re.sub(rf"<strong>({GRADE_RE})</strong>", lambda x: chip(x.group(1)), out)
 
 
 def main() -> None:
@@ -654,6 +659,9 @@ def main() -> None:
         **spend_blocks(),
         **lineage_blocks(),
         **{f"section:{k}": optional_section(k) for k in OPTIONAL_SECTIONS},
+        **F.bench_reading(a.results, data),
+        **F.training_data(REPO),
+        **F.stream_counts(REPO),
     }
     built = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     for stem, _, _ in PAGES:

@@ -94,3 +94,9 @@ Pages serves `/explorer.html` as a 308 to `/explorer`; links still work.
   the TOC active-section marker and one-audio-at-a-time. Charts are inline SVG built by `charts.py` from data
   (no fixed positions), so re-running `build.py` after the eval finishes redraws them.
 - Spectrograms now render with a transparent background; delete `dist/spec` once to regenerate after upgrading.
+
+## Final-data refresh (2026-12-20)
+
+- Built from the final `eval/results` (EVAL.md present, so no interim banner/label; all 48 hyp files complete, so no partial notice). Gallery picks are identical to the interim build (selection uses the three main models only).
+- New `findings.py` reads every number for §2.1–2.6 (`content/sec_benchmark_reading.md`) and §7.2–7.3 (`content/sec_training_data.md`) from `eval/results/*` and `training-data-inference/results/*`; `render()` now expands placeholders inside inserted sections. Grades written as `**強**` etc. in those sections become chips (`提示性` added to the grade map).
+- Streaming-module file counts in the verdict table come from `research/scripts/similarity_results.txt`.
